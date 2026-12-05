@@ -1,0 +1,25 @@
+Gene_Symbol,Drug_Normalized,DGIdb_Drug,ClinPGx_Drug,Interaction_Types,Evidence_Sources,Total_ClinPGx_Records,Variant_Records,Clinical_Records,Positive_Variant_Records,Negative_Variant_Records,Unique_Variants,Unique_DOIs
+EGFR,afatinib,AFATINIB,afatinib,inhibitor,MyCancerGenome; TdgClinicalTrial; FDA; CIViC; MOAlmanac; PRISM; OncoKB; TALC; TTD; DTC; CGI; MyCancerGenomeClinicalTrial; DoCM; COSMIC; GuideToPharmacology; CancerCommons; Drug Repurposing Hub,2,2,0,1,1,2,2
+EGFR,carboplatin,CARBOPLATIN,carboplatin,,ClinPGx; CIViC; MOAlmanac,1,1,0,1,0,1,1
+EGFR,cetuximab,CETUXIMAB,cetuximab,antibody; inhibitor,CGI; DoCM; TTD; TdgClinicalTrial; GuideToPharmacology; CancerCommons; ChEMBL; CIViC; TALC; MyCancerGenome; TEND; ClearityFoundationBiomarkers; FDA,13,10,3,3,7,4,6
+EGFR,erlotinib,ERLOTINIB,erlotinib,inhibitor,TALC; COSMIC; ClinPGx; CancerCommons; FDA; ClearityFoundationClinicalTrial; DTC; MOAlmanac; CGI; Drug Repurposing Hub; TEND; MyCancerGenome; TTD; DoCM; GuideToPharmacology; TdgClinicalTrial; PRISM; OncoKB; CIViC; ClearityFoundationBiomarkers,41,32,9,32,0,3,24
+EGFR,fluorouracil,FLUOROURACIL,fluorouracil,,ClinPGx,4,1,3,1,0,1,1
+EGFR,gefitinib,GEFITINIB,gefitinib,inhibitor,DTC; Drug Repurposing Hub; TALC; CancerCommons; TTD; MyCancerGenomeClinicalTrial; TdgClinicalTrial; TEND; COSMIC; PRISM; ChEMBL; MyCancerGenome; CIViC; ClearityFoundationBiomarkers; MOAlmanac; CGI; FDA; GuideToPharmacology; OncoKB; DoCM,87,72,15,67,5,5,43
+EGFR,geldanamycin,GELDANAMYCIN,geldanamycin,,ClinPGx,4,1,3,1,0,1,1
+EGFR,imatinib,IMATINIB,imatinib,,ClinPGx,6,3,3,3,0,3,3
+EGFR,osimertinib,OSIMERTINIB,osimertinib,inhibitor,Drug Repurposing Hub; CIViC; GuideToPharmacology; TTD; MOAlmanac; FDA; ClinPGx; OncoKB; CGI; ChEMBL; PRISM; COSMIC,1,1,0,1,0,1,1
+EGFR,panitumumab,PANITUMUMAB,panitumumab,inhibitor; antibody,ChEMBL; ClearityFoundationBiomarkers; FDA; TALC; CGI; ClearityFoundationClinicalTrial; DoCM; CIViC; GuideToPharmacology; TTD; MyCancerGenome; TdgClinicalTrial; TEND,5,5,0,1,4,2,2
+EGFR,peginterferonalfa2a,PEGINTERFERON ALFA-2A,peginterferon alfa-2a,,ClinPGx,1,1,0,1,0,1,1
+EGFR,peginterferonalfa2b,PEGINTERFERON ALFA-2B,peginterferon alfa-2b,,ClinPGx,1,1,0,1,0,1,1
+EGFR,ribavirin,RIBAVIRIN,ribavirin,,ClinPGx,1,1,0,1,0,1,1
+EGFR,sorafenib,SORAFENIB,sorafenib,,DTC; TTD,12,3,9,2,1,2,1
+EGFR,tegafur,TEGAFUR,tegafur,,ClinPGx,1,1,0,1,0,1,1
+ERBB2,carboplatin,CARBOPLATIN,carboplatin,,ClinPGx; MOAlmanac; CIViC,1,1,0,1,0,1,1
+ERBB2,trastuzumab,TRASTUZUMAB,trastuzumab,antibody; inhibitor,GuideToPharmacology; TTD; MOAlmanac; TdgClinicalTrial; FDA; DoCM; ChEMBL; CIViC; ClearityFoundationClinicalTrial; NCI; OncoKB; MyCancerGenome; CGI; TALC,8,5,3,3,2,2,4
+TP53,capecitabine,CAPECITABINE,capecitabine,,ClinPGx; CIViC,1,1,0,1,0,1,1
+TP53,carboplatin,CARBOPLATIN,carboplatin,,CKB-CORE; CIViC,1,1,0,0,1,1,1
+TP53,cisplatin,CISPLATIN,cisplatin,,CIViC; NCI; CGI; CKB-CORE,7,7,0,4,3,1,5
+TP53,epirubicin,EPIRUBICIN,epirubicin,,ClinPGx; CKB-CORE,1,1,0,1,0,1,1
+TP53,fluorouracil,FLUOROURACIL,fluorouracil,,DTC; CKB-CORE; ClinPGx,4,4,0,4,0,2,4
+TP53,levonorgestrel,LEVONORGESTREL,levonorgestrel,,ClinPGx,1,1,0,1,0,1,1
+TP53,oxaliplatin,OXALIPLATIN,oxaliplatin,,PRISM; ClinPGx; CIViC,1,1,0,1,0,1,1

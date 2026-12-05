@@ -1,0 +1,262 @@
+Network,Drug,Number_of_Genes,Associated_Genes
+comprehensive,abirateroneacetate,2,BRCA1; TP53
+comprehensive,bevacizumab,3,BRCA1; EGFR; TP53
+comprehensive,carboplatin,4,BRCA1; EGFR; ERBB2; TP53
+comprehensive,cediranib,2,BRCA1; ERBB2
+comprehensive,chemblchembl1214407,2,BRCA1; TP53
+comprehensive,chemblchembl587620,2,BRCA1; TP53
+comprehensive,cisplatin,4,BRCA1; EGFR; ERBB2; TP53
+comprehensive,daunorubicinhydrochloride,2,BRCA1; TP53
+comprehensive,doxorubicinhydrochloride,3,BRCA1; ERBB2; TP53
+comprehensive,emodin,3,BRCA1; ERBB2; TP53
+comprehensive,enzalutamide,2,BRCA1; TP53
+comprehensive,gemcitabine,3,BRCA1; ERBB2; TP53
+comprehensive,mitomycin,2,BRCA1; TP53
+comprehensive,mitoxantronehydrochloride,2,BRCA1; TP53
+comprehensive,olaparib,3,BRCA1; ERBB2; TP53
+comprehensive,ononin,2,BRCA1; TP53
+comprehensive,oxaliplatin,3,BRCA1; ERBB2; TP53
+comprehensive,paclitaxelproteinbound,4,BRCA1; EGFR; ERBB2; TP53
+comprehensive,platinumcompound,2,BRCA1; ERBB2
+comprehensive,quinalizarin,2,BRCA1; TP53
+comprehensive,resveratrol,2,BRCA1; TP53
+comprehensive,sacituzumabgovitecan,2,BRCA1; ERBB2
+comprehensive,talazoparib,3,BRCA1; EGFR; ERBB2
+comprehensive,tamoxifencitrate,3,BRCA1; ERBB2; TP53
+comprehensive,acalabrutinib,3,EGFR; ERBB2; TP53
+comprehensive,aee788,2,EGFR; ERBB2
+comprehensive,afatinib,2,EGFR; ERBB2
+comprehensive,afatinibdimaleate,2,EGFR; ERBB2
+comprehensive,alisertib,2,EGFR; ERBB2
+comprehensive,allitinib,2,EGFR; ERBB2
+comprehensive,antiegfrher2her3monoclonalantibodymixturesym013,2,EGFR; ERBB2
+comprehensive,av412,2,EGFR; ERBB2
+comprehensive,bi4142,2,EGFR; ERBB2
+comprehensive,bizrolertinib,2,EGFR; ERBB2
+comprehensive,bms599626,2,EGFR; ERBB2
+comprehensive,bms690514,2,EGFR; ERBB2
+comprehensive,brigatinib,2,EGFR; TP53
+comprehensive,canertinib,2,EGFR; ERBB2
+comprehensive,canertinibdihydrochloride,2,EGFR; ERBB2
+comprehensive,cenisertib,2,EGFR; ERBB2
+comprehensive,cetuximab,3,EGFR; ERBB2; TP53
+comprehensive,cipatinib,2,EGFR; ERBB2
+comprehensive,compound38pmid24915291,2,EGFR; ERBB2
+comprehensive,crizotinib,3,EGFR; ERBB2; TP53
+comprehensive,cudc101,2,EGFR; ERBB2
+comprehensive,curcumin,2,EGFR; ERBB2
+comprehensive,dacomitinib,2,EGFR; ERBB2
+comprehensive,dacomitinibanhydrous,2,EGFR; ERBB2
+comprehensive,dasatinibanhydrous,2,EGFR; ERBB2
+comprehensive,dimethylcurcumin,2,EGFR; ERBB2
+comprehensive,egfrerbb2erbb4inhibitor,2,EGFR; ERBB2
+comprehensive,egfrerbb2inhibitor,2,EGFR; ERBB2
+comprehensive,egfrmutantselectiveinhibitorwz4002,2,EGFR; ERBB2
+comprehensive,erlotinib,3,EGFR; ERBB2; TP53
+comprehensive,falnidamol,2,EGFR; ERBB2
+comprehensive,fenofibratemicronized,2,EGFR; TP53
+comprehensive,fluorouracil,3,EGFR; ERBB2; TP53
+comprehensive,gefitinib,2,EGFR; ERBB2
+comprehensive,genistein,2,EGFR; TP53
+comprehensive,gouml6976,2,EGFR; ERBB2
+comprehensive,gw843682x,2,EGFR; ERBB2
+comprehensive,ibrutinib,3,EGFR; ERBB2; TP53
+comprehensive,ilorasertib,2,EGFR; ERBB2
+comprehensive,ipilimumab,2,EGFR; TP53
+comprehensive,jnj26483327,2,EGFR; ERBB2
+comprehensive,kbp5209,2,EGFR; ERBB2
+comprehensive,lapatinib,2,EGFR; ERBB2
+comprehensive,lapatinibditosylate,2,EGFR; ERBB2
+comprehensive,methylcurcumin,2,EGFR; ERBB2
+comprehensive,mifanertinib,2,EGFR; ERBB2
+comprehensive,momelotinib,2,EGFR; ERBB2
+comprehensive,mubritinib,2,EGFR; ERBB2
+comprehensive,multikinaseinhibitoraee788,2,EGFR; ERBB2
+comprehensive,neratinib,2,EGFR; ERBB2
+comprehensive,neratinibmaleate,2,EGFR; ERBB2
+comprehensive,nivolumab,3,EGFR; ERBB2; TP53
+comprehensive,noleoyldopamine,2,EGFR; TP53
+comprehensive,nvptae684,2,EGFR; ERBB2
+comprehensive,oric114,2,EGFR; ERBB2
+comprehensive,osimertinib,3,EGFR; ERBB2; TP53
+comprehensive,paclitaxel,3,EGFR; ERBB2; TP53
+comprehensive,panherkinaseinhibitorac480,2,EGFR; ERBB2
+comprehensive,panitumumab,2,EGFR; TP53
+comprehensive,pd166285,2,EGFR; TP53
+comprehensive,pd168393,2,EGFR; ERBB2
+comprehensive,pelitinib,2,EGFR; ERBB2
+comprehensive,pembrolizumab,3,EGFR; ERBB2; TP53
+comprehensive,pertuzumab,2,EGFR; ERBB2
+comprehensive,pirotinib,2,EGFR; ERBB2
+comprehensive,pki166,2,EGFR; ERBB2
+comprehensive,plumbagin,3,EGFR; ERBB2; TP53
+comprehensive,poziotinib,2,EGFR; ERBB2
+comprehensive,pyrotinib,2,EGFR; ERBB2
+comprehensive,ribavirin,2,EGFR; TP53
+comprehensive,rociletinib,2,EGFR; ERBB2
+comprehensive,s222611,2,EGFR; ERBB2
+comprehensive,sapitinib,2,EGFR; ERBB2
+comprehensive,selatinib,2,EGFR; ERBB2
+comprehensive,sevabertinib,2,EGFR; ERBB2
+comprehensive,sirolimus,3,EGFR; ERBB2; TP53
+comprehensive,sorafenib,2,EGFR; TP53
+comprehensive,sotrastaurin,2,EGFR; ERBB2
+comprehensive,tak285,2,EGFR; ERBB2
+comprehensive,tamatinib,2,EGFR; ERBB2
+comprehensive,tarloxotinib,2,EGFR; ERBB2
+comprehensive,tesevatinib,2,EGFR; ERBB2
+comprehensive,trastuzumab,2,EGFR; ERBB2
+comprehensive,tucatinib,2,EGFR; ERBB2
+comprehensive,tuxobertinib,2,EGFR; ERBB2
+comprehensive,vandetanib,2,EGFR; ERBB2
+comprehensive,varlitinib,2,EGFR; ERBB2
+comprehensive,zongertinib,2,EGFR; ERBB2
+comprehensive,abemaciclib,2,ERBB2; TP53
+comprehensive,alpelisib,2,ERBB2; TP53
+comprehensive,capecitabine,2,ERBB2; TP53
+comprehensive,capivasertib,2,ERBB2; TP53
+comprehensive,chlorambucil,2,ERBB2; TP53
+comprehensive,diethylstilbestrol,2,ERBB2; TP53
+comprehensive,docetaxel,2,ERBB2; TP53
+comprehensive,docetaxelanhydrous,2,ERBB2; TP53
+comprehensive,doxorubicin,2,ERBB2; TP53
+comprehensive,edodekinalfa,2,ERBB2; TP53
+comprehensive,fulvestrant,2,ERBB2; TP53
+comprehensive,irinotecanhydrochloride,2,ERBB2; TP53
+comprehensive,masoprocol,2,ERBB2; TP53
+comprehensive,mechlorethaminehydrochloride,2,ERBB2; TP53
+comprehensive,multineoepitopevaccineose2101,2,ERBB2; TP53
+comprehensive,palbociclib,2,ERBB2; TP53
+comprehensive,tamoxifen,2,ERBB2; TP53
+comprehensive,trifluridine,2,ERBB2; TP53
+comprehensive,vitamink3,2,ERBB2; TP53
+comprehensive,vorinostat,2,ERBB2; TP53
+conservative,abirateroneacetate,2,BRCA1; TP53
+conservative,bevacizumab,3,BRCA1; EGFR; TP53
+conservative,carboplatin,4,BRCA1; EGFR; ERBB2; TP53
+conservative,cediranib,2,BRCA1; ERBB2
+conservative,chemblchembl1214407,2,BRCA1; TP53
+conservative,chemblchembl587620,2,BRCA1; TP53
+conservative,cisplatin,4,BRCA1; EGFR; ERBB2; TP53
+conservative,daunorubicinhydrochloride,2,BRCA1; TP53
+conservative,doxorubicinhydrochloride,3,BRCA1; ERBB2; TP53
+conservative,emodin,3,BRCA1; ERBB2; TP53
+conservative,enzalutamide,2,BRCA1; TP53
+conservative,gemcitabine,3,BRCA1; ERBB2; TP53
+conservative,mitomycin,2,BRCA1; TP53
+conservative,mitoxantronehydrochloride,2,BRCA1; TP53
+conservative,olaparib,3,BRCA1; ERBB2; TP53
+conservative,ononin,2,BRCA1; TP53
+conservative,oxaliplatin,3,BRCA1; ERBB2; TP53
+conservative,paclitaxelproteinbound,4,BRCA1; EGFR; ERBB2; TP53
+conservative,platinumcompound,2,BRCA1; ERBB2
+conservative,quinalizarin,2,BRCA1; TP53
+conservative,resveratrol,2,BRCA1; TP53
+conservative,sacituzumabgovitecan,2,BRCA1; ERBB2
+conservative,talazoparib,3,BRCA1; EGFR; ERBB2
+conservative,tamoxifencitrate,3,BRCA1; ERBB2; TP53
+conservative,acalabrutinib,3,EGFR; ERBB2; TP53
+conservative,aee788,2,EGFR; ERBB2
+conservative,afatinib,2,EGFR; ERBB2
+conservative,afatinibdimaleate,2,EGFR; ERBB2
+conservative,alisertib,2,EGFR; ERBB2
+conservative,allitinib,2,EGFR; ERBB2
+conservative,antiegfrher2her3monoclonalantibodymixturesym013,2,EGFR; ERBB2
+conservative,av412,2,EGFR; ERBB2
+conservative,bi4142,2,EGFR; ERBB2
+conservative,bizrolertinib,2,EGFR; ERBB2
+conservative,bms599626,2,EGFR; ERBB2
+conservative,bms690514,2,EGFR; ERBB2
+conservative,brigatinib,2,EGFR; TP53
+conservative,canertinib,2,EGFR; ERBB2
+conservative,canertinibdihydrochloride,2,EGFR; ERBB2
+conservative,cenisertib,2,EGFR; ERBB2
+conservative,cetuximab,3,EGFR; ERBB2; TP53
+conservative,cipatinib,2,EGFR; ERBB2
+conservative,compound38pmid24915291,2,EGFR; ERBB2
+conservative,crizotinib,3,EGFR; ERBB2; TP53
+conservative,cudc101,2,EGFR; ERBB2
+conservative,curcumin,2,EGFR; ERBB2
+conservative,dacomitinib,2,EGFR; ERBB2
+conservative,dacomitinibanhydrous,2,EGFR; ERBB2
+conservative,dasatinibanhydrous,2,EGFR; ERBB2
+conservative,dimethylcurcumin,2,EGFR; ERBB2
+conservative,egfrerbb2erbb4inhibitor,2,EGFR; ERBB2
+conservative,egfrerbb2inhibitor,2,EGFR; ERBB2
+conservative,egfrmutantselectiveinhibitorwz4002,2,EGFR; ERBB2
+conservative,erlotinib,3,EGFR; ERBB2; TP53
+conservative,falnidamol,2,EGFR; ERBB2
+conservative,fenofibratemicronized,2,EGFR; TP53
+conservative,fluorouracil,3,EGFR; ERBB2; TP53
+conservative,gefitinib,2,EGFR; ERBB2
+conservative,genistein,2,EGFR; TP53
+conservative,gouml6976,2,EGFR; ERBB2
+conservative,gw843682x,2,EGFR; ERBB2
+conservative,ibrutinib,3,EGFR; ERBB2; TP53
+conservative,ilorasertib,2,EGFR; ERBB2
+conservative,ipilimumab,2,EGFR; TP53
+conservative,jnj26483327,2,EGFR; ERBB2
+conservative,kbp5209,2,EGFR; ERBB2
+conservative,lapatinib,2,EGFR; ERBB2
+conservative,lapatinibditosylate,2,EGFR; ERBB2
+conservative,methylcurcumin,2,EGFR; ERBB2
+conservative,mifanertinib,2,EGFR; ERBB2
+conservative,momelotinib,2,EGFR; ERBB2
+conservative,mubritinib,2,EGFR; ERBB2
+conservative,multikinaseinhibitoraee788,2,EGFR; ERBB2
+conservative,neratinib,2,EGFR; ERBB2
+conservative,neratinibmaleate,2,EGFR; ERBB2
+conservative,nivolumab,3,EGFR; ERBB2; TP53
+conservative,noleoyldopamine,2,EGFR; TP53
+conservative,nvptae684,2,EGFR; ERBB2
+conservative,oric114,2,EGFR; ERBB2
+conservative,osimertinib,3,EGFR; ERBB2; TP53
+conservative,panherkinaseinhibitorac480,2,EGFR; ERBB2
+conservative,panitumumab,2,EGFR; TP53
+conservative,pd166285,2,EGFR; TP53
+conservative,pd168393,2,EGFR; ERBB2
+conservative,pelitinib,2,EGFR; ERBB2
+conservative,pembrolizumab,3,EGFR; ERBB2; TP53
+conservative,pertuzumab,2,EGFR; ERBB2
+conservative,pirotinib,2,EGFR; ERBB2
+conservative,pki166,2,EGFR; ERBB2
+conservative,plumbagin,3,EGFR; ERBB2; TP53
+conservative,poziotinib,2,EGFR; ERBB2
+conservative,pyrotinib,2,EGFR; ERBB2
+conservative,ribavirin,2,EGFR; TP53
+conservative,rociletinib,2,EGFR; ERBB2
+conservative,s222611,2,EGFR; ERBB2
+conservative,sapitinib,2,EGFR; ERBB2
+conservative,selatinib,2,EGFR; ERBB2
+conservative,sevabertinib,2,EGFR; ERBB2
+conservative,sirolimus,3,EGFR; ERBB2; TP53
+conservative,sorafenib,2,EGFR; TP53
+conservative,sotrastaurin,2,EGFR; ERBB2
+conservative,tak285,2,EGFR; ERBB2
+conservative,tamatinib,2,EGFR; ERBB2
+conservative,tarloxotinib,2,EGFR; ERBB2
+conservative,tesevatinib,2,EGFR; ERBB2
+conservative,trastuzumab,2,EGFR; ERBB2
+conservative,tucatinib,2,EGFR; ERBB2
+conservative,tuxobertinib,2,EGFR; ERBB2
+conservative,vandetanib,2,EGFR; ERBB2
+conservative,varlitinib,2,EGFR; ERBB2
+conservative,zongertinib,2,EGFR; ERBB2
+conservative,abemaciclib,2,ERBB2; TP53
+conservative,alpelisib,2,ERBB2; TP53
+conservative,capecitabine,2,ERBB2; TP53
+conservative,capivasertib,2,ERBB2; TP53
+conservative,chlorambucil,2,ERBB2; TP53
+conservative,diethylstilbestrol,2,ERBB2; TP53
+conservative,docetaxelanhydrous,2,ERBB2; TP53
+conservative,edodekinalfa,2,ERBB2; TP53
+conservative,fulvestrant,2,ERBB2; TP53
+conservative,irinotecanhydrochloride,2,ERBB2; TP53
+conservative,masoprocol,2,ERBB2; TP53
+conservative,mechlorethaminehydrochloride,2,ERBB2; TP53
+conservative,multineoepitopevaccineose2101,2,ERBB2; TP53
+conservative,palbociclib,2,ERBB2; TP53
+conservative,tamoxifen,2,ERBB2; TP53
+conservative,trifluridine,2,ERBB2; TP53
+conservative,vitamink3,2,ERBB2; TP53
+conservative,vorinostat,2,ERBB2; TP53

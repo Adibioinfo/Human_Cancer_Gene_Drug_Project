@@ -1,0 +1,9 @@
+Network,Gene,Drug_Associations,Total_Drug_Nodes,Bipartite_Normalized_Connectivity
+comprehensive,BRCA1,97,892,0.10874439461883408
+comprehensive,EGFR,297,892,0.3329596412556054
+comprehensive,ERBB2,189,892,0.21188340807174888
+comprehensive,TP53,467,892,0.523542600896861
+conservative,BRCA1,97,886,0.10948081264108352
+conservative,EGFR,294,886,0.33182844243792325
+conservative,ERBB2,186,886,0.20993227990970656
+conservative,TP53,463,886,0.5225733634311512

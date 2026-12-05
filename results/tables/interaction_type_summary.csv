@@ -1,0 +1,14 @@
+Gene,Interaction_Type,Count
+EGFR,antibody,8
+EGFR,binder,3
+EGFR,inhibitor,144
+EGFR,modulator,4
+EGFR,negative modulator,1
+ERBB2,antibody,4
+ERBB2,binder,7
+ERBB2,inhibitor,53
+ERBB2,modulator,1
+ERBB2,vaccine,1
+TP53,activator,1
+TP53,inhibitor,1
+TP53,vaccine,2

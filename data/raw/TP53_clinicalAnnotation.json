@@ -1,0 +1,432 @@
+{
+    "data": [
+        {
+            "id": 1451151380,
+            "accessionId": "PA166210441",
+            "allelePhenotypes": [
+                {
+                    "id": 1451239061,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CC genotype may have increased response when treated with platinum drugs as compared to patients with the GG genotype. Other genetic and clinical factors may also influence a patient's response to platinum drugs."
+                },
+                {
+                    "id": 1451239062,
+                    "allele": "CG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CG genotype may have decreased response when treated with platinum drugs as compared to patients with the CC genotype although evidence is contradictory. Other genetic and clinical factors may also influence a patient's response to platinum drugs."
+                },
+                {
+                    "id": 1451239063,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype may have decreased response when treated with platinum drugs as compared to patients with the CC genotype. Other genetic and clinical factors may also influence a patient's response to platinum drugs."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1451151385,
+                    "date": "2020-05-29T07:39:59.861-07:00",
+                    "description": "Created",
+                    "type": "Create",
+                    "version": 1
+                },
+                {
+                    "id": 1451239064,
+                    "date": "2020-08-05T07:04:45.635-07:00",
+                    "description": "Limited to platinum drugs",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451396318,
+                    "date": "2021-03-24T20:37:35.598-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1451239060,
+                "buildVersion": "GRCh38.p7",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1042522",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA36679",
+                        "symbol": "TP53",
+                        "name": "tumor protein p53"
+                    }
+                ],
+                "gpPosition": 7676154,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155173",
+                        "symbol": "rs1042522",
+                        "name": "rs1042522"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906624,
+                    "name": "[GRCh38]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.11",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11"
+                },
+                "refSeqPosition": 7676154,
+                "rsid": "rs1042522",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155173",
+                    "symbol": "rs1042522",
+                    "name": "rs1042522"
+                }
+            },
+            "name": "rs1042522 (TP53); Platinum compounds; overall survival (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371470",
+                    "symbol": "TP53 215C=",
+                    "name": "NM_000546.6(TP53):c.215C= (p.Pro72=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371471",
+                    "symbol": "TP53 215C>G",
+                    "name": "NM_000546.6(TP53):c.215C>G (p.Pro72Arg)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA164713176",
+                    "name": "Platinum compounds"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA166123207",
+                    "name": "Overall survival"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 5.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 827810873, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2021-03-21T05:34:41.116-07:00\", \"variantAnnotationId\": 827810856}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 827828143, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": -2.0, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2021-03-21T05:34:41.116-07:00\", \"variantAnnotationId\": 827828127}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1451150890, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2021-03-21T05:34:41.116-07:00\", \"variantAnnotationId\": 1451150880}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1449752743, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 3\", \"generatedDate\": \"2021-03-21T05:34:41.116-07:00\", \"variantAnnotationId\": 1449752734}], \"totalScore\": 5.0, \"vaScoreTotal\": 5.0, \"generatedDate\": \"2021-03-21T05:34:41.116-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1449270967,
+            "accessionId": "PA166178485",
+            "allelePhenotypes": [
+                {
+                    "id": 1449270969,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with breast cancer and the CC genotype may have an increased risk of developing neutropenia when treated with cyclophosphamide, epirubicin and fluorouracil as compared to patients with the CT or TT genotypes. Other genetic and clinical factors may also affect a patient's risk of developing neutropenia."
+                },
+                {
+                    "id": 1449270970,
+                    "allele": "CT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with breast cancer and the CT genotype may have an increased risk of developing neutropenia when treated with cyclophosphamide, epirubicin and fluorouracil as compared to patients with the TT genotype, but a decreased risk compared to patients with the CC genotype. Other genetic and clinical factors may also affect a patient's risk of developing neutropenia."
+                },
+                {
+                    "id": 1449270971,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with breast cancer and the TT genotype may have a decreased risk of developing neutropenia when treated with cyclophosphamide, epirubicin and fluorouracil as compared to patients with the CC or CT genotypes. Other genetic and clinical factors may also affect a patient's risk of developing neutropenia."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1449270968,
+                    "date": "2018-04-11T15:15:00.214-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1449764412,
+                    "date": "2018-11-05T14:23:57.12-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451395510,
+                    "date": "2021-03-24T20:31:25.259-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1449270972,
+                "buildVersion": "GRCh37.p13",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs4968187",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA36679",
+                        "symbol": "TP53",
+                        "name": "tumor protein p53"
+                    }
+                ],
+                "gpPosition": 7572442,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166178409",
+                        "symbol": "rs4968187",
+                        "name": "rs4968187"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs4968187",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166178409",
+                    "symbol": "rs4968187",
+                    "name": "rs4968187"
+                }
+            },
+            "name": "rs4968187 (TP53); cyclophosphamide, epirubicin and fluorouracil; Breast Neoplasms and Neutropenia (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166392575",
+                    "symbol": "TP53 *485G=",
+                    "name": "NM_000546.6(TP53):c.*485G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166392576",
+                    "symbol": "TP53 *485G>A",
+                    "name": "NM_000546.6(TP53):c.*485G>A"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449165",
+                    "name": "cyclophosphamide"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449476",
+                    "name": "epirubicin"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA128406956",
+                    "name": "fluorouracil"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443560",
+                    "name": "Breast Neoplasms"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445113",
+                    "name": "Neutropenia"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 0.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": 1449270713, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 1.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:43:02.532-07:00\", \"variantAnnotationId\": 1449270711}], \"totalScore\": 0.0, \"vaScoreTotal\": 0.0, \"generatedDate\": \"2021-03-21T05:43:02.532-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 1451151340,
+            "accessionId": "PA166210421",
+            "allelePhenotypes": [
+                {
+                    "id": 1451151342,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CC genotype may have decreased but not absent risk for toxicity when treated with antineoplastic agents as compared to patients with the CG or GG genotype. Other genetic and clinical factors may also influence a patient's response to antineoplastic agents."
+                },
+                {
+                    "id": 1451151343,
+                    "allele": "CG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CG genotype may have decreased but not absent risk for toxicity when treated with antineoplastic agents as compared to patients with the GG genotype although . Other genetic and clinical factors may also influence a patient's response to antineoplastic agents."
+                },
+                {
+                    "id": 1451151344,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype may have increased risk for toxicity when treated with antineoplastic agents as compared to patients with the CC or CG genotype. Other genetic and clinical factors may also influence a patient's response to antineoplastic agents."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1451151360,
+                    "date": "2020-05-29T00:00:00-07:00",
+                    "description": "This annotation replaces the combined toxicity and efficacy annotation 655386635",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451151345,
+                    "date": "2020-05-29T07:17:39.108-07:00",
+                    "description": "Created",
+                    "type": "Create",
+                    "version": 1
+                },
+                {
+                    "id": 1451396317,
+                    "date": "2021-03-24T20:37:35.13-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1451151341,
+                "buildVersion": "GRCh38.p7",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1042522",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA36679",
+                        "symbol": "TP53",
+                        "name": "tumor protein p53"
+                    }
+                ],
+                "gpPosition": 7676154,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155173",
+                        "symbol": "rs1042522",
+                        "name": "rs1042522"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906624,
+                    "name": "[GRCh38]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.11",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11"
+                },
+                "refSeqPosition": 7676154,
+                "rsid": "rs1042522",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155173",
+                    "symbol": "rs1042522",
+                    "name": "rs1042522"
+                }
+            },
+            "name": "rs1042522 (TP53); antineoplastic agents; Drug Toxicity (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371470",
+                    "symbol": "TP53 215C=",
+                    "name": "NM_000546.6(TP53):c.215C= (p.Pro72=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371471",
+                    "symbol": "TP53 215C>G",
+                    "name": "NM_000546.6(TP53):c.215C>G (p.Pro72Arg)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA452621",
+                    "name": "antineoplastic agents"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443937",
+                    "name": "Drug Toxicity"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.75,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 769245655, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.0, \"step4Score\": 0.5, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"variantAnnotationId\": 769245653}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 827828112, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": -2.0, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"variantAnnotationId\": 827828096}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 655386331, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"variantAnnotationId\": 655386329}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 1448263743, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": -1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"variantAnnotationId\": 1448263741}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 1448263783, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": -1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"variantAnnotationId\": 1448263781}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1449718198, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.75, \"step4Score\": 0.5, \"totalScore\": 3.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"variantAnnotationId\": 1449718196}], \"totalScore\": 2.75, \"vaScoreTotal\": 2.75, \"generatedDate\": \"2021-03-21T05:34:42.501-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        }
+    ],
+    "status": "success"
+}

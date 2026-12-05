@@ -1,0 +1,314 @@
+{
+    "data": [
+        {
+            "id": 1449146683,
+            "accessionId": "PA166175091",
+            "alleleGenotype": "A",
+            "comparison": "G",
+            "description": "not significant after Bonferroni correction.Toxicity were defined by the occurrence of grade 3 or 4 adverse events including the occurrence of neutropenia, leukopenia, anemia or thrombocytopenia (hematologic toxicity), while gastrointestinal toxicity was characterized as nausea or vomiting.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1449146691,
+                    "date": "2017-11-15T04:17:13.255-08:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1450364820,
+                    "date": "2019-01-29T09:05:39.253-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "isAssociated": false,
+            "isPlural": false,
+            "literature": {
+                "id": 15099647,
+                "title": "The association of genetic variations in DNA repair pathways with severe toxicities in NSCLC patients undergoing platinum-based chemotherapy.",
+                "_sameAs": "https://www.ncbi.nlm.nih.gov/pubmed/28791697",
+                "authors": [
+                    "Zheng Yi",
+                    "Deng Zheng",
+                    "Yin Jiye",
+                    "Wang Shiming",
+                    "Lu Daru",
+                    "Wen Xiaoke",
+                    "Li Xiangping",
+                    "Xiao Di",
+                    "Hu Chengping",
+                    "Chen Xiang",
+                    "Zhang Wei",
+                    "Zhou Honghao",
+                    "Liu Zhaoqian"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1449284986,
+                        "resource": "PubMed",
+                        "resourceId": "28791697",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/28791697"
+                    },
+                    {
+                        "id": 1449284987,
+                        "resource": "DOI",
+                        "resourceId": "10.1002/ijc.30921",
+                        "_url": "https://doi.org/10.1002%2Fijc.30921"
+                    }
+                ],
+                "day": -1,
+                "journal": "International journal of cancer",
+                "month": 12,
+                "objCls": "Literature",
+                "page": "2336-2347",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2017-12-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "141",
+                "year": 2017
+            },
+            "location": {
+                "id": 1449146689,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs799917",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA25411",
+                        "symbol": "BRCA1",
+                        "name": "BRCA1 DNA repair associated"
+                    }
+                ],
+                "gpPosition": 41244936,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155167",
+                        "symbol": "rs799917",
+                        "name": "rs799917"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1449146690,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_007294.3",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_007294.3"
+                },
+                "refSeqPosition": 2612,
+                "rsid": "rs799917",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155167",
+                    "symbol": "rs799917",
+                    "name": "rs799917"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantPhenotypeAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "phenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "phenotypes": [
+                {
+                    "id": 1449146687,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA444395",
+                        "name": "Hematologic Disorder"
+                    },
+                    "phenotypeContext": "Side Effect"
+                }
+            ],
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1449146688,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443622",
+                        "name": "Non-Small Cell Lung Carcinoma"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 769229662,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in people with",
+                "termId": "variantAnnotationPhenotypeConnWords3:769229662",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375760",
+                    "symbol": "BRCA1 2612C=",
+                    "name": "NM_007294.4(BRCA1):c.2612C= (p.Pro871=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375761",
+                    "symbol": "BRCA1 2612C>T",
+                    "name": "NM_007294.4(BRCA1):c.2612C>T (p.Pro871Leu)"
+                }
+            ],
+            "relatedChemicals": [],
+            "score": -2.75,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": -1.0,
+                "chosenSpId": 1449146686,
+                "step1Score": 1.0,
+                "step2Score": 0.5,
+                "step3Score": 0.75,
+                "step4Score": 0.5,
+                "totalScore": -2.75,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-20T21:56:48.707-07:00",
+                "variantAnnotationId": 1449146683
+            },
+            "sentence": "Allele A is not associated with Hematologic Diseases in people with Carcinoma, Non-Small-Cell Lung as compared to allele G.",
+            "sequenceLocation": {
+                "id": 1448027705,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 41244936,
+                "end": 41244936,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "G",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "A"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229667,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "no",
+                "termId": "variantAnnotationSignificance:769229667",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1449146686,
+                    "characteristics": "discovery cohorts",
+                    "characteristicsType": "Study Cohort",
+                    "confidenceIntervalStart": 0.196,
+                    "confidenceIntervalStop": 0.967,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [
+                            "East Asian"
+                        ],
+                        "mixed": false,
+                        "unknown": false
+                    },
+                    "populationTypes": [
+                        {
+                            "id": 1183702745,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "men",
+                            "termId": "populationType:1183702745",
+                            "valid": true
+                        },
+                        {
+                            "id": 1183702746,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "women",
+                            "termId": "populationType:1183702746",
+                            "valid": true
+                        }
+                    ],
+                    "pvalue": 0.041,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.041",
+                    "ratioStat": 0.436,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 437,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        }
+    ],
+    "status": "success"
+}

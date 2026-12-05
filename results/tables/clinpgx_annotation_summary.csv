@@ -1,0 +1,8 @@
+Gene_Query,Endpoint,Annotation_Count
+BRCA1,variantAnnotation,1
+EGFR,clinicalAnnotation,21
+EGFR,variantAnnotation,125
+ERBB2,clinicalAnnotation,2
+ERBB2,variantAnnotation,7
+TP53,clinicalAnnotation,3
+TP53,variantAnnotation,16

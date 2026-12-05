@@ -1,0 +1,23 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Backup files
+*.pre_sort_backup
+*.bak
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Internal project review files
+figure_comparison_contact_sheet.png
+project_file_inventory.txt

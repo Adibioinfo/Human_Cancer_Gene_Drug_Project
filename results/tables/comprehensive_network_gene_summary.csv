@@ -1,0 +1,5 @@
+Gene,Drug_Degree,DGIdb_Supported_Edges,ClinPGx_Supported_Edges,Single_Drug_ClinPGx_Edges,Regimen_Derived_ClinPGx_Edges
+BRCA1,97,97,0,0,0
+EGFR,297,294,18,9,12
+ERBB2,189,186,5,1,5
+TP53,467,463,11,3,9

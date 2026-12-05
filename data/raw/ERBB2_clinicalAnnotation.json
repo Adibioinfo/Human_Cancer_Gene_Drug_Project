@@ -1,0 +1,281 @@
+{
+    "data": [
+        {
+            "id": 655385033,
+            "accessionId": "PA166134212",
+            "allelePhenotypes": [
+                {
+                    "id": 655385036,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AA genotype may have decreased risk of cardiotoxicity in breast cancer patients treated with trastuzumab as compared to patients with the AG genotype. Other genetic and clinical factors may also influence a patient's risk of toxicity."
+                },
+                {
+                    "id": 655385035,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AG genotype may have increased risk of cardiotoxicity in breast cancer patients treated with trastuzumab as compared to patients with the AA genotype. Other genetic and clinical factors may also influence a patient's risk of toxicity."
+                },
+                {
+                    "id": 655385034,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Cardiotox was not not found in GG group in this small study. The GG genotype  (Val form) is more sensitive to trastuzamab in vitro. There was no link between tumor response or survival and HER2 genotype in clinical study."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448119653,
+                    "date": "2016-07-11T15:43:35.835-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1449764119,
+                    "date": "2018-11-05T14:23:46.779-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451392454,
+                    "date": "2021-03-24T20:09:19.696-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 981239414,
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879587,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs1136201",
+                "tagGene": true,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "name": "rs1136201 (ERBB2); trastuzumab; Breast Neoplasms and Drug Toxicity (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375891",
+                    "symbol": "ERBB2 1963A=",
+                    "name": "NM_004448.4(ERBB2):c.1963A= (p.Ile655=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443560",
+                    "name": "Breast Neoplasms"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443937",
+                    "name": "Drug Toxicity"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.25,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 613977314, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:19:08.626-07:00\", \"variantAnnotationId\": 613977311}], \"totalScore\": 2.25, \"vaScoreTotal\": 2.25, \"generatedDate\": \"2021-03-21T04:19:08.626-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 1449713682,
+            "accessionId": "PA166179830",
+            "allelePhenotypes": [
+                {
+                    "id": 1449713684,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AA genotype and breast cancer may have an increased response to treatment with carboplatin, docetaxel and trastuzumab as compared to patients with the AG or GG genotypes. Other genetic and clinical factors may also affect a patient's response to carboplatin, docetaxel and trastuzumab."
+                },
+                {
+                    "id": 1449713685,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AG genotype and breast cancer may have a decreased response to treatment with carboplatin, docetaxel and trastuzumab as compared to patients with the AA genotype. Other genetic and clinical factors may also affect a patient's response to carboplatin, docetaxel and trastuzumab."
+                },
+                {
+                    "id": 1449713686,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype and breast cancer may have a decreased response to treatment with carboplatin, docetaxel and trastuzumab as compared to patients with the AA genotype. Other genetic and clinical factors may also affect a patient's response to carboplatin, docetaxel and trastuzumab."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1449713683,
+                    "date": "2018-08-06T10:27:46.831-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1451395627,
+                    "date": "2021-03-24T20:32:18.479-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1449713687,
+                "buildVersion": "GRCh37.p13",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1448263739,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_001005862.2",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001005862.2"
+                },
+                "refSeqPosition": 1873,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "name": "rs1136201 (ERBB2); carboplatin, docetaxel and trastuzumab; Breast Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375891",
+                    "symbol": "ERBB2 1963A=",
+                    "name": "NM_004448.4(ERBB2):c.1963A= (p.Ile655=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA448803",
+                    "name": "carboplatin"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449383",
+                    "name": "docetaxel"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443560",
+                    "name": "Breast Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1449713610, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:07:07.755-07:00\", \"variantAnnotationId\": 1449713604}], \"totalScore\": 2.5, \"vaScoreTotal\": 2.5, \"generatedDate\": \"2021-03-21T04:07:07.755-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        }
+    ],
+    "status": "success"
+}

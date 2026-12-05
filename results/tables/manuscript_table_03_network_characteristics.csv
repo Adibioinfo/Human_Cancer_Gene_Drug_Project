@@ -1,0 +1,3 @@
+Network,Gene_Nodes,Drug_Nodes,Total_Nodes,Edges,Connected_Components,Bipartite,Isolated_Nodes
+Comprehensive,4,892,896,1050,1,True,0
+Conservative,4,886,890,1040,1,True,0

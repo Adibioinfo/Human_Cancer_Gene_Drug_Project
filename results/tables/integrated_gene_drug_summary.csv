@@ -1,0 +1,5 @@
+Gene_Symbol,DGIdb_Pairs,Pairs_With_ClinPGx_Evidence,Total_ClinPGx_Evidence
+BRCA1,97,0,0
+EGFR,294,15,180
+ERBB2,186,2,9
+TP53,463,7,16

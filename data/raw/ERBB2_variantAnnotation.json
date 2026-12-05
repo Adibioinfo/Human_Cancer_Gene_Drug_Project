@@ -1,0 +1,2320 @@
+{
+    "data": [
+        {
+            "id": 613977311,
+            "accessionId": "PA166136575",
+            "alleleGenotype": "G",
+            "connWords1": {
+                "id": 769229670,
+                "resource": "Drug Connecting words 1",
+                "synonyms": [],
+                "term": "response to",
+                "termId": "variantAnnotationDrugConnWords1:769229670",
+                "valid": true
+            },
+            "description": "is associated with cardiotoxicity in breast cancer patients treated with trastuzumab.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1450363323,
+                    "date": "2019-01-29T08:59:33.587-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "isAssociated": true,
+            "isPlural": false,
+            "literature": {
+                "id": 6343898,
+                "title": "Role of the HER2 [Ile655Val] genetic polymorphism in tumorogenesis and in the risk of trastuzumab-related cardiotoxicity.",
+                "_sameAs": "https://www.ncbi.nlm.nih.gov/pubmed/17693647",
+                "authors": [
+                    "Beauclair S",
+                    "Formento P",
+                    "Fischel J L",
+                    "Lescaut W",
+                    "Largillier R",
+                    "Chamorey E",
+                    "Hofman P",
+                    "Ferrero J M",
+                    "Pag\u00e8s G",
+                    "Milano G"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 569424643,
+                        "resource": "PubMed",
+                        "resourceId": "17693647",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/17693647"
+                    },
+                    {
+                        "id": 1449244267,
+                        "resource": "DOI",
+                        "resourceId": "10.1093/annonc/mdm181",
+                        "_url": "https://doi.org/10.1093%2Fannonc%2Fmdm181"
+                    }
+                ],
+                "day": -1,
+                "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+                "month": 8,
+                "objCls": "Literature",
+                "page": "1335-41",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2007-08-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "18",
+                "year": 2007
+            },
+            "location": {
+                "id": 613977310,
+                "buildVersion": "hg19",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantDrugAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "populationPhenotypes": [],
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "score": 2.25,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": 1.0,
+                "chosenSpId": 613977314,
+                "step1Score": 1.0,
+                "step2Score": 1.0,
+                "step3Score": 0.25,
+                "step4Score": 0.0,
+                "totalScore": 2.25,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-20T23:28:37.441-07:00",
+                "variantAnnotationId": 613977311
+            },
+            "sentence": "Allele G is associated with response to trastuzumab.",
+            "sequenceLocation": {
+                "id": 1448028312,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37879588,
+                "end": 37879588,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "A",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "G"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229666,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "yes",
+                "termId": "variantAnnotationSignificance:769229666",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 613977314,
+                    "characteristicsType": "Unknown",
+                    "confidenceIntervalStart": -1.0,
+                    "confidenceIntervalStop": -1.0,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [
+                            "European"
+                        ],
+                        "mixed": false,
+                        "unknown": false
+                    },
+                    "populationTypes": [],
+                    "pvalue": 0.0058,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.0058",
+                    "ratioStat": -1.0,
+                    "ratioStatType": {
+                        "id": 1183624557,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "Unknown",
+                        "termId": "statAnalysis:1183624557",
+                        "valid": true
+                    },
+                    "studyCases": 61,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        },
+        {
+            "id": 1448994616,
+            "accessionId": "PA166170195",
+            "alleleGenotype": "G",
+            "comparison": "A",
+            "connWords1": {
+                "id": 769229641,
+                "resource": "Phenotype Connecting words 1",
+                "synonyms": [],
+                "term": "risk of",
+                "termId": "variantAnnotationPhenoConnWords1:769229641",
+                "valid": true
+            },
+            "connWords2": {
+                "id": 769229659,
+                "resource": "Phenotype or Gene to Drug Connecting Words",
+                "synonyms": [],
+                "term": "when treated with",
+                "termId": "variantAnnotationPhenotypeConnWords2:769229659",
+                "valid": true
+            },
+            "description": "Decline in the left ventricular ejection fraction (LVEF) was assessed as marker.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1448994627,
+                    "date": "2017-09-14T13:54:59.696-07:00",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "isAssociated": false,
+            "isPlural": false,
+            "literature": {
+                "id": 15099313,
+                "title": "Genome-wide association study of cardiotoxicity in the NCCTG N9831 (Alliance) adjuvant trastuzumab trial.",
+                "_sameAs": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5581215",
+                "authors": [
+                    "Serie Daniel J",
+                    "Crook Julia E",
+                    "Necela Brian M",
+                    "Dockter Travis J",
+                    "Wang Xue",
+                    "Asmann Yan W",
+                    "Fairweather DeLisa",
+                    "Bruno Katelyn A",
+                    "Colon-Otero Gerardo",
+                    "Perez Edith A",
+                    "Thompson E Aubrey",
+                    "Norton Nadine"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1449289968,
+                        "resource": "PubMed Central",
+                        "resourceId": "PMC5581215",
+                        "_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5581215"
+                    },
+                    {
+                        "id": 1449289967,
+                        "resource": "PubMed",
+                        "resourceId": "28763429",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/28763429"
+                    },
+                    {
+                        "id": 1449289969,
+                        "resource": "DOI",
+                        "resourceId": "10.1097/FPC.0000000000000302",
+                        "_url": "https://doi.org/10.1097%2FFPC.0000000000000302"
+                    }
+                ],
+                "day": -1,
+                "journal": "Pharmacogenetics and genomics",
+                "month": 10,
+                "objCls": "Literature",
+                "page": "378-385",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2017-10-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "27",
+                "year": 2017
+            },
+            "location": {
+                "id": 1448994626,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1448263739,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_001005862.2",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001005862.2"
+                },
+                "refSeqPosition": 1873,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantPhenotypeAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "phenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "phenotypes": [
+                {
+                    "id": 1448994630,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA166128121",
+                        "name": "Cardiotoxicity"
+                    },
+                    "phenotypeContext": "Side Effect"
+                }
+            ],
+            "polarity": {
+                "id": 769229639,
+                "resource": "Polarity",
+                "synonyms": [],
+                "term": "increased",
+                "termId": "variantAnnotationPolarity:769229639",
+                "valid": true
+            },
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1448994631,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443560",
+                        "name": "Breast Neoplasms"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 827700064,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in women with",
+                "termId": "connWords3:827700064",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375891",
+                    "symbol": "ERBB2 1963A=",
+                    "name": "NM_004448.4(ERBB2):c.1963A= (p.Ile655=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449412",
+                    "name": "doxorubicin"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450761",
+                    "name": "paclitaxel"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "score": -2.0,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": -1.0,
+                "chosenSpId": 1448994629,
+                "step1Score": 1.0,
+                "step2Score": 0.0,
+                "step3Score": 1.0,
+                "step4Score": 0.0,
+                "totalScore": -2.0,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-20T22:58:04.093-07:00",
+                "variantAnnotationId": 1448994616
+            },
+            "sentence": "Allele G is not associated with increased risk of cardiotoxicity when treated with doxorubicin, paclitaxel and trastuzumab in women with Breast Neoplasms as compared to allele A.",
+            "sequenceLocation": {
+                "id": 1448028312,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37879588,
+                "end": 37879588,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "A",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "G"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229667,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "no",
+                "termId": "variantAnnotationSignificance:769229667",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1448994629,
+                    "characteristicsType": "Unknown",
+                    "confidenceIntervalStart": -1.0,
+                    "confidenceIntervalStop": -1.0,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "unknown": true
+                    },
+                    "populationTypes": [],
+                    "pvalue": 0.67,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.67",
+                    "ratioStat": -1.0,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 800,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        },
+        {
+            "id": 1448994639,
+            "accessionId": "PA166174770",
+            "alleleGenotype": "C",
+            "comparison": "G",
+            "connWords1": {
+                "id": 769229641,
+                "resource": "Phenotype Connecting words 1",
+                "synonyms": [],
+                "term": "risk of",
+                "termId": "variantAnnotationPhenoConnWords1:769229641",
+                "valid": true
+            },
+            "connWords2": {
+                "id": 769229659,
+                "resource": "Phenotype or Gene to Drug Connecting Words",
+                "synonyms": [],
+                "term": "when treated with",
+                "termId": "variantAnnotationPhenotypeConnWords2:769229659",
+                "valid": true
+            },
+            "description": "Decline in the left ventricular ejection fraction (LVEF) was assessed as marker.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1448994645,
+                    "date": "2017-09-14T13:59:12.704-07:00",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "isAssociated": false,
+            "isPlural": false,
+            "literature": {
+                "id": 15099313,
+                "title": "Genome-wide association study of cardiotoxicity in the NCCTG N9831 (Alliance) adjuvant trastuzumab trial.",
+                "_sameAs": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5581215",
+                "authors": [
+                    "Serie Daniel J",
+                    "Crook Julia E",
+                    "Necela Brian M",
+                    "Dockter Travis J",
+                    "Wang Xue",
+                    "Asmann Yan W",
+                    "Fairweather DeLisa",
+                    "Bruno Katelyn A",
+                    "Colon-Otero Gerardo",
+                    "Perez Edith A",
+                    "Thompson E Aubrey",
+                    "Norton Nadine"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1449289968,
+                        "resource": "PubMed Central",
+                        "resourceId": "PMC5581215",
+                        "_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5581215"
+                    },
+                    {
+                        "id": 1449289967,
+                        "resource": "PubMed",
+                        "resourceId": "28763429",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/28763429"
+                    },
+                    {
+                        "id": 1449289969,
+                        "resource": "DOI",
+                        "resourceId": "10.1097/FPC.0000000000000302",
+                        "_url": "https://doi.org/10.1097%2FFPC.0000000000000302"
+                    }
+                ],
+                "day": -1,
+                "journal": "Pharmacogenetics and genomics",
+                "month": 10,
+                "objCls": "Literature",
+                "page": "378-385",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2017-10-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "27",
+                "year": 2017
+            },
+            "location": {
+                "id": 1448994644,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1058808",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37884037,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166170196",
+                        "symbol": "rs1058808",
+                        "name": "rs1058808"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs1058808",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166170196",
+                    "symbol": "rs1058808",
+                    "name": "rs1058808"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantPhenotypeAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "phenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "phenotypes": [
+                {
+                    "id": 1448994642,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA166128121",
+                        "name": "Cardiotoxicity"
+                    },
+                    "phenotypeContext": "Side Effect"
+                }
+            ],
+            "polarity": {
+                "id": 769229639,
+                "resource": "Polarity",
+                "synonyms": [],
+                "term": "increased",
+                "termId": "variantAnnotationPolarity:769229639",
+                "valid": true
+            },
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1448994643,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443560",
+                        "name": "Breast Neoplasms"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 827700064,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in women with",
+                "termId": "connWords3:827700064",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371819",
+                    "symbol": "ERBB2 3508C=",
+                    "name": "NM_004448.4(ERBB2):c.3508C= (p.Pro1170=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371818",
+                    "symbol": "ERBB2 3508C>G",
+                    "name": "NM_004448.4(ERBB2):c.3508C>G (p.Pro1170Ala)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449412",
+                    "name": "doxorubicin"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450761",
+                    "name": "paclitaxel"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "score": -2.0,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": -1.0,
+                "chosenSpId": 1448994641,
+                "step1Score": 1.0,
+                "step2Score": 0.0,
+                "step3Score": 1.0,
+                "step4Score": 0.0,
+                "totalScore": -2.0,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-20T21:12:38.112-07:00",
+                "variantAnnotationId": 1448994639
+            },
+            "sentence": "Allele C is not associated with increased risk of cardiotoxicity when treated with doxorubicin, paclitaxel and trastuzumab in women with Breast Neoplasms as compared to allele G.",
+            "sequenceLocation": {
+                "id": 1451167867,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37884037,
+                "end": 37884037,
+                "intronicOffset": 0,
+                "referenceAllele": "C",
+                "referenceHgvs": "NC_000017.10:g.37884037=",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "dbSnp",
+                "type": "genomic",
+                "variantAlleles": [
+                    "A",
+                    "G",
+                    "T"
+                ],
+                "variantHgvs": [
+                    "NC_000017.10:g.37884037C>A",
+                    "NC_000017.10:g.37884037C>G",
+                    "NC_000017.10:g.37884037C>T"
+                ]
+            },
+            "significance": {
+                "id": 769229667,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "no",
+                "termId": "variantAnnotationSignificance:769229667",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1448994641,
+                    "characteristicsType": "Unknown",
+                    "confidenceIntervalStart": -1.0,
+                    "confidenceIntervalStop": -1.0,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "unknown": true
+                    },
+                    "populationTypes": [],
+                    "pvalue": 0.8,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.8",
+                    "ratioStat": -1.0,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 800,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        },
+        {
+            "id": 1444879352,
+            "accessionId": "PA166149232",
+            "alleleGenotype": "AG + GG",
+            "comparison": "AA",
+            "connWords1": {
+                "id": 769229641,
+                "resource": "Phenotype Connecting words 1",
+                "synonyms": [],
+                "term": "risk of",
+                "termId": "variantAnnotationPhenoConnWords1:769229641",
+                "valid": true
+            },
+            "connWords2": {
+                "id": 769229659,
+                "resource": "Phenotype or Gene to Drug Connecting Words",
+                "synonyms": [],
+                "term": "when treated with",
+                "termId": "variantAnnotationPhenotypeConnWords2:769229659",
+                "valid": true
+            },
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1444879373,
+                    "date": "2015-07-02T11:26:05.347-07:00",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "isAssociated": true,
+            "isPlural": false,
+            "literature": {
+                "id": 15090149,
+                "title": "Influence of the HER2 Ile655Val polymorphism on trastuzumab-induced cardiotoxicity in HER2-positive breast cancer patients: a meta-analysis.",
+                "_sameAs": "https://www.ncbi.nlm.nih.gov/pubmed/26049584",
+                "authors": [
+                    "G\u00f3mez Pe\u00f1a Celia",
+                    "D\u00e1vila-Fajardo Cristina L",
+                    "Mart\u00ednez-Gonz\u00e1lez Luis J",
+                    "Carmona-S\u00e1ez Pedro",
+                    "Soto Pino Mar\u00eda J",
+                    "S\u00e1nchez Ramos Jes\u00fas",
+                    "Moreno Escobar Eduardo",
+                    "Blancas Isabel",
+                    "Fern\u00e1ndez Juan J",
+                    "Fern\u00e1ndez D\u00e1maso",
+                    "Correa Concepci\u00f3n",
+                    "Cabeza Barrera Jos\u00e9"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1449286345,
+                        "resource": "PubMed",
+                        "resourceId": "26049584",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/26049584"
+                    },
+                    {
+                        "id": 1449286346,
+                        "resource": "DOI",
+                        "resourceId": "10.1097/FPC.0000000000000149",
+                        "_url": "https://doi.org/10.1097%2FFPC.0000000000000149"
+                    }
+                ],
+                "day": -1,
+                "journal": "Pharmacogenetics and genomics",
+                "month": 8,
+                "objCls": "Literature",
+                "page": "388-93",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2015-08-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "25",
+                "year": 2015
+            },
+            "location": {
+                "id": 1444879371,
+                "buildVersion": "hg38",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1444879372,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_001005862.1",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001005862.1"
+                },
+                "refSeqPosition": 1873,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantPhenotypeAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "phenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "phenotypes": [
+                {
+                    "id": 1444879369,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA166128121",
+                        "name": "Cardiotoxicity"
+                    },
+                    "phenotypeContext": "Side Effect"
+                }
+            ],
+            "polarity": {
+                "id": 769229639,
+                "resource": "Polarity",
+                "synonyms": [],
+                "term": "increased",
+                "termId": "variantAnnotationPolarity:769229639",
+                "valid": true
+            },
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1444879370,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443560",
+                        "name": "Breast Neoplasms"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 827700064,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in women with",
+                "termId": "connWords3:827700064",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375891",
+                    "symbol": "ERBB2 1963A=",
+                    "name": "NM_004448.4(ERBB2):c.1963A= (p.Ile655=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "score": 1.875,
+            "scoreDetails": {
+                "step5A": 0.5,
+                "step5B": 1.0,
+                "chosenSpId": 1444879985,
+                "step1Score": 1.0,
+                "step2Score": 1.5,
+                "step3Score": 0.75,
+                "step4Score": 0.5,
+                "totalScore": 1.875,
+                "chosenSpIndex": "1 of 4",
+                "generatedDate": "2021-03-20T22:17:13.522-07:00",
+                "variantAnnotationId": 1444879352
+            },
+            "sentence": "Genotypes AG + GG is associated with increased risk of cardiotoxicity when treated with trastuzumab in women with Breast Neoplasms as compared to genotype AA.",
+            "sequenceLocation": {
+                "id": 1448028312,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37879588,
+                "end": 37879588,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "A",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "G"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229666,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "yes",
+                "termId": "variantAnnotationSignificance:769229666",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1444879985,
+                    "characteristics": "AG vs. AA",
+                    "characteristicsType": "Study Cohort",
+                    "confidenceIntervalStart": 2.55,
+                    "confidenceIntervalStop": 11.73,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "unknown": true
+                    },
+                    "populationTypes": [],
+                    "pvalue": 0.0001,
+                    "pvalueOp": {
+                        "id": 1183614475,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "<",
+                        "termId": "equality:1183614475",
+                        "valid": true
+                    },
+                    "pvalueString": "0.0001",
+                    "ratioStat": 5.35,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 344,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "meta-analysis"
+                    ],
+                    "usedForScoring": true
+                },
+                {
+                    "id": 1444880025,
+                    "characteristics": "AG + GG vs. AA",
+                    "characteristicsType": "Study Cohort",
+                    "confidenceIntervalStart": 2.21,
+                    "confidenceIntervalStop": 10.01,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "unknown": true
+                    },
+                    "populationTypes": [],
+                    "pvalue": 0.0001,
+                    "pvalueOp": {
+                        "id": 1183614475,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "<",
+                        "termId": "equality:1183614475",
+                        "valid": true
+                    },
+                    "pvalueString": "0.0001",
+                    "ratioStat": 4.6,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 344,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "meta-analysis"
+                    ],
+                    "usedForScoring": false
+                },
+                {
+                    "id": 1444879626,
+                    "characteristics": "AG + GG vs. AA; adjusted according to menopausal status and anthracyclines at baseline",
+                    "characteristicsType": "Study Cohort",
+                    "confidenceIntervalStart": 1.5,
+                    "confidenceIntervalStop": 21.76,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "unknown": true
+                    },
+                    "populationTypes": [
+                        {
+                            "id": 1183702746,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "women",
+                            "termId": "populationType:1183702746",
+                            "valid": true
+                        }
+                    ],
+                    "pvalue": 0.01,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.010",
+                    "ratioStat": 5.72,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 78,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort"
+                    ],
+                    "usedForScoring": false
+                },
+                {
+                    "id": 1444879573,
+                    "characteristics": "AG vs. AA; adjusted according to menopausal status and anthracyclines at baseline",
+                    "characteristicsType": "Study Cohort",
+                    "confidenceIntervalStart": 1.43,
+                    "confidenceIntervalStop": 18.36,
+                    "frequencyInCases": -1.0,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "unknown": true
+                    },
+                    "populationTypes": [
+                        {
+                            "id": 1183702746,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "women",
+                            "termId": "populationType:1183702746",
+                            "valid": true
+                        }
+                    ],
+                    "pvalue": 0.012,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.012",
+                    "ratioStat": 5.12,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 78,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort"
+                    ],
+                    "usedForScoring": false
+                }
+            ],
+            "useForCaScoring": true
+        },
+        {
+            "id": 1449713604,
+            "accessionId": "PA166179820",
+            "alleleGenotype": "G",
+            "connWords1": {
+                "id": 769229670,
+                "resource": "Drug Connecting words 1",
+                "synonyms": [],
+                "term": "response to",
+                "termId": "variantAnnotationDrugConnWords1:769229670",
+                "valid": true
+            },
+            "description": "When compared to women who received different treatment regimens. Response was defined as likelihood of achieving relapse-free survival.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1449713608,
+                    "date": "2018-08-06T09:40:21.739-07:00",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "isAssociated": true,
+            "isPlural": false,
+            "literature": {
+                "id": 15101045,
+                "title": "Germline single nucleotide polymorphisms in ERBB3 and BARD1 genes result in a worse relapse free survival response for HER2-positive breast cancer patients treated with adjuvant based docetaxel, carboplatin and trastuzumab (TCH).",
+                "_sameAs": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071997",
+                "authors": [
+                    "Cot\u00e9 Damien",
+                    "Eustace Alex",
+                    "Toomey Sinead",
+                    "Cremona Mattia",
+                    "Milewska Malgorzata",
+                    "Furney Simon",
+                    "Carr Aoife",
+                    "Fay Joanna",
+                    "Kay Elaine",
+                    "Kennedy Susan",
+                    "Crown John",
+                    "Hennessy Bryan",
+                    "Madden Stephen"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1452679525,
+                        "resource": "PubMed Central",
+                        "resourceId": "PMC6071997",
+                        "_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071997"
+                    },
+                    {
+                        "id": 1449713577,
+                        "resource": "PubMed",
+                        "resourceId": "30071039",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/30071039"
+                    },
+                    {
+                        "id": 1449713578,
+                        "resource": "DOI",
+                        "resourceId": "10.1371/journal.pone.0200996",
+                        "_url": "https://doi.org/10.1371%2Fjournal.pone.0200996"
+                    }
+                ],
+                "day": -1,
+                "journal": "PloS one",
+                "month": -1,
+                "objCls": "Literature",
+                "page": "e0200996",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2018-01-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "13",
+                "year": 2018
+            },
+            "location": {
+                "id": 1449713607,
+                "buildVersion": "GRCh37.p13",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1448263739,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_001005862.2",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001005862.2"
+                },
+                "refSeqPosition": 1873,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantDrugAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229934,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Efficacy",
+                    "termId": "secondaryCat:769229934",
+                    "valid": true
+                }
+            ],
+            "polarity": {
+                "id": 769229640,
+                "resource": "Polarity",
+                "synonyms": [],
+                "term": "decreased",
+                "termId": "variantAnnotationPolarity:769229640",
+                "valid": true
+            },
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1449713633,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443560",
+                        "name": "Breast Neoplasms"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 827700064,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in women with",
+                "termId": "connWords3:827700064",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA448803",
+                    "name": "carboplatin"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449383",
+                    "name": "docetaxel"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451743",
+                    "name": "trastuzumab"
+                }
+            ],
+            "score": 2.5,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": 1.0,
+                "chosenSpId": 1449713610,
+                "step1Score": 1.0,
+                "step2Score": 0.5,
+                "step3Score": 0.5,
+                "step4Score": 0.5,
+                "totalScore": 2.5,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-21T02:11:18.624-07:00",
+                "variantAnnotationId": 1449713604
+            },
+            "sentence": "Allele G is associated with decreased response to carboplatin, docetaxel and trastuzumab in women with Breast Neoplasms.",
+            "sequenceLocation": {
+                "id": 1448028312,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37879588,
+                "end": 37879588,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "A",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "G"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229666,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "yes",
+                "termId": "variantAnnotationSignificance:769229666",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1449713610,
+                    "alleleOfFreqInCases": "G",
+                    "characteristics": "78 patients were taken from the NCT01485926 phase II neo-adjuvant study of TCH/TCHL. 79 patients were taken from the CTI-09-07 translational study. ",
+                    "characteristicsType": "Study Cohort",
+                    "confidenceIntervalStart": 1.05,
+                    "confidenceIntervalStop": 6.78,
+                    "frequencyInCases": 0.245,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "notes": "Study was carried out in Ireland",
+                        "unknown": true
+                    },
+                    "populationTypes": [
+                        {
+                            "id": 1183702746,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "women",
+                            "termId": "populationType:1183702746",
+                            "valid": true
+                        }
+                    ],
+                    "pvalue": 0.05,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.05",
+                    "ratioStat": 2.67,
+                    "ratioStatType": {
+                        "id": 1183624558,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "HR",
+                        "termId": "statAnalysis:1183624558",
+                        "valid": true
+                    },
+                    "studyCases": 157,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort",
+                        "retrospective"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        },
+        {
+            "id": 1448263732,
+            "accessionId": "PA166173908",
+            "alleleGenotype": "AA",
+            "comparison": "AG + GG",
+            "connWords1": {
+                "id": 769229641,
+                "resource": "Phenotype Connecting words 1",
+                "synonyms": [],
+                "term": "risk of",
+                "termId": "variantAnnotationPhenoConnWords1:769229641",
+                "valid": true
+            },
+            "connWords2": {
+                "id": 769229659,
+                "resource": "Phenotype or Gene to Drug Connecting Words",
+                "synonyms": [],
+                "term": "when treated with",
+                "termId": "variantAnnotationPhenotypeConnWords2:769229659",
+                "valid": true
+            },
+            "description": "The significant association was with risk of neuropathy of level 2 and higher. The scale of neuropathy is: 0 = normal, 1 = asymptomatic, weakness on physical examination, loss of reflexes, or parenthesis not interfering with daily function, 2 = weakness and sensory alterations interfering with daily function, 3 = weakness and sensory alterations interfering with activities of daily living or requirement bracing or assistive devices, and 4 = life threatening, paralysis, disabling.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1448263740,
+                    "date": "2016-09-22T10:40:57.482-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1449760930,
+                    "date": "2018-11-05T14:05:44.827-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "isAssociated": false,
+            "isPlural": false,
+            "literature": {
+                "id": 15097872,
+                "title": "Polymorphism of CYP3A4 and ABCB1 genes increase the risk of neuropathy in breast cancer patients treated with paclitaxel and docetaxel.",
+                "_sameAs": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4990373",
+                "authors": [
+                    "Kus Tulay",
+                    "Aktas Gokmen",
+                    "Kalender Mehmet Emin",
+                    "Demiryurek Abdullah Tuncay",
+                    "Ulasli Mustafa",
+                    "Oztuzcu Serdar",
+                    "Sevinc Alper",
+                    "Kul Seval",
+                    "Camci Celaletdin"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1449292769,
+                        "resource": "PubMed Central",
+                        "resourceId": "PMC4990373",
+                        "_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4990373"
+                    },
+                    {
+                        "id": 1449292768,
+                        "resource": "PubMed",
+                        "resourceId": "27574448",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/27574448"
+                    },
+                    {
+                        "id": 1449292770,
+                        "resource": "DOI",
+                        "resourceId": "10.2147/OTT.S106574",
+                        "_url": "https://doi.org/10.2147%2FOTT.S106574"
+                    }
+                ],
+                "day": -1,
+                "journal": "OncoTargets and therapy",
+                "month": -1,
+                "objCls": "Literature",
+                "page": "5073-80",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2016-01-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "9",
+                "year": 2016
+            },
+            "location": {
+                "id": 1448263738,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1448263739,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_001005862.2",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001005862.2"
+                },
+                "refSeqPosition": 1873,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantPhenotypeAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "phenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "phenotypes": [
+                {
+                    "id": 1448263736,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA445301",
+                        "name": "Peripheral Nervous System Diseases"
+                    },
+                    "phenotypeContext": "Side Effect"
+                }
+            ],
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1448263737,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443560",
+                        "name": "Breast Neoplasms"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 827700064,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in women with",
+                "termId": "connWords3:827700064",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375891",
+                    "symbol": "ERBB2 1963A=",
+                    "name": "NM_004448.4(ERBB2):c.1963A= (p.Ile655=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449383",
+                    "name": "docetaxel"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450761",
+                    "name": "paclitaxel"
+                }
+            ],
+            "score": -1.5,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": -1.0,
+                "chosenSpId": 1448263735,
+                "step1Score": 1.0,
+                "step2Score": 0.0,
+                "step3Score": 0.5,
+                "step4Score": 0.0,
+                "totalScore": -1.5,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-20T21:11:47.157-07:00",
+                "variantAnnotationId": 1448263732
+            },
+            "sentence": "Genotype AA is not associated with risk of Peripheral Nervous System Diseases when treated with docetaxel and paclitaxel in women with Breast Neoplasms as compared to genotypes AG + GG.",
+            "sequenceLocation": {
+                "id": 1448028312,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37879588,
+                "end": 37879588,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "A",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "G"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229667,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "no",
+                "termId": "variantAnnotationSignificance:769229667",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1448263735,
+                    "alleleOfFreqInCases": "A",
+                    "characteristics": "breast cancer patients receiving adjuvant taxmen chemotherapy ",
+                    "characteristicsType": "Disease",
+                    "confidenceIntervalStart": 0.52,
+                    "confidenceIntervalStop": 4.45,
+                    "frequencyInCases": 0.932,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "notes": "Turkish",
+                        "unknown": true
+                    },
+                    "populationTypes": [
+                        {
+                            "id": 1183702746,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "women",
+                            "termId": "populationType:1183702746",
+                            "valid": true
+                        }
+                    ],
+                    "pvalue": 0.437,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.437",
+                    "ratioStat": 1.528,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 214,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort",
+                        "retrospective"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        },
+        {
+            "id": 1448263791,
+            "accessionId": "PA166174098",
+            "alleleGenotype": "AA",
+            "comparison": "AG + GG",
+            "connWords1": {
+                "id": 769229641,
+                "resource": "Phenotype Connecting words 1",
+                "synonyms": [],
+                "term": "risk of",
+                "termId": "variantAnnotationPhenoConnWords1:769229641",
+                "valid": true
+            },
+            "connWords2": {
+                "id": 769229659,
+                "resource": "Phenotype or Gene to Drug Connecting Words",
+                "synonyms": [],
+                "term": "when treated with",
+                "termId": "variantAnnotationPhenotypeConnWords2:769229659",
+                "valid": true
+            },
+            "description": "The association was with risk of neuropathy of level 1 and higher. The scale of neuropathy is: 0 = normal, 1 = asymptomatic, weakness on physical examination, loss of reflexes, or parenthesis not interfering with daily function, 2 = weakness and sensory alterations interfering with daily function, 3 = weakness and sensory alterations interfering with activities of daily living or requirement bracing or assistive devices, and 4 = life threatening, paralysis, disabling.",
+            "drugsConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "formatVersion": 1,
+            "history": [
+                {
+                    "id": 1448263797,
+                    "date": "2016-09-22T12:30:15.024-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1449760958,
+                    "date": "2018-11-05T14:05:53.73-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "isAssociated": false,
+            "isPlural": false,
+            "literature": {
+                "id": 15097872,
+                "title": "Polymorphism of CYP3A4 and ABCB1 genes increase the risk of neuropathy in breast cancer patients treated with paclitaxel and docetaxel.",
+                "_sameAs": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4990373",
+                "authors": [
+                    "Kus Tulay",
+                    "Aktas Gokmen",
+                    "Kalender Mehmet Emin",
+                    "Demiryurek Abdullah Tuncay",
+                    "Ulasli Mustafa",
+                    "Oztuzcu Serdar",
+                    "Sevinc Alper",
+                    "Kul Seval",
+                    "Camci Celaletdin"
+                ],
+                "crossReferences": [
+                    {
+                        "id": 1449292769,
+                        "resource": "PubMed Central",
+                        "resourceId": "PMC4990373",
+                        "_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4990373"
+                    },
+                    {
+                        "id": 1449292768,
+                        "resource": "PubMed",
+                        "resourceId": "27574448",
+                        "_url": "https://www.ncbi.nlm.nih.gov/pubmed/27574448"
+                    },
+                    {
+                        "id": 1449292770,
+                        "resource": "DOI",
+                        "resourceId": "10.2147/OTT.S106574",
+                        "_url": "https://doi.org/10.2147%2FOTT.S106574"
+                    }
+                ],
+                "day": -1,
+                "journal": "OncoTargets and therapy",
+                "month": -1,
+                "objCls": "Literature",
+                "page": "5073-80",
+                "pediatric": false,
+                "pgkbPublication": false,
+                "pubDate": "2016-01-01",
+                "pubmedMeshTerms": [],
+                "terms": [],
+                "type": "Literature",
+                "volume": "9",
+                "year": 2016
+            },
+            "location": {
+                "id": 1448263796,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA517",
+                "chromosomeName": "chr17",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs1136201",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA27844",
+                        "symbol": "ERBB2",
+                        "name": "erb-b2 receptor tyrosine kinase 2"
+                    }
+                ],
+                "gpPosition": 37879588,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166155183",
+                        "symbol": "rs1136201",
+                        "name": "rs1136201"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1448263739,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_001005862.2",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001005862.2"
+                },
+                "refSeqPosition": 1873,
+                "rsid": "rs1136201",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166155183",
+                    "symbol": "rs1136201",
+                    "name": "rs1136201"
+                }
+            },
+            "metabolizers1": [],
+            "metabolizers2": [],
+            "objCls": "VariantPhenotypeAnnotation",
+            "pediatric": false,
+            "phenotypeCategories": [
+                {
+                    "id": 769229935,
+                    "resource": "Phenotype Categories",
+                    "synonyms": [],
+                    "term": "Toxicity",
+                    "termId": "secondaryCat:769229935",
+                    "valid": true
+                }
+            ],
+            "phenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "phenotypes": [
+                {
+                    "id": 1448263794,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA445301",
+                        "name": "Peripheral Nervous System Diseases"
+                    },
+                    "phenotypeContext": "Side Effect"
+                }
+            ],
+            "populationPhenotypeLinksConnWord": {
+                "id": 827698395,
+                "resource": "Collection Operator - And/Or",
+                "synonyms": [],
+                "term": "and",
+                "termId": "drugsConnWord:827698395",
+                "valid": true
+            },
+            "populationPhenotypes": [
+                {
+                    "id": 1448263795,
+                    "disease": {
+                        "objCls": "Phenotype",
+                        "id": "PA443560",
+                        "name": "Breast Neoplasms"
+                    },
+                    "phenotypeContext": "Disease"
+                }
+            ],
+            "populationTerm": {
+                "id": 827700064,
+                "resource": "Population",
+                "synonyms": [],
+                "term": "in women with",
+                "termId": "connWords3:827700064",
+                "valid": true
+            },
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375891",
+                    "symbol": "ERBB2 1963A=",
+                    "name": "NM_004448.4(ERBB2):c.1963A= (p.Ile655=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375890",
+                    "symbol": "ERBB2 1963A>G",
+                    "name": "NM_004448.4(ERBB2):c.1963A>G (p.Ile655Val)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA449383",
+                    "name": "docetaxel"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450761",
+                    "name": "paclitaxel"
+                }
+            ],
+            "score": -1.5,
+            "scoreDetails": {
+                "step5A": 1.0,
+                "step5B": -1.0,
+                "chosenSpId": 1448263793,
+                "step1Score": 1.0,
+                "step2Score": 0.0,
+                "step3Score": 0.5,
+                "step4Score": 0.0,
+                "totalScore": -1.5,
+                "chosenSpIndex": "1 of 1",
+                "generatedDate": "2021-03-20T22:45:02.684-07:00",
+                "variantAnnotationId": 1448263791
+            },
+            "sentence": "Genotype AA is not associated with risk of Peripheral Nervous System Diseases when treated with docetaxel and paclitaxel in women with Breast Neoplasms as compared to genotypes AG + GG.",
+            "sequenceLocation": {
+                "id": 1448028312,
+                "altHgvs": {},
+                "assembly": "GRCh37",
+                "begin": 37879588,
+                "end": 37879588,
+                "intronicOffset": 0,
+                "notes": "Auto-converted to PharmGKB location due to dbSNP update",
+                "referenceAllele": "A",
+                "sequence": {
+                    "id": 1447949567,
+                    "name": "[GRCh37]chr17",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000017.10",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.10"
+                },
+                "source": "ClinPGx",
+                "type": "genomic",
+                "variantAlleles": [
+                    "-",
+                    "G"
+                ],
+                "variantHgvs": []
+            },
+            "significance": {
+                "id": 769229667,
+                "resource": "Association Significance",
+                "synonyms": [],
+                "term": "no",
+                "termId": "variantAnnotationSignificance:769229667",
+                "valid": true
+            },
+            "studyParameters": [
+                {
+                    "id": 1448263793,
+                    "alleleOfFreqInCases": "A",
+                    "characteristics": "breast cancer patients receiving adjuvant taxmen chemotherapy ",
+                    "characteristicsType": "Disease",
+                    "confidenceIntervalStart": 0.35,
+                    "confidenceIntervalStop": 2.04,
+                    "frequencyInCases": 0.932,
+                    "frequencyInControls": -1.0,
+                    "pediatric": false,
+                    "populationEthnicity": {
+                        "custom": false,
+                        "ethnicities": [],
+                        "mixed": false,
+                        "notes": "Turkish",
+                        "unknown": true
+                    },
+                    "populationTypes": [
+                        {
+                            "id": 1183702746,
+                            "resource": "Population Type",
+                            "synonyms": [],
+                            "term": "women",
+                            "termId": "populationType:1183702746",
+                            "valid": true
+                        }
+                    ],
+                    "pvalue": 0.71,
+                    "pvalueOp": {
+                        "id": 1183492001,
+                        "resource": "Equality Symbols",
+                        "synonyms": [],
+                        "term": "=",
+                        "termId": "equality:1183492001",
+                        "valid": true
+                    },
+                    "pvalueString": "0.710",
+                    "ratioStat": 0.846,
+                    "ratioStatType": {
+                        "id": 1183624559,
+                        "resource": "Statistic Analysis",
+                        "synonyms": [],
+                        "term": "OR",
+                        "termId": "statAnalysis:1183624559",
+                        "valid": true
+                    },
+                    "studyCases": 214,
+                    "studyControls": -1,
+                    "studyTypes": [
+                        "cohort",
+                        "retrospective"
+                    ],
+                    "usedForScoring": true
+                }
+            ],
+            "useForCaScoring": true
+        }
+    ],
+    "status": "success"
+}

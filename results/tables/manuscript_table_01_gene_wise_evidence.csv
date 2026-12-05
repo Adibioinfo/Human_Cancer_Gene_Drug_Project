@@ -1,0 +1,5 @@
+Gene,DGIdb_Associations,ClinPGx_Associations,Shared_Associations,Integrated_Associations
+BRCA1,97,0,0,97
+EGFR,294,18,15,297
+ERBB2,186,5,2,189
+TP53,463,11,7,467

@@ -1,0 +1,19 @@
+Gene_Symbol,Drug,Clinical_Phenotype_Count
+EGFR,gefitinib,15
+EGFR,erlotinib,9
+EGFR,sorafenib,9
+EGFR,Alkylating Agents,3
+EGFR,cetuximab,3
+EGFR,cetuximab; irinotecan; panitumumab,3
+EGFR,egfr inhibitors,3
+EGFR,fluorouracil,3
+EGFR,geldanamycin,3
+EGFR,cetuximab; irinotecan; leucovorin; tegafur,3
+EGFR,imatinib,3
+EGFR,peginterferon alfa-2a; peginterferon alfa-2b; ribavirin,3
+EGFR,topoisomerase I inhibitors,3
+ERBB2,carboplatin; docetaxel; trastuzumab,3
+ERBB2,trastuzumab,3
+TP53,Platinum compounds,3
+TP53,antineoplastic agents,3
+TP53,cyclophosphamide; epirubicin; fluorouracil,3

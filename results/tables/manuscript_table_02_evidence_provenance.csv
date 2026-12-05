@@ -1,0 +1,5 @@
+Evidence_Category,Gene_Drug_Pairs,Percentage
+No ClinPGx evidence,1016,96.76
+Regimen-derived evidence only,21,2.0
+Single-drug evidence only,8,0.76
+Both single-drug and regimen-derived,5,0.48

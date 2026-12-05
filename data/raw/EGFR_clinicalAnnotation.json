@@ -1,0 +1,2835 @@
+{
+    "data": [
+        {
+            "id": 981475450,
+            "accessionId": "PA166134634",
+            "allelePhenotypes": [
+                {
+                    "id": 1451337806,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the somatic rs121434569 CC genotype (i.e. lacking the somatic T790M mutation) in combination with an activating EGFR mutation (e.g. L858R or exon 19 deletion) may have decreased likelihood of acquired resistance to erlotinib as compared to patients with the CT or TT genotypes. Other genetic and clinical factors may also affect response to erlotinib."
+                },
+                {
+                    "id": 1451337807,
+                    "allele": "CT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the somatic rs121434569 CT genotype (i.e. carrying one copy of the somatic T790M mutation) in combination with an activating EGFR mutation (e.g. L858R or exon 19 deletion) may have increased likelihood of acquired resistance to erlotinib compared to patients with CC genotype. Other genetic and clinical factors may also affect response to erlotinib."
+                },
+                {
+                    "id": 1451337808,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the somatic rs121434569 TT genotype, (i.e. carrying two copies of the somatic T790M mutation) in combination with an activating EGFR mutation (e.g. L858R or exon 19 deletion) may have increased likelihood of acquired resistance to erlotinib as compared to patients with the CC genotype. Other genetic and clinical factors may also affect response to erlotinib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448108120,
+                    "date": "2016-06-23T14:42:34.542-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451250484,
+                    "date": "2020-08-18T00:00:00-07:00",
+                    "description": "Restricted to erlotinib. Updated to new format.",
+                    "type": "Update",
+                    "version": 1
+                },
+                {
+                    "id": 1451337809,
+                    "date": "2021-02-22T13:37:55.937-08:00",
+                    "description": "Edited phenotype descriptions and added phenotype tags.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451392290,
+                    "date": "2021-03-24T20:07:42.869-07:00",
+                    "description": "CA score added as part of scoring system release. LOE assigned following curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923055,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "2B",
+                "termId": "levelsOfEvidence:827923055",
+                "valid": true
+            },
+            "location": {
+                "id": 1451337805,
+                "buildVersion": "GRCh38.p7",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs121434569",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55181378,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157528",
+                        "symbol": "rs121434569",
+                        "name": "rs121434569"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906634,
+                    "name": "[GRCh38]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.14",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.14"
+                },
+                "refSeqPosition": 55181378,
+                "rsid": "rs121434569",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157528",
+                    "symbol": "rs121434569",
+                    "name": "rs121434569"
+                }
+            },
+            "name": "rs121434569 (EGFR); erlotinib; Adenocarcinoma, Carcinoma, Non-Small-Cell Lung, Drug Resistance and Lung Neoplasms (level 2B Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166389387",
+                    "symbol": "EGFR 2369C=",
+                    "name": "NM_005228.5(EGFR):c.2369C= (p.Thr790=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166389386",
+                    "symbol": "EGFR 2369C>T",
+                    "name": "NM_005228.5(EGFR):c.2369C>T (p.Thr790Met)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA134687924",
+                    "name": "erlotinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443265",
+                    "name": "Adenocarcinoma"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA165111675",
+                    "name": "Drug Resistance"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA444818",
+                    "name": "Lung Neoplasms"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443622",
+                    "name": "Non-Small Cell Lung Carcinoma"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 9.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 1447673756, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 1447673749}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417764, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981417754}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417787, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981417766}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475250, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475241}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475263, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475253}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475295, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475286}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475307, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475298}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475349, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475337}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475361, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475352}, {\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": 981475387, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475378}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475810, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"variantAnnotationId\": 981475801}], \"totalScore\": 9.0, \"vaScoreTotal\": 9.0, \"generatedDate\": \"2021-03-21T04:27:37.164-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1451250540,
+            "accessionId": "PA166222101",
+            "allelePhenotypes": [
+                {
+                    "id": 1451342021,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the somatic rs121434569 CC genotype (i.e. lacking the somatic T790M mutation) in combination with an activating EGFR mutation (e.g. L858R or exon 19 deletion) may have decreased likelihood of acquired resistance to gefitinib as compared to patients with the CT or TT genotypes. Other genetic and clinical factors may also influence response to gefitinib."
+                },
+                {
+                    "id": 1451342022,
+                    "allele": "CT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the somatic rs121434569 CT genotype, (i.e. carrying one copy of the somatic T790M mutation) in combination with an activating EGFR mutation (e.g. L858R or exon 19 deletion) may have increased likelihood of acquired resistance to gefitinib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence response to gefitinib."
+                },
+                {
+                    "id": 1451342023,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the somatic rs121434569 TT genotype (i.e. carrying two copies of the somatic T790M mutation) in combination with an activating EGFR mutation (e.g. L858R or exon 19 deletion) may have increased likelihood of acquired resistance to gefitinib as compared to patients with the CC genotype. Other genetic and clinical factors may also affect response to gefitinib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1451250545,
+                    "date": "2020-08-18T11:54:04.877-07:00",
+                    "description": "Created",
+                    "type": "Create",
+                    "version": 1
+                },
+                {
+                    "id": 1451337804,
+                    "date": "2021-02-22T13:27:59.512-08:00",
+                    "description": "Edited phenotype descriptions and tagged disease phenotype",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451392303,
+                    "date": "2021-03-24T20:07:46.876-07:00",
+                    "description": "CA score added as part of scoring system release. LOE assigned following curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923055,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "2B",
+                "termId": "levelsOfEvidence:827923055",
+                "valid": true
+            },
+            "location": {
+                "id": 1451342020,
+                "buildVersion": "GRCh38.p7",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs121434569",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55181378,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157528",
+                        "symbol": "rs121434569",
+                        "name": "rs121434569"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906634,
+                    "name": "[GRCh38]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.14",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.14"
+                },
+                "refSeqPosition": 55181378,
+                "rsid": "rs121434569",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157528",
+                    "symbol": "rs121434569",
+                    "name": "rs121434569"
+                }
+            },
+            "name": "rs121434569 (EGFR); gefitinib; Carcinoma, Non-Small-Cell Lung and Drug Resistance (level 2B Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166389387",
+                    "symbol": "EGFR 2369C=",
+                    "name": "NM_005228.5(EGFR):c.2369C= (p.Thr790=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166389386",
+                    "symbol": "EGFR 2369C>T",
+                    "name": "NM_005228.5(EGFR):c.2369C>T (p.Thr790Met)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA131301952",
+                    "name": "gefitinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA165111675",
+                    "name": "Drug Resistance"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443622",
+                    "name": "Non-Small Cell Lung Carcinoma"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 8.75,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 1447673756, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.768-07:00\", \"variantAnnotationId\": 1447673749}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417787, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981417766}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475226, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475217}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475240, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475231}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475250, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475241}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475263, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475253}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475274, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475265}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475285, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475276}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475295, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475286}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475307, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475298}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475318, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475309}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475349, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475337}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475361, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475352}, {\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": 981475387, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475378}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981475810, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981475801}, {\"step5A\": 1.0, \"step5B\": 0.25, \"chosenSpId\": 981477546, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"variantAnnotationId\": 981477537}], \"totalScore\": 8.75, \"vaScoreTotal\": 8.75, \"generatedDate\": \"2021-03-21T05:35:44.769-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1448568208,
+            "accessionId": "PA166162516",
+            "allelePhenotypes": [
+                {
+                    "id": 1448568210,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AA genotype may have decreased progression-free survival when treated with cetuximab in people with Head and Neck Neoplasms as compared to patients with genotype GG. Other genetic and clinical factors may also influence the response to cetuximab."
+                },
+                {
+                    "id": 1448568211,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AG genotype may have decreased progression-free survival when treated with cetuximab in people with Head and Neck Neoplasms as compared to patients with genotype GG. Other genetic and clinical factors may also influence the response to cetuximab."
+                },
+                {
+                    "id": 1448568212,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype may have increased progression-free survival when treated with cetuximab in people with Head and Neck Neoplasms as compared to patients with genotype AA or AG. Other genetic and clinical factors may also influence the response to cetuximab."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448568209,
+                    "date": "2017-01-26T14:48:17.568-08:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1451395032,
+                    "date": "2021-03-24T20:27:50.913-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1448568213,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs2227983",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55229255,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157331",
+                        "symbol": "rs2227983",
+                        "name": "rs2227983"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446908145,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_005228.3",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_005228.3"
+                },
+                "refSeqPosition": 1562,
+                "rsid": "rs2227983",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157331",
+                    "symbol": "rs2227983",
+                    "name": "rs2227983"
+                }
+            },
+            "name": "rs2227983 (EGFR); cetuximab; Head and Neck Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372253",
+                    "symbol": "EGFR 1562G=",
+                    "name": "NM_005228.5(EGFR):c.1562G= (p.Arg521=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372252",
+                    "symbol": "EGFR 1562G>A",
+                    "name": "NM_005228.5(EGFR):c.1562G>A (p.Arg521Lys)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA10040",
+                    "name": "cetuximab"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA444352",
+                    "name": "Head and Neck Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 1.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": -0.25, \"chosenSpId\": 637880033, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": -0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:18:15.176-07:00\", \"variantAnnotationId\": 637880031}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1448568204, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:18:15.176-07:00\", \"variantAnnotationId\": 1448568197}], \"totalScore\": 1.5, \"vaScoreTotal\": 1.5, \"generatedDate\": \"2021-03-21T05:18:15.176-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 637880250,
+            "accessionId": "PA166134085",
+            "allelePhenotypes": [
+                {
+                    "id": 637880251,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Cancer patients with genotype GG may be more likely to respond to topoisomerase I inhibitors compared to patients with genotypes GT or TT (based solely on in vitro work).  Other genetic and clinical factors may also influence a patient's response."
+                },
+                {
+                    "id": 637880252,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Cancer patients with genotype GT may be less likely to respond to topoisomerase I inhibitors compared to patients with genotype GG (based solely on in vitro work).  Other genetic and clinical factors may also influence a patient's response."
+                },
+                {
+                    "id": 637880253,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Cancer patients with genotype TT may be less likely  to respond to topoisomerase I inhibitors compared to patients with genotype GG (based solely on in vitro work).  Other genetic and clinical factors may also influence a patient's response."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448119526,
+                    "date": "2016-07-11T15:42:37.615-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392346,
+                    "date": "2021-03-24T20:08:35.153-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 981418754,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086755,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); topoisomerase I inhibitors; Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA150481186",
+                    "name": "topoisomerase I inhibitors"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 0.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": null, \"step1Score\": 0.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"N/A\", \"generatedDate\": \"2021-03-21T04:13:04.885-07:00\", \"variantAnnotationId\": 655386400}], \"totalScore\": 0.0, \"vaScoreTotal\": 0.0, \"generatedDate\": \"2021-03-21T04:13:04.885-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 981201333,
+            "accessionId": "PA166134460",
+            "allelePhenotypes": [
+                {
+                    "id": 1444608449,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AA genotype may have a decreased but not absent risk for rash when treated with EGFR inhibitors, such as erlotinib, as compared to patients with the GG genotypes. No significant association is found between this variant and cetuximab or panitumumab response. Other genetic and clinical factors may also influence a patient's risk for toxicity."
+                },
+                {
+                    "id": 1444608450,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AG genotype may have a decreased but not absent risk for rash when treated with EGFR inhibitors, such as erlotinib, as compared to patients with the GG genotypes.  No significant association is found between this variant and cetuximab or panitumumab response. Other genetic and clinical factors may also influence a patient's risk for toxicity."
+                },
+                {
+                    "id": 1444608451,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype may have an increased risk for rash when treated with EGFR inhibitors, such as erlotinib, as compared to patients with the AA or AG genotypes.  No significant association is found between this variant and cetuximab or panitumumab response. Other genetic and clinical factors may also influence a patient's risk for toxicity."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1444608461,
+                    "date": "2015-01-12T11:47:45.101-08:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392667,
+                    "date": "2021-03-24T20:10:48.533-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1444608452,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs2227983",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55229255,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157331",
+                        "symbol": "rs2227983",
+                        "name": "rs2227983"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs2227983",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157331",
+                    "symbol": "rs2227983",
+                    "name": "rs2227983"
+                }
+            },
+            "name": "rs2227983 (EGFR); egfr inhibitors; Carcinoma, Non-Small-Cell Lung, Colorectal Neoplasms, Neoplasms and Pancreatic Neoplasms (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372253",
+                    "symbol": "EGFR 1562G=",
+                    "name": "NM_005228.5(EGFR):c.1562G= (p.Arg521=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372252",
+                    "symbol": "EGFR 1562G>A",
+                    "name": "NM_005228.5(EGFR):c.1562G>A (p.Arg521Lys)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA153561371",
+                    "name": "egfr inhibitors"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA446108",
+                    "name": "Colorectal Neoplasms"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443622",
+                    "name": "Non-Small Cell Lung Carcinoma"
+                },
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445218",
+                    "name": "Pancreatic Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 1.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": -0.25, \"chosenSpId\": 637880033, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": -0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:29:19.141-07:00\", \"variantAnnotationId\": 637880031}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 827812879, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:29:19.141-07:00\", \"variantAnnotationId\": 827812838}, {\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": null, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"N/A\", \"generatedDate\": \"2021-03-21T04:29:19.141-07:00\", \"variantAnnotationId\": 769170841}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 1184510739, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": -1.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:29:19.141-07:00\", \"variantAnnotationId\": 1184510737}], \"totalScore\": 1.0, \"vaScoreTotal\": 1.0, \"generatedDate\": \"2021-03-21T04:29:19.142-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 1448636111,
+            "accessionId": "PA166165311",
+            "allelePhenotypes": [
+                {
+                    "id": 1448636113,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AA genotype may have increased rapid virological response (rvr), complete early virologic response (cEVR) and sustained virological response (svr) when treated with peginterferon alfa-2/RBV in people with Hepatitis C, Chronic as compared to patients with genotype AG or GG. Other genetic and clinical factors may also influence the response to peginterferon alfa-2/RBV. "
+                },
+                {
+                    "id": 1448636114,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AG genotype may have decreased rapid virological response (rvr), complete early virologic response (cEVR) and sustained virological response (svr) when treated with peginterferon alfa-2/RBV in people with Hepatitis C, Chronic as compared to patients with genotype AA. Other genetic and clinical factors may also influence the response to peginterferon alfa-2/RBV. "
+                },
+                {
+                    "id": 1448636115,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype may have decreased rapid virological response (rvr), complete early virologic response (cEVR) and sustained virological response (svr) when treated with peginterferon alfa-2/RBV in people with Hepatitis C, Chronic as compared to patients with genotype AA. Other genetic and clinical factors may also influence the response to peginterferon alfa-2/RBV. "
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448636112,
+                    "date": "2017-07-17T11:13:05.642-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1449765139,
+                    "date": "2018-11-05T14:24:30.319-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451395111,
+                    "date": "2021-03-24T20:28:26.267-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1452486066,
+                    "date": "2024-05-28T12:24:51.052-07:00",
+                    "description": "Updated score",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1448636116,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs11506105",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55220177,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166165309",
+                        "symbol": "rs11506105",
+                        "name": "rs11506105"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs11506105",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166165309",
+                    "symbol": "rs11506105",
+                    "name": "rs11506105"
+                }
+            },
+            "name": "rs11506105 (EGFR); peginterferon alfa-2a, peginterferon alfa-2b and ribavirin; Hepatitis C, Chronic (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371812",
+                    "symbol": "EGFR 629-62A=",
+                    "name": "NM_005228.5(EGFR):c.629-62A="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166371813",
+                    "symbol": "EGFR 629-62A>G",
+                    "name": "NM_005228.5(EGFR):c.629-62A>G"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA164749390",
+                    "name": "peginterferon alfa-2a"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA164784024",
+                    "name": "peginterferon alfa-2b"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA451241",
+                    "name": "ribavirin"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA446863",
+                    "name": "Chronic hepatitis C virus infection"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1448636105, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:24:50.729-07:00\", \"variantAnnotationId\": 1448636103}], \"totalScore\": 2.5, \"vaScoreTotal\": 2.5, \"generatedDate\": \"2024-05-28T12:24:50.891-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1444608396,
+            "accessionId": "PA166135666",
+            "allelePhenotypes": [
+                {
+                    "id": 1444608398,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CC genotype and gastric cancer may have a poorer response when treated with fluorouracil, as compared to patients with the CT or TT genotype. Other genetic and clinical factors may also influence response to fluorouracil. "
+                },
+                {
+                    "id": 1444608399,
+                    "allele": "CT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CT genotype and gastric cancer may have a better response when treated with fluorouracil, as compared to patients with the CC genotype. Other genetic and clinical factors may also influence response to fluorouracil. "
+                },
+                {
+                    "id": 1444608400,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype and gastric cancer may have a better response when treated with fluorouracil, as compared to patients with the CC genotype. Other genetic and clinical factors may also influence response to fluorouracil. "
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1444608397,
+                    "date": "2015-01-12T11:25:02.214-08:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1451393714,
+                    "date": "2021-03-24T20:18:18.277-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1444608401,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs2293347",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55268916,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157355",
+                        "symbol": "rs2293347",
+                        "name": "rs2293347"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs2293347",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157355",
+                    "symbol": "rs2293347",
+                    "name": "rs2293347"
+                }
+            },
+            "name": "rs2293347 (EGFR); fluorouracil; Stomach Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372255",
+                    "symbol": "EGFR 2982C=",
+                    "name": "NM_005228.5(EGFR):c.2982C= (p.Asp994=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372254",
+                    "symbol": "EGFR 2982C>T",
+                    "name": "NM_005228.5(EGFR):c.2982C>T (p.Asp994=)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA128406956",
+                    "name": "fluorouracil"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445742",
+                    "name": "Stomach Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 3.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1184510374, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:51:09.328-07:00\", \"variantAnnotationId\": 1184510370}], \"totalScore\": 3.0, \"vaScoreTotal\": 3.0, \"generatedDate\": \"2021-03-21T04:51:09.329-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 637880267,
+            "accessionId": "PA166134088",
+            "allelePhenotypes": [
+                {
+                    "id": 1447961315,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype who are treated with gefitinib may be less likely to respond compared to a patient with one or more T alleles.  Other genetic and clinical factors may also influence a patient's response."
+                },
+                {
+                    "id": 1447961316,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GT genotype who are treated with gefitinib may be more likely to respond compared to such a patient with genotype GG.  Other genetic and clinical factors may also influence a patient's response."
+                },
+                {
+                    "id": 1447961317,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype who are treated with gefitinib may be more likely to respond compared to such a patient with genotype GG.  Other genetic and clinical factors may also influence a patient's response."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1447961321,
+                    "date": "2016-04-07T11:08:21.864-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392349,
+                    "date": "2021-03-24T20:08:36.415-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1452485872,
+                    "date": "2024-05-28T12:18:29.317-07:00",
+                    "description": "Updated score",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1447961318,
+                "buildVersion": "hg38",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086755,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446908145,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_005228.3",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_005228.3"
+                },
+                "refSeqPosition": -216,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); gefitinib; Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA131301952",
+                    "name": "gefitinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 4.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475097, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:18:29.238-07:00\", \"variantAnnotationId\": 981475089}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 655386411, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:18:29.238-07:00\", \"variantAnnotationId\": 655386406}], \"totalScore\": 4.0, \"vaScoreTotal\": 4.0, \"generatedDate\": \"2024-05-28T12:18:29.277-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1451954607,
+            "accessionId": "PA166284402",
+            "allelePhenotypes": [
+                {
+                    "id": 1451954611,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs2330951 AA genotype may have a decreased risk of hypertension when treated with sorafenib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence risk of hypertension when treated with sorafenib."
+                },
+                {
+                    "id": 1451954610,
+                    "allele": "AC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs2330951 AC genotype may have a decreased risk of hypertension when treated with sorafenib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence risk of hypertension when treated with sorafenib."
+                },
+                {
+                    "id": 1451954609,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs2330951 CC genotype may have an increased risk of hypertension when treated with sorafenib as compared to patients with the AC or AA genotype. Other genetic and clinical factors may also influence risk of hypertension when treated with sorafenib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1451954612,
+                    "date": "2022-12-02T17:25:13.274-08:00",
+                    "description": "Created",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1451954608,
+                "buildVersion": "GRCh38",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs2330951",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55106649,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166283401",
+                        "symbol": "rs2330951",
+                        "name": "rs2330951"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906634,
+                    "name": "[GRCh38]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.14",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.14"
+                },
+                "refSeqPosition": 55106649,
+                "rsid": "rs2330951",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166283401",
+                    "symbol": "rs2330951",
+                    "name": "rs2330951"
+                }
+            },
+            "name": "rs2330951 (EGFR); sorafenib; Hypertension (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166374218",
+                    "symbol": "EGFR 89-35637C=",
+                    "name": "NM_005228.5(EGFR):c.89-35637C="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166374219",
+                    "symbol": "EGFR 89-35637C>A",
+                    "name": "NM_005228.5(EGFR):c.89-35637C>A"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA7000",
+                    "name": "sorafenib"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA444552",
+                    "name": "Hypertension"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1451946520, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2022-12-02T17:25:13.270-08:00\", \"variantAnnotationId\": 1451946500}], \"totalScore\": 2.5, \"vaScoreTotal\": 2.5, \"generatedDate\": \"2022-12-02T17:25:13.271-08:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 1451954660,
+            "accessionId": "PA166284461",
+            "allelePhenotypes": [
+                {
+                    "id": 1451954662,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs917881 AA genotype may have an increased risk of diarrhea when treated with sorafenib as compared to patients with the AG or GG genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of diarrhea when treated with sorafenib."
+                },
+                {
+                    "id": 1451954663,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs917881 AG genotype may have a decreased risk of diarrhea when treated with sorafenib as compared to patients with the AA genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of diarrhea when treated with sorafenib."
+                },
+                {
+                    "id": 1451954664,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs917881 GG genotype may have a decreased risk of diarrhea when treated with sorafenib as compared to patients with the AA genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of diarrhea when treated with sorafenib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [
+                1451946600
+            ],
+            "history": [
+                {
+                    "id": 1451954665,
+                    "date": "2022-12-02T17:44:52.059-08:00",
+                    "description": "Created",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1451954661,
+                "buildVersion": "GRCh38",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs917881",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55094612,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166283442",
+                        "symbol": "rs917881",
+                        "name": "rs917881"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906634,
+                    "name": "[GRCh38]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.14",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.14"
+                },
+                "refSeqPosition": 55094612,
+                "rsid": "rs917881",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166283442",
+                    "symbol": "rs917881",
+                    "name": "rs917881"
+                }
+            },
+            "name": "rs917881 (EGFR); sorafenib; Diarrhea (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375751",
+                    "symbol": "EGFR 89-47674A=",
+                    "name": "NM_005228.5(EGFR):c.89-47674A="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375750",
+                    "symbol": "EGFR 89-47674A>G",
+                    "name": "NM_005228.5(EGFR):c.89-47674A>G"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA7000",
+                    "name": "sorafenib"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443899",
+                    "name": "Diarrhea"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 1.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1451946586, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2022-12-02T17:44:52.052-08:00\", \"variantAnnotationId\": 1451946580}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 1451946620, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": -1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2022-12-02T17:44:52.055-08:00\", \"variantAnnotationId\": 1451946600}], \"totalScore\": 1.5, \"vaScoreTotal\": 1.5, \"generatedDate\": \"2022-12-02T17:44:52.055-08:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 637880258,
+            "accessionId": "PA166134086",
+            "allelePhenotypes": [
+                {
+                    "id": 637880259,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the genotype GG who are treated with geldanamycin may be more likely to respond as compared to patients with genotype GT or TT (based solely on in vitro work).  Other genetic and clinical factors may also influence a patient's response."
+                },
+                {
+                    "id": 637880260,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the genotype GT who are treated with geldanamycin may be less likely to respond as compared to patients with genotype GG (based solely on in vitro work).  Other genetic and clinical factors may also influence a patient's response."
+                },
+                {
+                    "id": 637880261,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the genotype TT who are treated with geldanamycin may be less likely to respond as compared to patients with genotype GG (based solely on in vitro work).  Other genetic and clinical factors may also influence a patient's response."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448119527,
+                    "date": "2016-07-11T15:42:37.866-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392347,
+                    "date": "2021-03-24T20:08:35.568-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 981418755,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086755,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); geldanamycin; Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA152031327",
+                    "name": "geldanamycin"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 0.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": null, \"step1Score\": 0.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"N/A\", \"generatedDate\": \"2021-03-21T04:13:06.195-07:00\", \"variantAnnotationId\": 655386399}], \"totalScore\": 0.0, \"vaScoreTotal\": 0.0, \"generatedDate\": \"2021-03-21T04:13:06.195-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1451952720,
+            "accessionId": "PA166284161",
+            "allelePhenotypes": [
+                {
+                    "id": 1451952722,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs917881 AA genotype may have an increased risk of diarrhea when treated with sorafenib as compared to patients with the GA or GG genotypes. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of diarrhea when treated with sorafenib."
+                },
+                {
+                    "id": 1451952723,
+                    "allele": "AG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs917881 AG genotype may have a decreased risk of diarrhea when treated with sorafenib as compared to patients with the AA genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of diarrhea when treated with sorafenib."
+                },
+                {
+                    "id": 1451952724,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the rs917881 GG genotype may have a decreased risk of diarrhea when treated with sorafenib as compared to patients with the AA genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of diarrhea when treated with sorafenib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [
+                1451946600
+            ],
+            "history": [
+                {
+                    "id": 1451952725,
+                    "date": "2022-11-30T15:33:52.496-08:00",
+                    "description": "Created",
+                    "type": "Create",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1451952721,
+                "buildVersion": "GRCh38",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs917881",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55094612,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166283442",
+                        "symbol": "rs917881",
+                        "name": "rs917881"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906634,
+                    "name": "[GRCh38]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.14",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.14"
+                },
+                "refSeqPosition": 55094612,
+                "rsid": "rs917881",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166283442",
+                    "symbol": "rs917881",
+                    "name": "rs917881"
+                }
+            },
+            "name": "rs917881 (EGFR); sorafenib; Diarrhea (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375751",
+                    "symbol": "EGFR 89-47674A=",
+                    "name": "NM_005228.5(EGFR):c.89-47674A="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166375750",
+                    "symbol": "EGFR 89-47674A>G",
+                    "name": "NM_005228.5(EGFR):c.89-47674A>G"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA7000",
+                    "name": "sorafenib"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443899",
+                    "name": "Diarrhea"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 1.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1451946586, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2022-11-30T15:33:52.489-08:00\", \"variantAnnotationId\": 1451946580}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 1451946620, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": -1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2022-11-30T15:33:52.490-08:00\", \"variantAnnotationId\": 1451946600}], \"totalScore\": 1.5, \"vaScoreTotal\": 1.5, \"generatedDate\": \"2022-11-30T15:33:52.491-08:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 637880243,
+            "accessionId": "PA166134084",
+            "allelePhenotypes": [
+                {
+                    "id": 637880244,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype may be less sensitive to treatment with erlotinib  compared to patients with the GT or TT genotype. Other genetic and clinical factors may also influence drug sensitivity."
+                },
+                {
+                    "id": 637880245,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GT genotype may be more sensitive to treatment with erlotinib  compared to patients with the GG genotype. Other genetic and clinical factors may also influence drug sensitivity."
+                },
+                {
+                    "id": 637880246,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype may be more sensitive to treatment with erlotinib  compared to patients with the GG genotype. Other genetic and clinical factors may also influence drug sensitivity."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448119525,
+                    "date": "2016-07-11T15:42:37.355-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392345,
+                    "date": "2021-03-24T20:08:34.742-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 981418844,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086755,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); erlotinib; Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA134687924",
+                    "name": "erlotinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 0.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": null, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"N/A\", \"generatedDate\": \"2021-03-21T04:15:08.260-07:00\", \"variantAnnotationId\": 655386396}], \"totalScore\": 0.0, \"vaScoreTotal\": 0.0, \"generatedDate\": \"2021-03-21T04:15:08.261-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 827831123,
+            "accessionId": "PA166134416",
+            "allelePhenotypes": [
+                {
+                    "id": 827831124,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype and cancer who are treated with erlotinib may have increased severity of Diarrhea compared to patients with the GT or TT genotype. Other genetic and clinical factors may also influence severity of Diarrhea when treated with erlotinib."
+                },
+                {
+                    "id": 827831125,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GT genotype and cancer who are treated with erlotinib may have decreased severity of Diarrhea compared to patients with the GG genotype. Other genetic and clinical factors may also influence severity of Diarrhea when treated with erlotinib."
+                },
+                {
+                    "id": 827831126,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype and cancer who are treated with erlotinib may have decreased severity of Diarrhea compared to patients with the GG genotype. Other genetic and clinical factors may also influence severity of Diarrhea when treated with erlotinib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448119868,
+                    "date": "2016-07-11T15:45:57.826-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392634,
+                    "date": "2021-03-24T20:10:34.66-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 981419073,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086755,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); erlotinib; Neoplasms (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA134687924",
+                    "name": "erlotinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.25,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 827807459, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:23:20.400-07:00\", \"variantAnnotationId\": 827807448}], \"totalScore\": 2.25, \"vaScoreTotal\": 2.25, \"generatedDate\": \"2021-03-21T04:23:20.400-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 1444665984,
+            "accessionId": "PA166135670",
+            "allelePhenotypes": [
+                {
+                    "id": 1444665986,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GG genotype and colorectal cancer may have a shorter overall survival time and progression-free survival time when receiving anti-EGFR plus irinotecan treatment, as compared to patients with the GT or TT genotype. Other genetic and clinical factors may also influence survival time on anti-EGFR plus irinotecan treatment."
+                },
+                {
+                    "id": 1444665987,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the GT genotype and colorectal cancer may have a longer overall survival time and progression-free survival time when receiving anti-EGFR plus irinotecan treatment, as compared to patients with the GG genotype. Other genetic and clinical factors may also influence survival time on anti-EGFR plus irinotecan treatment."
+                },
+                {
+                    "id": 1444665988,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype and colorectal cancer may have a longer overall survival time and progression-free survival time when receiving anti-EGFR plus irinotecan treatment, as compared to patients with the GG genotype. Other genetic and clinical factors may also influence survival time on anti-EGFR plus irinotecan treatment."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1444665985,
+                    "date": "2015-01-13T13:07:14.234-08:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1451393721,
+                    "date": "2021-03-24T20:18:21.24-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1444665989,
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086755,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); cetuximab, irinotecan or panitumumab; Colorectal Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA10040",
+                    "name": "cetuximab"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450085",
+                    "name": "irinotecan"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA162373091",
+                    "name": "panitumumab"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA446108",
+                    "name": "Colorectal Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 2.25,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1184510665, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2021-03-21T05:01:02.268-07:00\", \"variantAnnotationId\": 1184510663}], \"totalScore\": 2.25, \"vaScoreTotal\": 2.25, \"generatedDate\": \"2021-03-21T05:01:02.268-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 637880263,
+            "accessionId": "PA166134087",
+            "allelePhenotypes": [
+                {
+                    "id": 1000539573,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Cancer cells with the GG genotype may be more sensitive to Alkylating agents than are cells with genotype GT or TT. Other genetic and clinical factors may also influence tumor response to Alkylating agents."
+                },
+                {
+                    "id": 1000539574,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Cancer cells with the GT genotype may be less sensitive to Alkylating agents than cells with genotype GG. Other genetic and clinical factors may also influence tumor response to Alkylating agents."
+                },
+                {
+                    "id": 1000539575,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Cancer cells with the TT genotype may be less sensitive to Alkylating agents than cells with genotype GG. Other genetic and clinical factors may also influence tumor response to Alkylating agents."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448119528,
+                    "date": "2016-07-11T15:42:38.127-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451392348,
+                    "date": "2021-03-24T20:08:36.011-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1000539576,
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712829",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086754,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157262",
+                        "symbol": "rs712829",
+                        "name": "rs712829"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs712829",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157262",
+                    "symbol": "rs712829",
+                    "name": "rs712829"
+                }
+            },
+            "name": "rs712829 (EGFR); Alkylating Agents; Neoplasms (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383776",
+                    "symbol": "EGFR -216G=",
+                    "name": "NM_005228.5(EGFR):c.-216G="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383775",
+                    "symbol": "EGFR -216G>T",
+                    "name": "NM_005228.5(EGFR):c.-216G>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA164712331",
+                    "name": "Alkylating Agents"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA445062",
+                    "name": "Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 0.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": null, \"step1Score\": 0.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"N/A\", \"generatedDate\": \"2021-03-21T04:15:39.950-07:00\", \"variantAnnotationId\": 655386403}], \"totalScore\": 0.0, \"vaScoreTotal\": 0.0, \"generatedDate\": \"2021-03-21T04:15:39.951-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 981475986,
+            "accessionId": "PA166134638",
+            "allelePhenotypes": [
+                {
+                    "id": 1451252321,
+                    "allele": "(CA)16/(CA)16",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the (CA)16/(CA)16 genotype and non-small cell lung cancer may have increased clinical response when treated with gefitinib as compared to patients with the (CA)17/(CA)17. Other genetic and clinical factors may also influence gefitinib response."
+                },
+                {
+                    "id": 1451252322,
+                    "allele": "(CA)16/(CA)17",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the (CA)16/(CA)17 genotype and non-small cell lung cancer may have increased clinical response when treated with gefitinib as compared to patients with the (CA)17/(CA)17. Other genetic and clinical factors may also influence gefitinib response."
+                },
+                {
+                    "id": 1451252323,
+                    "allele": "(CA)17/(CA)17",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the (CA)17/(CA)17 genotype and non-small cell lung cancer may have decreased clinical response when treated with gefitinib as compared to patients with the (CA)16/(CA)16 or (CA)16/(CA)17. Other genetic and clinical factors may also influence gefitinib response."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1448267556,
+                    "date": "2016-10-24T11:03:11.932-07:00",
+                    "type": "Approve",
+                    "version": 0
+                },
+                {
+                    "id": 1451252324,
+                    "date": "2020-08-20T06:35:55.212-07:00",
+                    "description": "Updated to new format. Removed tag on VA which duplicated another VA from same paper (one was response and one survival), also removed tag on paper without drug treatment.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451392780,
+                    "date": "2021-03-24T20:11:36.594-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1451252320,
+                "buildVersion": "GRCh37.p13",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs11568315",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55088256,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166158794",
+                        "symbol": "rs11568315",
+                        "name": "rs11568315"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1447949557,
+                    "name": "[GRCh37]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.13",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.13"
+                },
+                "refSeqPosition": 55088256,
+                "rsid": "rs11568315",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166158794",
+                    "symbol": "rs11568315",
+                    "name": "rs11568315"
+                }
+            },
+            "name": "rs11568315 (EGFR); gefitinib; Carcinoma, Non-Small-Cell Lung (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA131301952",
+                    "name": "gefitinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443622",
+                    "name": "Non-Small Cell Lung Carcinoma"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 7.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475100, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:17:49.386-07:00\", \"variantAnnotationId\": 981475086}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475156, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:17:49.386-07:00\", \"variantAnnotationId\": 981475152}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475179, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:17:49.386-07:00\", \"variantAnnotationId\": 981475175}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475188, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T04:17:49.386-07:00\", \"variantAnnotationId\": 981475186}], \"totalScore\": 7.5, \"vaScoreTotal\": 7.5, \"generatedDate\": \"2021-03-21T04:17:49.386-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1447961178,
+            "accessionId": "PA166152763",
+            "allelePhenotypes": [
+                {
+                    "id": 1447961189,
+                    "allele": "AA",
+                    "limitedEvidence": false,
+                    "phenotype": "No patients with the AA genotype are available for analysis, but patients with the AC genotype and colorectal cancer may have a decreased risk for toxicity when treated with 5-fluorouracil-based therapy together with cetuximab-irinotecan as compared to patients with the CC genotype. Other genetic and clinical factors may also influence drug toxicity."
+                },
+                {
+                    "id": 1447961190,
+                    "allele": "AC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the AC genotype and colorectal cancer may have a decreased risk for toxicity when treated with 5-fluorouracil-based therapy together with cetuximab-irinotecan as compared to patients with the CC genotype. Other genetic and clinical factors may also influence drug toxicity."
+                },
+                {
+                    "id": 1447961191,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CC genotype and colorectal cancer may have an increased risk for toxicity when treated with 5-fluorouracil-based therapy together with cetuximab-irinotecan as compared to patients with the AC genotype. Other genetic and clinical factors may also influence drug toxicity."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1447961179,
+                    "date": "2016-04-07T10:25:14.485-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1447961188,
+                    "date": "2016-04-07T10:25:54.667-07:00",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451394466,
+                    "date": "2021-03-24T20:23:41.551-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1452486086,
+                    "date": "2024-05-28T12:26:20.202-07:00",
+                    "description": "Updated score",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1447961192,
+                "buildVersion": "hg38",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs712830",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55086780,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157263",
+                        "symbol": "rs712830",
+                        "name": "rs712830"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446908145,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_005228.3",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_005228.3"
+                },
+                "refSeqPosition": -191,
+                "rsid": "rs712830",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157263",
+                    "symbol": "rs712830",
+                    "name": "rs712830"
+                }
+            },
+            "name": "rs712830 (EGFR); cetuximab, irinotecan, leucovorin and tegafur; Colorectal Neoplasms (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383777",
+                    "symbol": "EGFR -191A=",
+                    "name": "NM_005228.5(EGFR):c.-191A="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166383778",
+                    "symbol": "EGFR -191A>C",
+                    "name": "NM_005228.5(EGFR):c.-191A>C"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA10040",
+                    "name": "cetuximab"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450085",
+                    "name": "irinotecan"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA450198",
+                    "name": "leucovorin"
+                },
+                {
+                    "objCls": "Chemical",
+                    "id": "PA452620",
+                    "name": "tegafur"
+                }
+            ],
+            "relatedChemicalsLogic": "And",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA446108",
+                    "name": "Colorectal Neoplasms"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 1.75,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981345622, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:26:19.863-07:00\", \"variantAnnotationId\": 981345612}], \"totalScore\": 1.75, \"vaScoreTotal\": 1.75, \"generatedDate\": \"2024-05-28T12:26:20.033-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 1447961166,
+            "accessionId": "PA166152762",
+            "allelePhenotypes": [
+                {
+                    "id": 1447961168,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CC genotype and non-small-cell lung cancer may have a better response to treatment with gefitinib as compared to patients with the CT or TT genotype. Other genetic and clinical factors may also influence response to gefitinib."
+                },
+                {
+                    "id": 1447961169,
+                    "allele": "CT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CT genotype and non-small-cell lung cancer may have a poorer response to treatment with gefitinib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence response to gefitinib."
+                },
+                {
+                    "id": 1447961170,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype and non-small-cell lung cancer may have a poorer response to treatment with gefitinib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence response to gefitinib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1447961167,
+                    "date": "2016-04-07T10:20:12.814-07:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1449765097,
+                    "date": "2018-11-05T14:24:28.122-08:00",
+                    "description": "Updated OMB race to appropriate biogeographical group",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451394465,
+                    "date": "2021-03-24T20:23:41.114-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1447961171,
+                "buildVersion": "hg38",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs2293347",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55268916,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157355",
+                        "symbol": "rs2293347",
+                        "name": "rs2293347"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446908145,
+                    "resource": "RefSeq RNA",
+                    "resourceId": "NM_005228.3",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_005228.3"
+                },
+                "refSeqPosition": 2982,
+                "rsid": "rs2293347",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157355",
+                    "symbol": "rs2293347",
+                    "name": "rs2293347"
+                }
+            },
+            "name": "rs2293347 (EGFR); gefitinib; Carcinoma, Non-Small-Cell Lung (level 3 Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372255",
+                    "symbol": "EGFR 2982C=",
+                    "name": "NM_005228.5(EGFR):c.2982C= (p.Asp994=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372254",
+                    "symbol": "EGFR 2982C>T",
+                    "name": "NM_005228.5(EGFR):c.2982C>T (p.Asp994=)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA131301952",
+                    "name": "gefitinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443622",
+                    "name": "Non-Small Cell Lung Carcinoma"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 4.5,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475165, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:29:54.598-07:00\", \"variantAnnotationId\": 981475158}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475171, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:29:54.598-07:00\", \"variantAnnotationId\": 981475166}], \"totalScore\": 4.5, \"vaScoreTotal\": 4.5, \"generatedDate\": \"2021-03-21T05:29:54.598-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        },
+        {
+            "id": 1449164763,
+            "accessionId": "PA166176786",
+            "allelePhenotypes": [
+                {
+                    "id": 1449164765,
+                    "allele": "CC",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CC genotype and gastrointestinal stromal tumors (GIST) may have a decreased risk for conjunctival hemorrhage when treated with imatinib as compared to patients with the CT or TT genotype. Other genetic and clinical factors may also influence risk for conjunctival hemorrhage."
+                },
+                {
+                    "id": 1449164766,
+                    "allele": "CT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the CT genotype and gastrointestinal stromal tumors (GIST) may have an increased risk for conjunctival hemorrhage when treated with imatinib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence risk for conjunctival hemorrhage."
+                },
+                {
+                    "id": 1449164767,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with the TT genotype and gastrointestinal stromal tumors (GIST) may have an increased risk for conjunctival hemorrhage when treated with imatinib as compared to patients with the CC genotype. Other genetic and clinical factors may also influence risk for conjunctival hemorrhage."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1449164764,
+                    "date": "2018-01-29T13:58:22.745-08:00",
+                    "type": "Create",
+                    "version": 0
+                },
+                {
+                    "id": 1451395302,
+                    "date": "2021-03-24T20:29:51.498-07:00",
+                    "description": "CA score added as part of scoring system release. LOE may have automatically changed based on new score but may be subject to further changes upon curator review.",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923056,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "3",
+                "termId": "levelsOfEvidence:827923056",
+                "valid": true
+            },
+            "location": {
+                "id": 1449164768,
+                "buildVersion": "GRCh37",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs10258429",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55238087,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166176775",
+                        "symbol": "rs10258429",
+                        "name": "rs10258429"
+                    }
+                ],
+                "refSeqPosition": -1,
+                "rsid": "rs10258429",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166176775",
+                    "symbol": "rs10258429",
+                    "name": "rs10258429"
+                }
+            },
+            "name": "rs10258429 (EGFR); imatinib; Gastrointestinal Stromal Tumors (level 3 Toxicity)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166369073",
+                    "symbol": "EGFR 1881-781C=",
+                    "name": "NM_005228.5(EGFR):c.1881-781C="
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166369074",
+                    "symbol": "EGFR 1881-781C>T",
+                    "name": "NM_005228.5(EGFR):c.1881-781C>T"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA10804",
+                    "name": "imatinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA151958383",
+                    "name": "Gastrointestinal Stromal Tumors"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [],
+            "score": 3.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 1449164701, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2021-03-21T05:30:34.520-07:00\", \"variantAnnotationId\": 1449164694}], \"totalScore\": 3.0, \"vaScoreTotal\": 3.0, \"generatedDate\": \"2021-03-21T05:30:34.520-07:00\", \"labelScoreTotal\": 0.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Toxicity"
+            ]
+        },
+        {
+            "id": 981420042,
+            "accessionId": "PA166134633",
+            "allelePhenotypes": [
+                {
+                    "id": 1451322161,
+                    "allele": "GG",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with advanced non-small-cell lung cancer and an activating somatic EGFR mutation, for example the GG genotype at rs121434568 (also known as L858R), may have an increased response to gefitinib, as measured by response rate and progression-free survival time, as compared to patients who do not have an activating EGFR mutation, for example the TT genotype at rs121434568. Many of the studies listed here combine patients with different activating somatic EGFR mutations, such as L858R and exon 19 deletions, together for analysis. Other genetic and clinical factors may also affect response to gefitinib."
+                },
+                {
+                    "id": 1451322162,
+                    "allele": "GT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with advanced non-small-cell lung cancer and an activating somatic EGFR mutation, for example the GT genotype at rs121434568 (also known as L858R), may have an increased response to gefitinib, as measured by response rate and progression-free survival time, as compared to patients who do not have an activating EGFR mutation, for example the TT genotype at rs121434568. Many of the studies listed here combine patients with different activating somatic EGFR mutations, such as L858R and exon 19 deletions, together for analysis. Other genetic and clinical factors may also affect response to gefitinib."
+                },
+                {
+                    "id": 1451322163,
+                    "allele": "TT",
+                    "limitedEvidence": false,
+                    "phenotype": "Patients with advanced non-small-cell lung cancer and who do not carry an activating somatic EGFR mutation, for example the TT genotype at rs121434568 (also known as L858R), may have a decreased response to gefitinib, as measured by response rate and progression-free survival time, as compared to patients who have an activating EGFR mutation, for example the GG or GT genotypes at rs121434568. Many of the studies listed here combine patients with different activating somatic EGFR mutations, such as L858R and exon 19 deletions, together for analysis. Other genetic and clinical factors may also affect response to gefitinib."
+                }
+            ],
+            "conflictingVariantAnnotationIds": [],
+            "history": [
+                {
+                    "id": 1449190665,
+                    "date": "2018-03-21T00:00:00-07:00",
+                    "description": "corrected a small typo (added the word \"to\" to all sentences).",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451240684,
+                    "date": "2020-08-06T13:45:41.139-07:00",
+                    "description": "Added additional VAs from PMIDs 22760226 and 22370314, rewrote phenotype descriptions, changed LOE to 1A as there is a supporting FDA label",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451322164,
+                    "date": "2021-02-01T06:58:32.126-08:00",
+                    "description": "Attached FDA label and removed override.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1451392000,
+                    "date": "2021-03-24T20:00:51.433-07:00",
+                    "description": "CA score added as part of scoring system release. LOE assigned following curator review.",
+                    "type": "Update",
+                    "version": 0
+                },
+                {
+                    "id": 1452485942,
+                    "date": "2024-05-28T12:19:59.2-07:00",
+                    "description": "Updated score",
+                    "type": "Update",
+                    "version": 0
+                }
+            ],
+            "levelOfEvidence": {
+                "id": 827923052,
+                "resource": "Level of Evidence",
+                "synonyms": [],
+                "term": "1A",
+                "termId": "levelsOfEvidence:827923052",
+                "valid": true
+            },
+            "location": {
+                "id": 1451322160,
+                "buildVersion": "GRCh38.p7",
+                "chromosomeId": "PA534",
+                "chromosomeName": "chr7",
+                "copyNumber": "1",
+                "diplotypes": [],
+                "displayName": "rs121434568",
+                "genes": [
+                    {
+                        "objCls": "Gene",
+                        "id": "PA7360",
+                        "symbol": "EGFR",
+                        "name": "epidermal growth factor receptor"
+                    }
+                ],
+                "gpPosition": 55191822,
+                "haplotypes": [],
+                "linkedObjects": [
+                    {
+                        "objCls": "Variant",
+                        "id": "PA166157527",
+                        "symbol": "rs121434568",
+                        "name": "rs121434568"
+                    }
+                ],
+                "refSeqCrossReference": {
+                    "id": 1446906634,
+                    "name": "[GRCh38]chr7",
+                    "resource": "RefSeq DNA",
+                    "resourceId": "NC_000007.14",
+                    "_url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_000007.14"
+                },
+                "refSeqPosition": 55191822,
+                "rsid": "rs121434568",
+                "tagGene": false,
+                "type": "SNP",
+                "variant": {
+                    "objCls": "Variant",
+                    "id": "PA166157527",
+                    "symbol": "rs121434568",
+                    "name": "rs121434568"
+                }
+            },
+            "name": "rs121434568 (EGFR); gefitinib; Carcinoma, Non-Small-Cell Lung (level 1A Efficacy)",
+            "objCls": "SummaryAnnotation",
+            "overrideLevel": false,
+            "pediatric": false,
+            "relatedAlleles": [
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372021",
+                    "symbol": "EGFR 2573T=",
+                    "name": "NM_005228.5(EGFR):c.2573T= (p.Leu858=)"
+                },
+                {
+                    "objCls": "SNV",
+                    "id": "PA166372020",
+                    "symbol": "EGFR 2573T>G",
+                    "name": "NM_005228.5(EGFR):c.2573T>G (p.Leu858Arg)"
+                }
+            ],
+            "relatedChemicals": [
+                {
+                    "objCls": "Chemical",
+                    "id": "PA131301952",
+                    "name": "gefitinib"
+                }
+            ],
+            "relatedChemicalsLogic": "Or",
+            "relatedDiseases": [
+                {
+                    "objCls": "Phenotype",
+                    "id": "PA443622",
+                    "name": "Non-Small Cell Lung Carcinoma"
+                }
+            ],
+            "relatedGuidelines": [],
+            "relatedLabels": [
+                {
+                    "objCls": "LabelAnnotation",
+                    "id": "PA166104789",
+                    "name": "Annotation of FDA Drug Label for gefitinib and EGFR"
+                }
+            ],
+            "score": 190.0,
+            "scoreDetails": "{\"vaScores\": [{\"step5A\": 0.5, \"step5B\": 1.0, \"chosenSpId\": 1446908249, \"step1Score\": 1.0, \"step2Score\": 1.5, \"step3Score\": 1.0, \"step4Score\": 0.0, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 1446908230}, {\"step5A\": 0.5, \"step5B\": 1.0, \"chosenSpId\": 1446908181, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 1.0, \"step4Score\": 0.5, \"totalScore\": 1.75, \"chosenSpIndex\": \"1 of 2\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 1446908159}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417225, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417211}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417246, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417228}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417255, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417247}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417264, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417256}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417295, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417279}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417304, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.75, \"step4Score\": 0.5, \"totalScore\": 3.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417296}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981417314, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981417305}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419235, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419226}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419242, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419236}, {\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": 981419330, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419322}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419337, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419331}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419459, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419441}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419468, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419460}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419475, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419469}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419486, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.5, \"totalScore\": 2.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419477}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419597, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419589}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419604, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419598}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419615, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419607}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419622, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419616}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419630, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.5, \"totalScore\": 3.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419624}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419642, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.25, \"step4Score\": 0.5, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419634}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419649, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419643}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419661, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419653}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419676, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.5, \"step4Score\": 0.0, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419668}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419718, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419710}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419725, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419719}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419735, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.5, \"totalScore\": 2.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419727}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419742, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.5, \"totalScore\": 2.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419736}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419754, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419746}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419761, \"step1Score\": 1.0, \"step2Score\": 0.5, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 1.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419755}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419811, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419803}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981419821, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981419813}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475200, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981475192}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475207, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981475201}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981475376, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.5, \"totalScore\": 2.5, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981475368}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981477348, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": 2.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981477340}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981477355, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.25, \"step4Score\": 0.5, \"totalScore\": 2.75, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981477349}, {\"step5A\": 1.0, \"step5B\": -1.0, \"chosenSpId\": 981477363, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.25, \"step4Score\": 0.0, \"totalScore\": -1.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981477357}, {\"step5A\": 1.0, \"step5B\": 1.0, \"chosenSpId\": 981477371, \"step1Score\": 1.0, \"step2Score\": 1.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 2.0, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981477365}, {\"step5A\": 1.0, \"step5B\": -0.25, \"chosenSpId\": 981477379, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": -0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981477373}, {\"step5A\": 1.0, \"step5B\": -0.25, \"chosenSpId\": 981477387, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": -0.25, \"chosenSpIndex\": \"1 of 1\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 981477381}, {\"step5A\": 1.0, \"step5B\": 0.0, \"chosenSpId\": null, \"step1Score\": 1.0, \"step2Score\": 0.0, \"step3Score\": 0.0, \"step4Score\": 0.0, \"totalScore\": 0.0, \"chosenSpIndex\": \"N/A\", \"generatedDate\": \"2024-05-28T12:19:59.034-07:00\", \"variantAnnotationId\": 827926134}], \"totalScore\": 190.0, \"vaScoreTotal\": 90.0, \"generatedDate\": \"2024-05-28T12:19:59.112-07:00\", \"labelScoreTotal\": 100.0, \"guidelineScoreTotal\": 0.0}",
+            "types": [
+                "Efficacy"
+            ]
+        }
+    ],
+    "status": "success"
+}

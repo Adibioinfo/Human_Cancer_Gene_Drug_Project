@@ -1,0 +1,10 @@
+Metric,Value
+Integrated pairs,1050
+DGIdb pairs,1040
+ClinPGx unique pairs,34
+Shared pairs,24
+Single-drug ClinPGx pairs,13
+Regimen-derived ClinPGx pairs,26
+Conservative integrated pairs,1040
+Checks passed,16
+Checks failed,0

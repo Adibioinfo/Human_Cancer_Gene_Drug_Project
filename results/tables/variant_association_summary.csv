@@ -1,0 +1,5 @@
+Gene_Symbol,Negative,Positive,Total_Annotations
+BRCA1,1,0,1
+EGFR,14,111,125
+ERBB2,4,3,7
+TP53,5,11,16

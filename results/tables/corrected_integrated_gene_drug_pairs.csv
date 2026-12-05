@@ -1,0 +1,1051 @@
+Gene_Symbol,Drug_Normalized,DGIdb_Drug,Interaction_Types,Evidence_Sources,ClinPGx_Evidence_Rows,Variant_Evidence_Rows,Clinical_Evidence_Rows,Positive_Records,Negative_Records,Unknown_Records,Regimen_Derived_Rows,Has_DGIdb_Evidence,Has_ClinPGx_Evidence,Evidence_Overlap
+BRCA1,2phenylquinoline,2-PHENYLQUINOLINE,,DTC,,,,,,,,True,False,False
+BRCA1,6hydroxyflavone,6-HYDROXYFLAVONE,,DTC,,,,,,,,True,False,False
+BRCA1,7hydroxyflavone,7-HYDROXYFLAVONE,,DTC,,,,,,,,True,False,False
+BRCA1,7hydroxyisoflavone,7-HYDROXY ISOFLAVONE,,DTC,,,,,,,,True,False,False
+BRCA1,abirateroneacetate,ABIRATERONE ACETATE,,MOAlmanac,,,,,,,,True,False,False
+BRCA1,anthracyclineantineoplasticantibiotic,ANTHRACYCLINE ANTINEOPLASTIC ANTIBIOTIC,,NCI,,,,,,,,True,False,False
+BRCA1,apigenin,APIGENIN,,DTC,,,,,,,,True,False,False
+BRCA1,aurintricarboxylicacid,AURINTRICARBOXYLIC ACID,,DTC,,,,,,,,True,False,False
+BRCA1,bevacizumab,BEVACIZUMAB,,MOAlmanac,,,,,,,,True,False,False
+BRCA1,bleomycin,BLEOMYCIN,,NCI,,,,,,,,True,False,False
+BRCA1,calycosin,CALYCOSIN,,DTC,,,,,,,,True,False,False
+BRCA1,carboplatin,CARBOPLATIN,,ClearityFoundationBiomarkers; CIViC,,,,,,,,True,False,False
+BRCA1,cediranib,CEDIRANIB,,CIViC,,,,,,,,True,False,False
+BRCA1,chemblchembl1078244,CHEMBL:CHEMBL1078244,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl114544,CHEMBL:CHEMBL114544,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1214407,CHEMBL:CHEMBL1214407,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl12658,CHEMBL:CHEMBL12658,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1308677,CHEMBL:CHEMBL1308677,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1320798,CHEMBL:CHEMBL1320798,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1404865,CHEMBL:CHEMBL1404865,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1405979,CHEMBL:CHEMBL1405979,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1420181,CHEMBL:CHEMBL1420181,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1481721,CHEMBL:CHEMBL1481721,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl153505,CHEMBL:CHEMBL153505,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1574420,CHEMBL:CHEMBL1574420,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1709259,CHEMBL:CHEMBL1709259,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl1998001,CHEMBL:CHEMBL1998001,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl273891,CHEMBL:CHEMBL273891,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl316796,CHEMBL:CHEMBL316796,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl446567,CHEMBL:CHEMBL446567,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl452954,CHEMBL:CHEMBL452954,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl484663,CHEMBL:CHEMBL484663,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl546649,CHEMBL:CHEMBL546649,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl546865,CHEMBL:CHEMBL546865,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl581910,CHEMBL:CHEMBL581910,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl581929,CHEMBL:CHEMBL581929,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl587620,CHEMBL:CHEMBL587620,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl588525,CHEMBL:CHEMBL588525,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl588683,CHEMBL:CHEMBL588683,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl589207,CHEMBL:CHEMBL589207,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl593254,CHEMBL:CHEMBL593254,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl600315,CHEMBL:CHEMBL600315,,DTC,,,,,,,,True,False,False
+BRCA1,chemblchembl66279,CHEMBL:CHEMBL66279,,DTC,,,,,,,,True,False,False
+BRCA1,chrysindimethylether,CHRYSIN DIMETHYL ETHER,,DTC,,,,,,,,True,False,False
+BRCA1,cisplatin,CISPLATIN,,CIViC; ClearityFoundationBiomarkers; NCI; CGI,,,,,,,,True,False,False
+BRCA1,daidzin,DAIDZIN,,DTC,,,,,,,,True,False,False
+BRCA1,daunorubicinhydrochloride,DAUNORUBICIN HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+BRCA1,dephostatin,DEPHOSTATIN,,DTC,,,,,,,,True,False,False
+BRCA1,dimethylyellow,DIMETHYL YELLOW,,DTC,,,,,,,,True,False,False
+BRCA1,dipyridamole,DIPYRIDAMOLE,,DTC,,,,,,,,True,False,False
+BRCA1,doxorubicinhydrochloride,DOXORUBICIN HYDROCHLORIDE,,NCI; DTC,,,,,,,,True,False,False
+BRCA1,emodin,EMODIN,,NCI,,,,,,,,True,False,False
+BRCA1,enzalutamide,ENZALUTAMIDE,,MOAlmanac,,,,,,,,True,False,False
+BRCA1,euflavine,EUFLAVINE,,DTC,,,,,,,,True,False,False
+BRCA1,gammafagarine,GAMMA-FAGARINE,,DTC,,,,,,,,True,False,False
+BRCA1,gemcitabine,GEMCITABINE,,NCI; CIViC,,,,,,,,True,False,False
+BRCA1,glabridin,GLABRIDIN,,DTC,,,,,,,,True,False,False
+BRCA1,harmalol,HARMALOL,,DTC,,,,,,,,True,False,False
+BRCA1,ilepcimide,ILEPCIMIDE,,DTC,,,,,,,,True,False,False
+BRCA1,irofulven,IROFULVEN,,NCI,,,,,,,,True,False,False
+BRCA1,mitomycin,MITOMYCIN,,NCI,,,,,,,,True,False,False
+BRCA1,mitoxantronehydrochloride,MITOXANTRONE HYDROCHLORIDE,,NCI,,,,,,,,True,False,False
+BRCA1,nilered,NILE RED,,DTC,,,,,,,,True,False,False
+BRCA1,niraparib,NIRAPARIB,,ClearityFoundationBiomarkers; CIViC; MOAlmanac; ClinPGx; OncoKB,,,,,,,,True,False,False
+BRCA1,olaparib,OLAPARIB,,CIViC; OncoKB; CGI; ClearityFoundationBiomarkers; MOAlmanac; ClinPGx,,,,,,,,True,False,False
+BRCA1,ononin,ONONIN,,DTC,,,,,,,,True,False,False
+BRCA1,oxaliplatin,OXALIPLATIN,,CIViC; ClearityFoundationBiomarkers,,,,,,,,True,False,False
+BRCA1,paclitaxelproteinbound,PACLITAXEL PROTEIN-BOUND,,NCI,,,,,,,,True,False,False
+BRCA1,parptankyraseinhibitor2x121,PARP/TANKYRASE INHIBITOR 2X-121,,ClearityFoundationBiomarkers,,,,,,,,True,False,False
+BRCA1,phenamilmethanesulfonate,PHENAMIL METHANESULFONATE,,DTC,,,,,,,,True,False,False
+BRCA1,phytoestrogen,PHYTOESTROGEN,,NCI,,,,,,,,True,False,False
+BRCA1,pidnarulex,PIDNARULEX,,CIViC,,,,,,,,True,False,False
+BRCA1,pifexole,PIFEXOLE,,DTC,,,,,,,,True,False,False
+BRCA1,piperine,PIPERINE,,DTC,,,,,,,,True,False,False
+BRCA1,platinumcompound,PLATINUM COMPOUND,,CIViC,,,,,,,,True,False,False
+BRCA1,prednisolone,PREDNISOLONE,,MOAlmanac,,,,,,,,True,False,False
+BRCA1,prednisone,PREDNISONE,,MOAlmanac,,,,,,,,True,False,False
+BRCA1,purpurin,PURPURIN,,DTC,,,,,,,,True,False,False
+BRCA1,quarfloxin,QUARFLOXIN,,CIViC,,,,,,,,True,False,False
+BRCA1,quinalizarin,QUINALIZARIN,,DTC,,,,,,,,True,False,False
+BRCA1,resveratrol,RESVERATROL,,DTC,,,,,,,,True,False,False
+BRCA1,riboflavin,RIBOFLAVIN,,DTC,,,,,,,,True,False,False
+BRCA1,rucaparib,RUCAPARIB,,CIViC; MOAlmanac; ClearityFoundationBiomarkers; OncoKB; CGI; ClinPGx,,,,,,,,True,False,False
+BRCA1,sacituzumabgovitecan,SACITUZUMAB GOVITECAN,,ClinPGx,,,,,,,,True,False,False
+BRCA1,sb204741,SB 204741,,DTC,,,,,,,,True,False,False
+BRCA1,semustine,SEMUSTINE,,DTC,,,,,,,,True,False,False
+BRCA1,sodiumtanshinoneiiasulfonate,SODIUM TANSHINONE IIA SULFONATE,,DTC,,,,,,,,True,False,False
+BRCA1,talazoparib,TALAZOPARIB,,ClearityFoundationBiomarkers; CIViC; MOAlmanac; ClinPGx; OncoKB,,,,,,,,True,False,False
+BRCA1,tamoxifencitrate,TAMOXIFEN CITRATE,,NCI,,,,,,,,True,False,False
+BRCA1,therapeutichormone,THERAPEUTIC HORMONE,,NCI,,,,,,,,True,False,False
+BRCA1,thiabendazole,THIABENDAZOLE,,DTC,,,,,,,,True,False,False
+BRCA1,thunberginole,THUNBERGINOL E,,DTC,,,,,,,,True,False,False
+BRCA1,tiaprofenicacid,TIAPROFENIC ACID,,DTC,,,,,,,,True,False,False
+BRCA1,veliparib,VELIPARIB,,ClearityFoundationBiomarkers; CGI; CIViC,,,,,,,,True,False,False
+BRCA1,vinorelbine,VINORELBINE,,NCI,,,,,,,,True,False,False
+BRCA1,vu0001171,VU0001171,,DTC,,,,,,,,True,False,False
+BRCA1,wistin,WISTIN,,DTC,,,,,,,,True,False,False
+EGFR,abivertinib,ABIVERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,abivertinibmaleate,ABIVERTINIB MALEATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,acalabrutinib,ACALABRUTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,aee788,AEE788,inhibitor,PRISM; MyCancerGenome; Drug Repurposing Hub; ChEMBL; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,afatinib,AFATINIB,inhibitor,MyCancerGenome; TdgClinicalTrial; FDA; CIViC; MOAlmanac; PRISM; OncoKB; TALC; TTD; DTC; CGI; MyCancerGenomeClinicalTrial; DoCM; COSMIC; GuideToPharmacology; CancerCommons; Drug Repurposing Hub,2.0,2.0,0.0,1.0,1.0,0.0,0.0,True,True,True
+EGFR,afatinibdimaleate,AFATINIB DIMALEATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,ag1024,AG 1024,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,ag112,AG 112,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,ag1478,AG1478,inhibitor,GuideToPharmacology; DTC,,,,,,,,True,False,False
+EGFR,ag490,AG 490,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,ag9,AG 9,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,agerafenib,AGERAFENIB,inhibitor,ChEMBL; Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,alisertib,ALISERTIB,,DTC,,,,,,,,True,False,False
+EGFR,allitinib,ALLITINIB,,Drug Repurposing Hub; PRISM; TTD,,,,,,,,True,False,False
+EGFR,aloeemodin,ALOE-EMODIN,,DTC,,,,,,,,True,False,False
+EGFR,alvocidib,ALVOCIDIB,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,amivantamab,AMIVANTAMAB,,CIViC; ClinPGx; MOAlmanac,,,,,,,,True,False,False
+EGFR,amphiregulin,AMPHIREGULIN,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,antiegfrher2her3monoclonalantibodymixturesym013,ANTI-EGFR/HER2/HER3 MONOCLONAL ANTIBODY MIXTURE SYM013,,TTD,,,,,,,,True,False,False
+EGFR,antiegfrmonoclonalantibodyemd55900,ANTI-EGFR MONOCLONAL ANTIBODY EMD 55900,,TTD,,,,,,,,True,False,False
+EGFR,antiegfrmonoclonalantibodygtmab52gex,ANTI-EGFR MONOCLONAL ANTIBODY GT-MAB 5.2-GEX,,TTD,,,,,,,,True,False,False
+EGFR,antiegfrmonoclonalantibodysyn004,ANTI-EGFR MONOCLONAL ANTIBODY SYN004,,TTD,,,,,,,,True,False,False
+EGFR,antiegfrviiiantibodydrugconjugateamg595,ANTI-EGFRVIII ANTIBODY DRUG CONJUGATE AMG 595,,TTD,,,,,,,,True,False,False
+EGFR,antiegfrviiiimmunotoxinmr11,ANTI-EGFRVIII IMMUNOTOXIN MR1-1,,TTD,,,,,,,,True,False,False
+EGFR,antierbb3monoclonalantibodyav203,ANTI-ERBB3 MONOCLONAL ANTIBODY AV-203,inhibitor,TALC,,,,,,,,True,False,False
+EGFR,antimetegfrmonoclonalantibodyly3164530,ANTI-MET/EGFR MONOCLONAL ANTIBODY LY3164530,,TTD,,,,,,,,True,False,False
+EGFR,antimetmonoclonalantibodymixturesym015,ANTI-MET MONOCLONAL ANTIBODY MIXTURE SYM015,,TTD,,,,,,,,True,False,False
+EGFR,antipd1monoclonalantibody,ANTI-PD1 MONOCLONAL ANTIBODY,,CIViC,,,,,,,,True,False,False
+EGFR,antipdl1monoclonalantibody,ANTI-PD-L1 MONOCLONAL ANTIBODY,,CIViC,,,,,,,,True,False,False
+EGFR,ap26113,AP-26113,inhibitor,MyCancerGenomeClinicalTrial,,,,,,,,True,False,False
+EGFR,asandeutertinib,ASANDEUTERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,atezolizumab,ATEZOLIZUMAB,,ClinPGx; FDA; MOAlmanac,,,,,,,,True,False,False
+EGFR,aumolertinib,AUMOLERTINIB,inhibitor,MOAlmanac; ChEMBL; Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,av412,AV-412,inhibitor,TdgClinicalTrial; Drug Repurposing Hub; TALC,,,,,,,,True,False,False
+EGFR,az5104,AZ5104,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,azd4769,AZD-4769,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,bafisontamab,BAFISONTAMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,barasertibhqpa,BARASERTIB-HQPA,,DTC,,,,,,,,True,False,False
+EGFR,befotertinib,BEFOTERTINIB,inhibitor,CIViC; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,betacellulin,BETACELLULIN,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,bevacizumab,BEVACIZUMAB,,CIViC; MOAlmanac,,,,,,,,True,False,False
+EGFR,bi4020,BI-4020,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,bi4142,BI-4142,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,binimetinib,BINIMETINIB,,PRISM,,,,,,,,True,False,False
+EGFR,bizrolertinib,BIZROLERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,bms599626,BMS-599626,inhibitor,ChEMBL; GuideToPharmacology; DTC,,,,,,,,True,False,False
+EGFR,bms690514,BMS-690514,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,bosutinib,BOSUTINIB,,PRISM,,,,,,,,True,False,False
+EGFR,bpiqi,BPIQ-I,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,brigatinib,BRIGATINIB,inhibitor,ChEMBL; Drug Repurposing Hub; PRISM; GuideToPharmacology; CIViC,,,,,,,,True,False,False
+EGFR,c34zhuetal2023,"C34 [ZHU ET AL., 2023]",inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,canertinib,CANERTINIB,inhibitor,GuideToPharmacology; Drug Repurposing Hub; PRISM; DTC; TALC; MyCancerGenome; CIViC,,,,,,,,True,False,False
+EGFR,canertinibdihydrochloride,CANERTINIB DIHYDROCHLORIDE,,TTD,,,,,,,,True,False,False
+EGFR,capsaicin,CAPSAICIN,,PRISM,,,,,,,,True,False,False
+EGFR,carboplatin,CARBOPLATIN,,ClinPGx; CIViC; MOAlmanac,1.0,1.0,0.0,1.0,0.0,0.0,1.0,True,True,True
+EGFR,cemiplimab,CEMIPLIMAB,,ClinPGx,,,,,,,,True,False,False
+EGFR,cenisertib,CENISERTIB,,DTC,,,,,,,,True,False,False
+EGFR,cep11981,CEP-11981,,DTC,,,,,,,,True,False,False
+EGFR,cetuximab,CETUXIMAB,antibody; inhibitor,CGI; DoCM; TTD; TdgClinicalTrial; GuideToPharmacology; CancerCommons; ChEMBL; CIViC; TALC; MyCancerGenome; TEND; ClearityFoundationBiomarkers; FDA,19.0,10.0,9.0,3.0,7.0,9.0,14.0,True,True,True
+EGFR,cetuximabsarotalocan,CETUXIMAB SAROTALOCAN,binder,ChEMBL,,,,,,,,True,False,False
+EGFR,cetuximabsarotalocansodium,CETUXIMAB SAROTALOCAN SODIUM,,TTD,,,,,,,,True,False,False
+EGFR,cgp53353,CGP53353,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,cgs15943,CGS 15943,,PRISM,,,,,,,,True,False,False
+EGFR,ch7233163,CH7233163,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,chemblchembl1077773,CHEMBL:CHEMBL1077773,,DTC,,,,,,,,True,False,False
+EGFR,chemblchembl1078000,CHEMBL:CHEMBL1078000,,DTC,,,,,,,,True,False,False
+EGFR,chemblchembl1358137,CHEMBL:CHEMBL1358137,,DTC,,,,,,,,True,False,False
+EGFR,chemblchembl1914653,CHEMBL:CHEMBL1914653,,DTC,,,,,,,,True,False,False
+EGFR,chemblchembl285063,CHEMBL:CHEMBL285063,,DTC,,,,,,,,True,False,False
+EGFR,chemblchembl29197,CHEMBL:CHEMBL29197,,DTC,,,,,,,,True,False,False
+EGFR,cipatinib,CIPATINIB,,TTD,,,,,,,,True,False,False
+EGFR,cisplatin,CISPLATIN,,MOAlmanac; CIViC,,,,,,,,True,False,False
+EGFR,compound17bpmid35286086,COMPOUND 17B [PMID: 35286086],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,compound18jpmid35446588,COMPOUND 18J [PMID: 35446588],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,compound19apmid30503936,COMPOUND 19A [PMID: 30503936],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,compound38pmid24915291,COMPOUND 38 [PMID: 24915291],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,compound52pmid36749735,COMPOUND 52 [PMID: 36749735],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,compound56pmid8568816,COMPOUND 56 [PMID: 8568816],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,compound6gpmid30633509,COMPOUND 6G [PMID: 30633509],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,cp547632,CP-547632,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,crizotinib,CRIZOTINIB,,CIViC,,,,,,,,True,False,False
+EGFR,cudc101,CUDC-101,inhibitor,ChEMBL; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,curcumin,CURCUMIN,,DTC,,,,,,,,True,False,False
+EGFR,cyc116,CYC-116,,DTC,,,,,,,,True,False,False
+EGFR,dacomitinib,DACOMITINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,dacomitinibanhydrous,DACOMITINIB ANHYDROUS,inhibitor,PRISM; TTD; DTC; MyCancerGenome; TALC; FDA; CancerCommons; TdgClinicalTrial; ChEMBL; CIViC; GuideToPharmacology; Drug Repurposing Hub; MOAlmanac; MyCancerGenomeClinicalTrial; OncoKB; ClinPGx,,,,,,,,True,False,False
+EGFR,dasatinibanhydrous,DASATINIB ANHYDROUS,,PRISM,,,,,,,,True,False,False
+EGFR,datopotamabderuxtecan,DATOPOTAMAB DERUXTECAN,,CIViC; MOAlmanac,,,,,,,,True,False,False
+EGFR,deguelin,DEGUELIN,,CIViC,,,,,,,,True,False,False
+EGFR,dehydratedalcohol,DEHYDRATED ALCOHOL,,NCI,,,,,,,,True,False,False
+EGFR,delphinidin,DELPHINIDIN,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,depatuxizumab,DEPATUXIZUMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,depatuxizumabmafodotin,DEPATUXIZUMAB MAFODOTIN,binder,ChEMBL,,,,,,,,True,False,False
+EGFR,dimethylcurcumin,DIMETHYLCURCUMIN,,DTC,,,,,,,,True,False,False
+EGFR,doramapimod,DORAMAPIMOD,,DTC,,,,,,,,True,False,False
+EGFR,dosimertinib,DOSIMERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,dovitinib,DOVITINIB,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,duligotuzumab,DULIGOTUZUMAB,antibody; inhibitor,TTD; MyCancerGenome; ChEMBL,,,,,,,,True,False,False
+EGFR,durvalumab,DURVALUMAB,,ClinPGx,,,,,,,,True,False,False
+EGFR,eai045,EAI045,modulator,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,egf,EGF,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,egfrerbb2erbb4inhibitor,EGFR/ERBB-2/ERBB-4 INHIBITOR,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,egfrerbb2inhibitor,EGFR/ERBB-2 INHIBITOR,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,egfrinhibitor,EGFR INHIBITOR,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,egfrinhibitor57,EGFR INHIBITOR 57,modulator,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,egfrinhibitornrc2694,EGFR INHIBITOR NRC-2694,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,egfrmutantselectiveinhibitorwz4002,EGFR MUTANT-SELECTIVE INHIBITOR WZ4002,,Drug Repurposing Hub; PRISM,,,,,,,,True,False,False
+EGFR,emupertinib,EMUPERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,ep26,EP26,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,epidermalgrowthfactor,EPIDERMAL GROWTH FACTOR,,TTD,,,,,,,,True,False,False
+EGFR,epidermalgrowthfactorreceptortyrosinekinaseinhibitor,EPIDERMAL GROWTH FACTOR RECEPTOR TYROSINE KINASE INHIBITOR,,CIViC,,,,,,,,True,False,False
+EGFR,epigen,EPIGEN,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,epiregulin,EPIREGULIN,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,epitinib,EPITINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,erlotinib,ERLOTINIB,inhibitor,TALC; COSMIC; ClinPGx; CancerCommons; FDA; ClearityFoundationClinicalTrial; DTC; MOAlmanac; CGI; Drug Repurposing Hub; TEND; MyCancerGenome; TTD; DoCM; GuideToPharmacology; TdgClinicalTrial; PRISM; OncoKB; CIViC; ClearityFoundationBiomarkers,41.0,32.0,9.0,32.0,0.0,9.0,16.0,True,True,True
+EGFR,erlotinibhydrochloride,ERLOTINIB HYDROCHLORIDE,inhibitor,MyCancerGenomeClinicalTrial,,,,,,,,True,False,False
+EGFR,example10cn110740999a,EXAMPLE 10 [CN110740999A],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,falnidamol,FALNIDAMOL,inhibitor,Drug Repurposing Hub; TTD; ChEMBL; GuideToPharmacology; PRISM,,,,,,,,True,False,False
+EGFR,fenofibratemicronized,FENOFIBRATE MICRONIZED,,PRISM,,,,,,,,True,False,False
+EGFR,firmonertinib,FIRMONERTINIB,inhibitor,ChEMBL; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,fluorouracil,FLUOROURACIL,,ClinPGx,4.0,1.0,3.0,1.0,0.0,3.0,0.0,True,True,True
+EGFR,futuximab,FUTUXIMAB,inhibitor,ChEMBL; TTD,,,,,,,,True,False,False
+EGFR,futuximabmodotuximabmixture,FUTUXIMAB/MODOTUXIMAB MIXTURE,antibody,MyCancerGenome; TdgClinicalTrial; CIViC,,,,,,,,True,False,False
+EGFR,gc1118,GC1118,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,gefitinib,GEFITINIB,inhibitor,DTC; Drug Repurposing Hub; TALC; CancerCommons; TTD; MyCancerGenomeClinicalTrial; TdgClinicalTrial; TEND; COSMIC; PRISM; ChEMBL; MyCancerGenome; CIViC; ClearityFoundationBiomarkers; MOAlmanac; CGI; FDA; GuideToPharmacology; OncoKB; DoCM,87.0,72.0,15.0,67.0,5.0,15.0,15.0,True,True,True
+EGFR,geldanamycin,GELDANAMYCIN,,ClinPGx,4.0,1.0,3.0,1.0,0.0,3.0,0.0,True,True,True
+EGFR,genistein,GENISTEIN,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,gouml6976,G&OUML; 6976,,DTC,,,,,,,,True,False,False
+EGFR,gozanertinib,GOZANERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,gquadruplexstabilizerbmvc,G-QUADRUPLEX STABILIZER BMVC,,CIViC,,,,,,,,True,False,False
+EGFR,gracilina,GRACILIN A,,DTC,,,,,,,,True,False,False
+EGFR,gracilinj,GRACILIN J,,DTC,,,,,,,,True,False,False
+EGFR,gw843682x,GW843682X,,DTC,,,,,,,,True,False,False
+EGFR,hbegf,HB-EGF,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,hki357,HKI-357,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,ibrutinib,IBRUTINIB,inhibitor,DTC; PRISM; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,icotinib,ICOTINIB,inhibitor,ChEMBL; MyCancerGenomeClinicalTrial; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,icotinibhydrochloride,ICOTINIB HYDROCHLORIDE,,TTD,,,,,,,,True,False,False
+EGFR,ilorasertib,ILORASERTIB,,DTC,,,,,,,,True,False,False
+EGFR,imatinib,IMATINIB,,ClinPGx,6.0,3.0,3.0,3.0,0.0,3.0,0.0,True,True,True
+EGFR,imgatuzumab,IMGATUZUMAB,inhibitor; antibody,TALC; ChEMBL; MyCancerGenome,,,,,,,,True,False,False
+EGFR,indium111,INDIUM-111,,TTD,,,,,,,,True,False,False
+EGFR,ipilimumab,IPILIMUMAB,,ClinPGx,,,,,,,,True,False,False
+EGFR,irinotecan,,,,9.0,3.0,6.0,1.0,2.0,6.0,9.0,False,True,False
+EGFR,jak3inhibitorii,JAK3 INHIBITOR II,inhibitor,PRISM; GuideToPharmacology; Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,jbj0412502,JBJ-04-125-02,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,jbj09063,JBJ-09-063,modulator,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,jnd3229,JND3229,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,jnj26483327,JNJ-26483327,inhibitor,ChEMBL; TTD,,,,,,,,True,False,False
+EGFR,kaempherol,KAEMPHEROL,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,kbp5209,KBP5209,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,lapatinib,LAPATINIB,inhibitor,MyCancerGenomeClinicalTrial; TEND; CIViC; DoCM; DTC; Drug Repurposing Hub; OncoKB; CancerCommons; TALC; CGI; PRISM; TdgClinicalTrial; ClinPGx; TTD; ClearityFoundationClinicalTrial; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,lapatinibditosylate,LAPATINIB DITOSYLATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,laprituximabemtansine,LAPRITUXIMAB EMTANSINE,,TTD,,,,,,,,True,False,False
+EGFR,lazertinib,LAZERTINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,lazertinibmesylate,LAZERTINIB MESYLATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,lenvatinib,LENVATINIB,,CIViC,,,,,,,,True,False,False
+EGFR,leucovorin,,,,4.0,1.0,3.0,1.0,0.0,3.0,4.0,False,True,False
+EGFR,leucovorincalcium,LEUCOVORIN CALCIUM,,ClinPGx,,,,,,,,True,False,False
+EGFR,lidocaine,LIDOCAINE,,Drug Repurposing Hub; TdgClinicalTrial,,,,,,,,True,False,False
+EGFR,lifirafenib,LIFIRAFENIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,limertinib,LIMERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,lomustine,LOMUSTINE,,CIViC,,,,,,,,True,False,False
+EGFR,losatuxizumabvedotin,LOSATUXIZUMAB VEDOTIN,binder,ChEMBL,,,,,,,,True,False,False
+EGFR,mab425,MAB-425,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,matuzumab,MATUZUMAB,inhibitor,TALC; TTD,,,,,,,,True,False,False
+EGFR,mavelertinib,MAVELERTINIB,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,mdx214,MDX-214,,TdgClinicalTrial,,,,,,,,True,False,False
+EGFR,mdx447,MDX-447,modulator,ChEMBL,,,,,,,,True,False,False
+EGFR,metformin,METFORMIN,,CIViC,,,,,,,,True,False,False
+EGFR,methylcurcumin,METHYLCURCUMIN,,DTC,,,,,,,,True,False,False
+EGFR,mifanertinib,MIFANERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,mitogenactivatedproteinkinasekinaseinhibitor,MITOGEN-ACTIVATED PROTEIN KINASE KINASE INHIBITOR,,CIViC,,,,,,,,True,False,False
+EGFR,mln8054,MLN-8054,,DTC,,,,,,,,True,False,False
+EGFR,mm151,MM-151,antibody,TTD; GuideToPharmacology; MyCancerGenome,,,,,,,,True,False,False
+EGFR,mobocertinib,MOBOCERTINIB,inhibitor,TTD; Drug Repurposing Hub; ChEMBL; CIViC; ClinPGx; GuideToPharmacology; MOAlmanac,,,,,,,,True,False,False
+EGFR,mobocertinibsuccinate,MOBOCERTINIB SUCCINATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,modotuximab,MODOTUXIMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,momelotinib,MOMELOTINIB,inhibitor,TALC,,,,,,,,True,False,False
+EGFR,ms154,MS154,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,ms39,MS39,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,mubritinib,MUBRITINIB,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,multikinaseinhibitoraee788,MULTIKINASE INHIBITOR AEE788,inhibitor,CIViC; TALC,,,,,,,,True,False,False
+EGFR,nabpaclitaxel,NAB-PACLITAXEL,,CIViC; MOAlmanac,,,,,,,,True,False,False
+EGFR,naquotinib,NAQUOTINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,nazartinib,NAZARTINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,necitumumab,NECITUMUMAB,antibody; inhibitor,GuideToPharmacology; MyCancerGenome; TdgClinicalTrial; ChEMBL; TTD; TALC,,,,,,,,True,False,False
+EGFR,neratinib,NERATINIB,inhibitor,TdgClinicalTrial; PRISM; TALC; Drug Repurposing Hub; CIViC; GuideToPharmacology; ChEMBL; TTD,,,,,,,,True,False,False
+EGFR,neratinibmaleate,NERATINIB MALEATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,nimotuzumab,NIMOTUZUMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,nitroglycerin,NITROGLYCERIN,,TTD,,,,,,,,True,False,False
+EGFR,nivolumab,NIVOLUMAB,,ClinPGx; FDA,,,,,,,,True,False,False
+EGFR,noleoyldopamine,N-OLEOYLDOPAMINE,,PRISM,,,,,,,,True,False,False
+EGFR,nvptae226,NVP-TAE 226,,PRISM,,,,,,,,True,False,False
+EGFR,nvptae684,NVP-TAE684,,DTC,,,,,,,,True,False,False
+EGFR,olafertinib,OLAFERTINIB,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,olmutinib,OLMUTINIB,inhibitor,Drug Repurposing Hub; GuideToPharmacology; CGI,,,,,,,,True,False,False
+EGFR,orantinib,ORANTINIB,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,oric114,ORIC-114,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,osimertinib,OSIMERTINIB,inhibitor,Drug Repurposing Hub; CIViC; GuideToPharmacology; TTD; MOAlmanac; FDA; ClinPGx; OncoKB; CGI; ChEMBL; PRISM; COSMIC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,True,True,True
+EGFR,osimertinibmesylate,OSIMERTINIB MESYLATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,oxyquinoline,OXYQUINOLINE,,PRISM,,,,,,,,True,False,False
+EGFR,paclitaxel,,,,1.0,1.0,0.0,1.0,0.0,0.0,1.0,False,True,False
+EGFR,paclitaxelproteinbound,PACLITAXEL PROTEIN-BOUND,,ClinPGx; MOAlmanac,,,,,,,,True,False,False
+EGFR,pacritinib,PACRITINIB,,CIViC,,,,,,,,True,False,False
+EGFR,panherkinaseinhibitorac480,PAN-HER KINASE INHIBITOR AC480,,TdgClinicalTrial,,,,,,,,True,False,False
+EGFR,panitumumab,PANITUMUMAB,inhibitor; antibody,ChEMBL; ClearityFoundationBiomarkers; FDA; TALC; CGI; ClearityFoundationClinicalTrial; DoCM; CIViC; GuideToPharmacology; TTD; MyCancerGenome; TdgClinicalTrial; TEND,8.0,5.0,3.0,1.0,4.0,3.0,8.0,True,True,True
+EGFR,patritumab,PATRITUMAB,inhibitor,TALC,,,,,,,,True,False,False
+EGFR,pd0166285hydrochloride,PD-0166285 HYDROCHLORIDE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,pd158780,PD 158780,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pd166285,PD166285,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pd168393,PD-168393,,Drug Repurposing Hub; PRISM,,,,,,,,True,False,False
+EGFR,pd174265,PD 174265,inhibitor,GuideToPharmacology; DTC,,,,,,,,True,False,False
+EGFR,peginterferonalfa2a,PEGINTERFERON ALFA-2A,,ClinPGx,4.0,1.0,3.0,1.0,0.0,3.0,4.0,True,True,True
+EGFR,peginterferonalfa2b,PEGINTERFERON ALFA-2B,,ClinPGx,4.0,1.0,3.0,1.0,0.0,3.0,4.0,True,True,True
+EGFR,pelitinib,PELITINIB,inhibitor,Drug Repurposing Hub; ChEMBL; MyCancerGenome; TTD; PRISM; TALC; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pembrolizumab,PEMBROLIZUMAB,,ClinPGx; CIViC; FDA,,,,,,,,True,False,False
+EGFR,pemetrexeddisodium,PEMETREXED DISODIUM,,ClinPGx; MOAlmanac; CIViC,,,,,,,,True,False,False
+EGFR,pertuzumab,PERTUZUMAB,inhibitor,TALC,,,,,,,,True,False,False
+EGFR,petosemtamab,PETOSEMTAMAB,antibody,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pf05230907,PF-05230907,,TTD,,,,,,,,True,False,False
+EGFR,pf06459988,PF-06459988,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,pf670462,PF-670462,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pimurutamab,PIMURUTAMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,pirotinib,PIROTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pki166,PKI166,inhibitor,Drug Repurposing Hub; ChEMBL; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,plumbagin,PLUMBAGIN,,DTC,,,,,,,,True,False,False
+EGFR,poziotinib,POZIOTINIB,inhibitor,ChEMBL; OncoKB; Drug Repurposing Hub; PRISM; MyCancerGenomeClinicalTrial; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pp1,PP1,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pp121,PP-121,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,pruvonertinib,PRUVONERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,puquitinibmesylatedihydrate,PUQUITINIB MESYLATE DIHYDRATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,pyrotinib,PYROTINIB,inhibitor,ChEMBL; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,quercetin,QUERCETIN,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,ralimetinib,RALIMETINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,ramucirumab,RAMUCIRUMAB,,ClinPGx; CIViC; MOAlmanac; FDA,,,,,,,,True,False,False
+EGFR,repsox,REPSOX,,PRISM,,,,,,,,True,False,False
+EGFR,rezivertinib,REZIVERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,rg1530,RG-1530,,DTC,,,,,,,,True,False,False
+EGFR,ribavirin,RIBAVIRIN,,ClinPGx,4.0,1.0,3.0,1.0,0.0,3.0,4.0,True,True,True
+EGFR,rindopepimut,RINDOPEPIMUT,,CIViC; TTD; CGI; TdgClinicalTrial,,,,,,,,True,False,False
+EGFR,rociletinib,ROCILETINIB,inhibitor,CIViC; MyCancerGenome; TALC; TTD; Drug Repurposing Hub; GuideToPharmacology; PRISM; ChEMBL; CGI,,,,,,,,True,False,False
+EGFR,rogaratinib,ROGARATINIB,,TTD,,,,,,,,True,False,False
+EGFR,ruserontinib,RUSERONTINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,s222611,S-222611,inhibitor,ChEMBL; TTD,,,,,,,,True,False,False
+EGFR,sapitinib,SAPITINIB,inhibitor,MyCancerGenome; GuideToPharmacology; PRISM; ChEMBL; Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,saracatinib,SARACATINIB,,PRISM,,,,,,,,True,False,False
+EGFR,sb202190,SB202190,,DTC,,,,,,,,True,False,False
+EGFR,selatinib,SELATINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,seribantumab,SERIBANTUMAB,inhibitor,TALC,,,,,,,,True,False,False
+EGFR,sevabertinib,SEVABERTINIB,,ClinPGx,,,,,,,,True,False,False
+EGFR,sh1028,SH-1028,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,silevertinib,SILEVERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,simotinib,SIMOTINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,sintilimab,SINTILIMAB,,CIViC,,,,,,,,True,False,False
+EGFR,sirolimus,SIROLIMUS,,CIViC; DoCM; CGI,,,,,,,,True,False,False
+EGFR,sorafenib,SORAFENIB,,DTC; TTD,12.0,3.0,9.0,2.0,1.0,9.0,0.0,True,True,True
+EGFR,sotrastaurin,SOTRASTAURIN,,DTC,,,,,,,,True,False,False
+EGFR,spebrutinib,SPEBRUTINIB,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,staurosporine,STAUROSPORINE,,DTC,,,,,,,,True,False,False
+EGFR,stx241,STX-241,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,sunvozertinib,SUNVOZERTINIB,inhibitor,GuideToPharmacology; ClinPGx; MOAlmanac; CIViC,,,,,,,,True,False,False
+EGFR,tak285,TAK-285,inhibitor,PRISM; ChEMBL; Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,tak632,TAK-632,,PRISM,,,,,,,,True,False,False
+EGFR,tak715,TAK-715,,DTC,,,,,,,,True,False,False
+EGFR,talazoparib,TALAZOPARIB,,CIViC,,,,,,,,True,False,False
+EGFR,tamatinib,TAMATINIB,,DTC,,,,,,,,True,False,False
+EGFR,tarloxotinib,TARLOXOTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,tegafur,TEGAFUR,,ClinPGx,4.0,1.0,3.0,1.0,0.0,3.0,4.0,True,True,True
+EGFR,telisotuzumabvedotin,TELISOTUZUMAB VEDOTIN,,ClinPGx,,,,,,,,True,False,False
+EGFR,tepotinib,TEPOTINIB,,ClinPGx,,,,,,,,True,False,False
+EGFR,tesevatinib,TESEVATINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,tgfalpha,TGF&ALPHA;,,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,tgfbetariinhibitoriii,TGF-BETA RI INHIBITOR III,,PRISM,,,,,,,,True,False,False
+EGFR,theliatinib,THELIATINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,tigozertinib,TIGOZERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,tomuzotuximab,TOMUZOTUXIMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+EGFR,torcetrapib,TORCETRAPIB,,PRISM,,,,,,,,True,False,False
+EGFR,tozasertib,TOZASERTIB,,DTC,,,,,,,,True,False,False
+EGFR,tqb3804,TQB3804,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,trastuzumab,TRASTUZUMAB,,TEND,,,,,,,,True,False,False
+EGFR,tremelimumab,TREMELIMUMAB,,ClinPGx,,,,,,,,True,False,False
+EGFR,tucatinib,TUCATINIB,inhibitor,TALC; GuideToPharmacology,,,,,,,,True,False,False
+EGFR,tuxobertinib,TUXOBERTINIB,negative modulator,ChEMBL,,,,,,,,True,False,False
+EGFR,u0126,U-0126,,PRISM,,,,,,,,True,False,False
+EGFR,vandetanib,VANDETANIB,inhibitor,ClearityFoundationBiomarkers; GuideToPharmacology; ClearityFoundationClinicalTrial; MyCancerGenomeClinicalTrial; PRISM; TdgClinicalTrial; TALC; ChEMBL; MyCancerGenome; TTD; Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,varlitinib,VARLITINIB,inhibitor,ChEMBL; TTD; PRISM; Drug Repurposing Hub; TdgClinicalTrial,,,,,,,,True,False,False
+EGFR,vatalanib,VATALANIB,,Drug Repurposing Hub; TTD,,,,,,,,True,False,False
+EGFR,wz4002,WZ4002,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,xiliertinib,XILIERTINIB,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,yuanhuadine,YUANHUADINE,,DTC,,,,,,,,True,False,False
+EGFR,zalutumumab,ZALUTUMUMAB,inhibitor,TdgClinicalTrial; ChEMBL,,,,,,,,True,False,False
+EGFR,zd4190,ZD-4190,,Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,zipalertinib,ZIPALERTINIB,inhibitor,GuideToPharmacology; ChEMBL,,,,,,,,True,False,False
+EGFR,zm306416,ZM-306416,inhibitor,PRISM; GuideToPharmacology; Drug Repurposing Hub,,,,,,,,True,False,False
+EGFR,zongertinib,ZONGERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+EGFR,zorifertinib,ZORIFERTINIB,inhibitor,GuideToPharmacology; ChEMBL,,,,,,,,True,False,False
+ERBB2,abemaciclib,ABEMACICLIB,,CGI; ClinPGx; FDA,,,,,,,,True,False,False
+ERBB2,acalabrutinib,ACALABRUTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,adjuvant,ADJUVANT,,NCI,,,,,,,,True,False,False
+ERBB2,adotrastuzumabemtansine,ADO-TRASTUZUMAB EMTANSINE,antibody,MyCancerGenome; FDA; ClinPGx; CGI; TdgClinicalTrial; OncoKB; CIViC; TTD,,,,,,,,True,False,False
+ERBB2,aee788,AEE788,inhibitor,PRISM; GuideToPharmacology; MyCancerGenome; ChEMBL; Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,afatinib,AFATINIB,inhibitor,MyCancerGenomeClinicalTrial; TdgClinicalTrial; MyCancerGenome; TTD; CGI; Drug Repurposing Hub; CIViC; TALC; GuideToPharmacology; PRISM,,,,,,,,True,False,False
+ERBB2,afatinibdimaleate,AFATINIB DIMALEATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,aktinhibitormk2206,AKT INHIBITOR MK2206,,CGI,,,,,,,,True,False,False
+ERBB2,alisertib,ALISERTIB,,DTC,,,,,,,,True,False,False
+ERBB2,alitretinoin,ALITRETINOIN,,NCI,,,,,,,,True,False,False
+ERBB2,allitinib,ALLITINIB,,PRISM; Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,alpelisib,ALPELISIB,,FDA; ClinPGx,,,,,,,,True,False,False
+ERBB2,alphatocopherol,ALPHA-TOCOPHEROL,,NCI,,,,,,,,True,False,False
+ERBB2,anastrozole,ANASTROZOLE,,MOAlmanac; CGI,,,,,,,,True,False,False
+ERBB2,anthraquinoneanalogue,ANTHRAQUINONE ANALOGUE,,NCI,,,,,,,,True,False,False
+ERBB2,antiegfrher2her3monoclonalantibodymixturesym013,ANTI-EGFR/HER2/HER3 MONOCLONAL ANTIBODY MIXTURE SYM013,,TTD,,,,,,,,True,False,False
+ERBB2,antiher2antibodydrugconjugatemedi4276,ANTI-HER2 ANTIBODY-DRUG CONJUGATE MEDI4276,,TTD,,,,,,,,True,False,False
+ERBB2,antineoplasticagent,ANTINEOPLASTIC AGENT,,NCI,,,,,,,,True,False,False
+ERBB2,anvatabartopadotin,ANVATABART OPADOTIN,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,av412,AV-412,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,bi4142,BI-4142,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,bimiralisib,BIMIRALISIB,,PRISM,,,,,,,,True,False,False
+ERBB2,bizrolertinib,BIZROLERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,blarcamesine,BLARCAMESINE,,TdgClinicalTrial,,,,,,,,True,False,False
+ERBB2,bms536924,BMS-536924,,Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,bms599626,BMS-599626,inhibitor,ChEMBL; DTC; GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,bms690514,BMS-690514,inhibitor,PRISM; Drug Repurposing Hub; TALC; MyCancerGenome,,,,,,,,True,False,False
+ERBB2,canertinib,CANERTINIB,inhibitor,CIViC; MyCancerGenome; TALC; Drug Repurposing Hub; GuideToPharmacology; PRISM,,,,,,,,True,False,False
+ERBB2,canertinibdihydrochloride,CANERTINIB DIHYDROCHLORIDE,,TTD,,,,,,,,True,False,False
+ERBB2,capecitabine,CAPECITABINE,,MOAlmanac; ClinPGx; CIViC,,,,,,,,True,False,False
+ERBB2,capivasertib,CAPIVASERTIB,,ClinPGx,,,,,,,,True,False,False
+ERBB2,carboplatin,CARBOPLATIN,,ClinPGx; MOAlmanac; CIViC,4.0,1.0,3.0,1.0,0.0,3.0,4.0,True,True,True
+ERBB2,cediranib,CEDIRANIB,,DTC,,,,,,,,True,False,False
+ERBB2,cenisertib,CENISERTIB,,DTC,,,,,,,,True,False,False
+ERBB2,cetuximab,CETUXIMAB,,CIViC,,,,,,,,True,False,False
+ERBB2,chlorambucil,CHLORAMBUCIL,,NCI,,,,,,,,True,False,False
+ERBB2,cimaglerminalfa,CIMAGLERMIN ALFA,,TdgClinicalTrial,,,,,,,,True,False,False
+ERBB2,cipatinib,CIPATINIB,,TTD,,,,,,,,True,False,False
+ERBB2,cisplatin,CISPLATIN,,MOAlmanac,,,,,,,,True,False,False
+ERBB2,compound38pmid24915291,COMPOUND 38 [PMID: 24915291],inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,cp724714,CP-724714,inhibitor,GuideToPharmacology; ChEMBL,,,,,,,,True,False,False
+ERBB2,crizotinib,CRIZOTINIB,,CGI,,,,,,,,True,False,False
+ERBB2,cudc101,CUDC-101,inhibitor,Drug Repurposing Hub; TTD; TdgClinicalTrial; TALC,,,,,,,,True,False,False
+ERBB2,curcumin,CURCUMIN,,DTC,,,,,,,,True,False,False
+ERBB2,dacomitinib,DACOMITINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,dacomitinibanhydrous,DACOMITINIB ANHYDROUS,inhibitor,CIViC; MyCancerGenome; GuideToPharmacology; MyCancerGenomeClinicalTrial; TALC; CGI; Drug Repurposing Hub; TdgClinicalTrial; TTD; ChEMBL,,,,,,,,True,False,False
+ERBB2,dasatinibanhydrous,DASATINIB ANHYDROUS,,DTC,,,,,,,,True,False,False
+ERBB2,diethylstilbestrol,DIETHYLSTILBESTROL,,NCI,,,,,,,,True,False,False
+ERBB2,dimethylcurcumin,DIMETHYLCURCUMIN,,DTC,,,,,,,,True,False,False
+ERBB2,disitamabvedotin,DISITAMAB VEDOTIN,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,docetaxel,,,,6.0,3.0,3.0,1.0,2.0,3.0,6.0,False,True,False
+ERBB2,docetaxelanhydrous,DOCETAXEL ANHYDROUS,,MOAlmanac; CIViC,,,,,,,,True,False,False
+ERBB2,doxorubicin,,,,2.0,2.0,0.0,0.0,2.0,0.0,2.0,False,True,False
+ERBB2,doxorubicinhydrochloride,DOXORUBICIN HYDROCHLORIDE,,MOAlmanac,,,,,,,,True,False,False
+ERBB2,edodekinalfa,EDODEKIN ALFA,,NCI,,,,,,,,True,False,False
+ERBB2,egfrerbb2erbb4inhibitor,EGFR/ERBB-2/ERBB-4 INHIBITOR,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,egfrerbb2inhibitor,EGFR/ERBB-2 INHIBITOR,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,egfrmutantselectiveinhibitorwz4002,EGFR MUTANT-SELECTIVE INHIBITOR WZ4002,,Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,elacestrant,ELACESTRANT,,ClinPGx,,,,,,,,True,False,False
+ERBB2,elatipepimuts,ELATIPEPIMUT-S,,TdgClinicalTrial,,,,,,,,True,False,False
+ERBB2,emodin,EMODIN,,NCI,,,,,,,,True,False,False
+ERBB2,epigallocatechingallate,EPIGALLOCATECHIN GALLATE,,DTC,,,,,,,,True,False,False
+ERBB2,epirubicinhydrochloride,EPIRUBICIN HYDROCHLORIDE,,NCI,,,,,,,,True,False,False
+ERBB2,eribulin,ERIBULIN,,FDA; ClinPGx,,,,,,,,True,False,False
+ERBB2,erlotinib,ERLOTINIB,,DTC; ClinPGx,,,,,,,,True,False,False
+ERBB2,ertumaxomab,ERTUMAXOMAB,,TTD,,,,,,,,True,False,False
+ERBB2,everolimus,EVEROLIMUS,,ClinPGx; CGI; FDA,,,,,,,,True,False,False
+ERBB2,exemestane,EXEMESTANE,,CGI,,,,,,,,True,False,False
+ERBB2,falnidamol,FALNIDAMOL,inhibitor,Drug Repurposing Hub; GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,famtrastuzumabderuxtecannxki,FAM-TRASTUZUMAB DERUXTECAN-NXKI,,CIViC; FDA; ClinPGx; MOAlmanac,,,,,,,,True,False,False
+ERBB2,floxuridine,FLOXURIDINE,,NCI,,,,,,,,True,False,False
+ERBB2,fluorouracil,FLUOROURACIL,,MOAlmanac,,,,,,,,True,False,False
+ERBB2,fulvestrant,FULVESTRANT,,ClinPGx; CGI; FDA,,,,,,,,True,False,False
+ERBB2,ganciclovir,GANCICLOVIR,,NCI,,,,,,,,True,False,False
+ERBB2,gancotamab,GANCOTAMAB,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,gefitinib,GEFITINIB,inhibitor,NCI; DTC; ClinPGx; MyCancerGenomeClinicalTrial,,,,,,,,True,False,False
+ERBB2,gemcitabine,GEMCITABINE,,NCI,,,,,,,,True,False,False
+ERBB2,glycooptimizedtrastuzumabgex,GLYCOOPTIMIZED TRASTUZUMAB-GEX,,TTD,,,,,,,,True,False,False
+ERBB2,gouml6976,G&OUML; 6976,,DTC,,,,,,,,True,False,False
+ERBB2,greenteaextract,GREEN TEA EXTRACT,,NCI,,,,,,,,True,False,False
+ERBB2,gw843682x,GW843682X,,DTC,,,,,,,,True,False,False
+ERBB2,hemay022,HEMAY-022,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,her2ecdtmviruslikerepliconparticlesvaccineavx901,HER2 ECD+TM VIRUS-LIKE REPLICON PARTICLES VACCINE AVX901,,TTD,,,,,,,,True,False,False
+ERBB2,her2targetedliposomaldoxorubicinhydrochloridemm302,HER2-TARGETED LIPOSOMAL DOXORUBICIN HYDROCHLORIDE MM-302,,TTD,,,,,,,,True,False,False
+ERBB2,hlx22,HLX22,antibody,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,hsp90inhibitor,HSP90 INHIBITOR,,CGI,,,,,,,,True,False,False
+ERBB2,hydrocortisonebutyrate,HYDROCORTISONE BUTYRATE,,NCI,,,,,,,,True,False,False
+ERBB2,ibrutinib,IBRUTINIB,inhibitor,PRISM; GuideToPharmacology; CIViC,,,,,,,,True,False,False
+ERBB2,ilorasertib,ILORASERTIB,,DTC,,,,,,,,True,False,False
+ERBB2,imlunestrant,IMLUNESTRANT,,ClinPGx,,,,,,,,True,False,False
+ERBB2,inavolisib,INAVOLISIB,,ClinPGx,,,,,,,,True,False,False
+ERBB2,irinotecanhydrochloride,IRINOTECAN HYDROCHLORIDE,,CIViC,,,,,,,,True,False,False
+ERBB2,ixabepilone,IXABEPILONE,,ClinPGx; FDA,,,,,,,,True,False,False
+ERBB2,jnj26483327,JNJ-26483327,inhibitor,TTD; ChEMBL,,,,,,,,True,False,False
+ERBB2,kbp5209,KBP5209,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,kn026,KN-026,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,lapatinib,LAPATINIB,inhibitor,FDA; CIViC; ClearityFoundationClinicalTrial; NCI; CGI; MOAlmanac; PRISM; DoCM; TALC; ClearityFoundationBiomarkers; OncoKB; TTD; TEND; Drug Repurposing Hub; MyCancerGenome; MyCancerGenomeClinicalTrial; TdgClinicalTrial; DTC; GuideToPharmacology; ClinPGx,,,,,,,,True,False,False
+ERBB2,lapatinibditosylate,LAPATINIB DITOSYLATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,lapuleucelt,LAPULEUCEL-T,,TTD,,,,,,,,True,False,False
+ERBB2,letrozole,LETROZOLE,,CGI; MOAlmanac; CIViC,,,,,,,,True,False,False
+ERBB2,lithocholicacid,LITHOCHOLIC ACID,,ClearityFoundationBiomarkers,,,,,,,,True,False,False
+ERBB2,margetuximab,MARGETUXIMAB,inhibitor,ClearityFoundationClinicalTrial; TTD; CIViC; ClinPGx; TdgClinicalTrial,,,,,,,,True,False,False
+ERBB2,masoprocol,MASOPROCOL,inhibitor,ChEMBL; TdgClinicalTrial; TTD,,,,,,,,True,False,False
+ERBB2,mdx210,MDX-210,modulator,ChEMBL,,,,,,,,True,False,False
+ERBB2,mechlorethaminehydrochloride,MECHLORETHAMINE HYDROCHLORIDE,,NCI,,,,,,,,True,False,False
+ERBB2,mekinhibitorpd98059,MEK INHIBITOR PD-98059,,NCI,,,,,,,,True,False,False
+ERBB2,methylcurcumin,METHYLCURCUMIN,,DTC,,,,,,,,True,False,False
+ERBB2,mifanertinib,MIFANERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,mm111,MM-111,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,momelotinib,MOMELOTINIB,inhibitor,TALC,,,,,,,,True,False,False
+ERBB2,mubritinib,MUBRITINIB,inhibitor,MyCancerGenome; Drug Repurposing Hub; GuideToPharmacology; ChEMBL,,,,,,,,True,False,False
+ERBB2,multikinaseinhibitoraee788,MULTIKINASE INHIBITOR AEE788,inhibitor,TALC,,,,,,,,True,False,False
+ERBB2,multineoepitopevaccineose2101,MULTI-NEO-EPITOPE VACCINE OSE 2101,vaccine,TALC,,,,,,,,True,False,False
+ERBB2,mvabnher2,MVA-BN-HER-2,,TdgClinicalTrial,,,,,,,,True,False,False
+ERBB2,nakijiquinonei,NAKIJIQUINONE I,,DTC,,,,,,,,True,False,False
+ERBB2,nakijiquinonesg,NAKIJIQUINONES G,,DTC,,,,,,,,True,False,False
+ERBB2,nakijiquinonesh,NAKIJIQUINONES H,,DTC,,,,,,,,True,False,False
+ERBB2,nelipepimuts,NELIPEPIMUT-S,,TTD,,,,,,,,True,False,False
+ERBB2,neratinib,NERATINIB,inhibitor,DoCM; Drug Repurposing Hub; OncoKB; GuideToPharmacology; ClinPGx; MyCancerGenomeClinicalTrial; ChEMBL; CIViC; CGI; MOAlmanac; TdgClinicalTrial; TALC; FDA; MyCancerGenome; TTD,,,,,,,,True,False,False
+ERBB2,neratinibmaleate,NERATINIB MALEATE,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,nivolumab,NIVOLUMAB,,ClinPGx,,,,,,,,True,False,False
+ERBB2,nonsteroidalantiinflammatorydrug,NONSTEROIDAL ANTIINFLAMMATORY DRUG,,NCI,,,,,,,,True,False,False
+ERBB2,nvptae684,NVP-TAE684,,DTC,,,,,,,,True,False,False
+ERBB2,olaparib,OLAPARIB,,FDA; ClinPGx,,,,,,,,True,False,False
+ERBB2,oric114,ORIC-114,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,osimertinib,OSIMERTINIB,,CIViC; CGI,,,,,,,,True,False,False
+ERBB2,oxaliplatin,OXALIPLATIN,,CIViC,,,,,,,,True,False,False
+ERBB2,paclitaxel,,,,4.0,4.0,0.0,0.0,4.0,0.0,4.0,False,True,False
+ERBB2,paclitaxelproteinbound,PACLITAXEL PROTEIN-BOUND,,MOAlmanac; CIViC,,,,,,,,True,False,False
+ERBB2,palbociclib,PALBOCICLIB,,CGI; FDA; ClinPGx,,,,,,,,True,False,False
+ERBB2,panherkinaseinhibitorac480,PAN-HER KINASE INHIBITOR AC480,,TdgClinicalTrial,,,,,,,,True,False,False
+ERBB2,pd168393,PD-168393,,Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,pelitinib,PELITINIB,inhibitor,Drug Repurposing Hub; TALC; MyCancerGenome; PRISM,,,,,,,,True,False,False
+ERBB2,pembrolizumab,PEMBROLIZUMAB,,ClinPGx; CIViC,,,,,,,,True,False,False
+ERBB2,pertuzumab,PERTUZUMAB,inhibitor; antibody,TALC; CIViC; ClearityFoundationBiomarkers; ClinPGx; FDA; OncoKB; CGI; GuideToPharmacology; ChEMBL; MyCancerGenome; TdgClinicalTrial; TTD,,,,,,,,True,False,False
+ERBB2,pictilisib,PICTILISIB,,CIViC; PRISM,,,,,,,,True,False,False
+ERBB2,pilaralisib,PILARALISIB,,CIViC,,,,,,,,True,False,False
+ERBB2,pirotinib,PIROTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,pki166,PKI166,,Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,platinumcompound,PLATINUM COMPOUND,,CIViC,,,,,,,,True,False,False
+ERBB2,plumbagin,PLUMBAGIN,,DTC,,,,,,,,True,False,False
+ERBB2,poziotinib,POZIOTINIB,inhibitor,PRISM; GuideToPharmacology; MyCancerGenomeClinicalTrial; ChEMBL; Drug Repurposing Hub; CIViC,,,,,,,,True,False,False
+ERBB2,proteaseinhibitor,PROTEASE INHIBITOR,,NCI,,,,,,,,True,False,False
+ERBB2,pyrotinib,PYROTINIB,,Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,ribociclib,RIBOCICLIB,,ClinPGx; FDA,,,,,,,,True,False,False
+ERBB2,rociletinib,ROCILETINIB,,CGI,,,,,,,,True,False,False
+ERBB2,romidepsin,ROMIDEPSIN,,NCI,,,,,,,,True,False,False
+ERBB2,s222611,S-222611,inhibitor,ChEMBL; TTD,,,,,,,,True,False,False
+ERBB2,sacituzumabgovitecan,SACITUZUMAB GOVITECAN,,ClinPGx,,,,,,,,True,False,False
+ERBB2,sapitinib,SAPITINIB,inhibitor,GuideToPharmacology; TTD; MyCancerGenome; Drug Repurposing Hub; ChEMBL,,,,,,,,True,False,False
+ERBB2,selatinib,SELATINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,sevabertinib,SEVABERTINIB,,CIViC; MOAlmanac; ClinPGx,,,,,,,,True,False,False
+ERBB2,sirolimus,SIROLIMUS,,CIViC,,,,,,,,True,False,False
+ERBB2,sotrastaurin,SOTRASTAURIN,,DTC,,,,,,,,True,False,False
+ERBB2,tak285,TAK-285,inhibitor,ChEMBL; Drug Repurposing Hub; TTD,,,,,,,,True,False,False
+ERBB2,talazoparib,TALAZOPARIB,,FDA; ClinPGx,,,,,,,,True,False,False
+ERBB2,tamatinib,TAMATINIB,,DTC,,,,,,,,True,False,False
+ERBB2,tamoxifen,TAMOXIFEN,,CGI,,,,,,,,True,False,False
+ERBB2,tamoxifencitrate,TAMOXIFEN CITRATE,,NCI,,,,,,,,True,False,False
+ERBB2,tarloxotinib,TARLOXOTINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,tbofilgrastim,TBO-FILGRASTIM,,NCI,,,,,,,,True,False,False
+ERBB2,tesevatinib,TESEVATINIB,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,therapeuticautologousdendriticcells,THERAPEUTIC AUTOLOGOUS DENDRITIC CELLS,,NCI,,,,,,,,True,False,False
+ERBB2,thioguanine,THIOGUANINE,,PRISM,,,,,,,,True,False,False
+ERBB2,tipifarnib,TIPIFARNIB,,NCI,,,,,,,,True,False,False
+ERBB2,tipiracil,TIPIRACIL,,FDA,,,,,,,,True,False,False
+ERBB2,tipiraciltrifluridine,TIPIRACIL / TRIFLURIDINE,,ClinPGx,,,,,,,,True,False,False
+ERBB2,tislelizumab,TISLELIZUMAB,,ClinPGx,,,,,,,,True,False,False
+ERBB2,trastuzumab,TRASTUZUMAB,antibody; inhibitor,GuideToPharmacology; TTD; MOAlmanac; TdgClinicalTrial; FDA; DoCM; ChEMBL; CIViC; ClearityFoundationClinicalTrial; NCI; OncoKB; MyCancerGenome; CGI; TALC,11.0,5.0,6.0,3.0,2.0,6.0,6.0,True,True,True
+ERBB2,trastuzumabbotidotin,TRASTUZUMAB BOTIDOTIN,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,trastuzumabderuxtecan,TRASTUZUMAB DERUXTECAN,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,trastuzumabduocarmazine,TRASTUZUMAB DUOCARMAZINE,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,trastuzumabemtansine,TRASTUZUMAB EMTANSINE,binder,ChEMBL,,,,,,,,True,False,False
+ERBB2,trifluridine,TRIFLURIDINE,,FDA,,,,,,,,True,False,False
+ERBB2,tucatinib,TUCATINIB,inhibitor,GuideToPharmacology; PRISM; Drug Repurposing Hub; TTD; TdgClinicalTrial; ClinPGx; CIViC; MyCancerGenome; ChEMBL,,,,,,,,True,False,False
+ERBB2,tuxobertinib,TUXOBERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+ERBB2,tyrphostinag879,TYRPHOSTIN AG 879,,NCI,,,,,,,,True,False,False
+ERBB2,uracil,URACIL,,NCI,,,,,,,,True,False,False
+ERBB2,vaccineadjuvant,VACCINE ADJUVANT,,NCI,,,,,,,,True,False,False
+ERBB2,vandetanib,VANDETANIB,inhibitor,Drug Repurposing Hub; ChEMBL,,,,,,,,True,False,False
+ERBB2,varlitinib,VARLITINIB,inhibitor,TTD; TdgClinicalTrial; Drug Repurposing Hub; ChEMBL,,,,,,,,True,False,False
+ERBB2,vitamink3,VITAMIN K3,,PRISM,,,,,,,,True,False,False
+ERBB2,vorinostat,VORINOSTAT,,NCI,,,,,,,,True,False,False
+ERBB2,way200070,WAY200070,,Drug Repurposing Hub,,,,,,,,True,False,False
+ERBB2,zanidatamab,ZANIDATAMAB,inhibitor,ChEMBL,,,,,,,,True,False,False
+ERBB2,zenocutuzumab,ZENOCUTUZUMAB,,TTD,,,,,,,,True,False,False
+ERBB2,zolbetuximab,ZOLBETUXIMAB,,ClinPGx,,,,,,,,True,False,False
+ERBB2,zoledronicacidanhydrous,ZOLEDRONIC ACID ANHYDROUS,,CIViC,,,,,,,,True,False,False
+ERBB2,zongertinib,ZONGERTINIB,inhibitor,GuideToPharmacology,,,,,,,,True,False,False
+TP53,26dimethoxyquinone,"2,6-DIMETHOXYQUINONE",,DTC,,,,,,,,True,False,False
+TP53,2aminoanthracene,2-AMINOANTHRACENE,,DTC,,,,,,,,True,False,False
+TP53,2chloroadenosine,2-CHLOROADENOSINE,,DTC,,,,,,,,True,False,False
+TP53,2iodoacetamide,2-IODOACETAMIDE,,DTC,,,,,,,,True,False,False
+TP53,34dichlorobenzamil,"3,4-DICHLOROBENZAMIL",,DTC,,,,,,,,True,False,False
+TP53,3hgbr12935,[3H]GBR12935,,DTC,,,,,,,,True,False,False
+TP53,3methoxycatechol,3-METHOXYCATECHOL,,DTC,,,,,,,,True,False,False
+TP53,4methoxydalbergione,4-METHOXYDALBERGIONE,,DTC,,,,,,,,True,False,False
+TP53,78dihydroxyflavone,"7,8-DIHYDROXYFLAVONE",,DTC,,,,,,,,True,False,False
+TP53,abemaciclib,ABEMACICLIB,,CGI; PRISM,,,,,,,,True,False,False
+TP53,abirateroneacetate,ABIRATERONE ACETATE,,CKB-CORE,,,,,,,,True,False,False
+TP53,acalabrutinib,ACALABRUTINIB,,MOAlmanac; ClinPGx; CKB-CORE,,,,,,,,True,False,False
+TP53,acequinocyl,ACEQUINOCYL,,DTC,,,,,,,,True,False,False
+TP53,adavosertib,ADAVOSERTIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,ahpn,AHPN,,DTC,,,,,,,,True,False,False
+TP53,alectinib,ALECTINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,alemtuzumab,ALEMTUZUMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,alexidinedihydrochloride,ALEXIDINE DIHYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,alkinhibitortae684,ALK INHIBITOR TAE684,,CKB-CORE,,,,,,,,True,False,False
+TP53,alpelisib,ALPELISIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,alphanaphthoflavone,ALPHA-NAPHTHOFLAVONE,,DTC,,,,,,,,True,False,False
+TP53,alrizomadlin,ALRIZOMADLIN,,CKB-CORE; TTD,,,,,,,,True,False,False
+TP53,alt801,ALT-801,,TTD,,,,,,,,True,False,False
+TP53,alvespimycin,ALVESPIMYCIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,amisulpride,AMISULPRIDE,,PRISM,,,,,,,,True,False,False
+TP53,amoxapine,AMOXAPINE,,DTC,,,,,,,,True,False,False
+TP53,anisindione,ANISINDIONE,,DTC,,,,,,,,True,False,False
+TP53,antimycina,ANTIMYCIN A,,DTC,,,,,,,,True,False,False
+TP53,apomorphine,APOMORPHINE,,DTC,,,,,,,,True,False,False
+TP53,aspirin,ASPIRIN,,Drug Repurposing Hub,,,,,,,,True,False,False
+TP53,astemizole,ASTEMIZOLE,,DTC,,,,,,,,True,False,False
+TP53,atractylenolidei,ATRACTYLENOLIDE I,,DTC,,,,,,,,True,False,False
+TP53,aurorakinaseinhibitoramg900,AURORA KINASE INHIBITOR AMG 900,,CKB-CORE,,,,,,,,True,False,False
+TP53,autologousdendriticcellstransducedwithwildtypep53adenovirusvaccine,AUTOLOGOUS DENDRITIC CELLS TRANSDUCED WITH WILD-TYPE P53 ADENOVIRUS VACCINE,vaccine,TALC,,,,,,,,True,False,False
+TP53,axitinib,AXITINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,azacitidine,AZACITIDINE,,CIViC; DTC; CKB-CORE,,,,,,,,True,False,False
+TP53,azathioprine,AZATHIOPRINE,,DTC,,,,,,,,True,False,False
+TP53,azd1390,AZD1390,,CKB-CORE,,,,,,,,True,False,False
+TP53,azd6482,AZD6482,,CKB-CORE,,,,,,,,True,False,False
+TP53,azd7648,AZD7648,,CKB-CORE,,,,,,,,True,False,False
+TP53,azd7762,AZD7762,,CKB-CORE,,,,,,,,True,False,False
+TP53,baicalein,BAICALEIN,,DTC,,,,,,,,True,False,False
+TP53,bendamustine,BENDAMUSTINE,,CKB-CORE,,,,,,,,True,False,False
+TP53,benomyl,BENOMYL,,DTC,,,,,,,,True,False,False
+TP53,benzalkoniumchloride,BENZALKONIUM CHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,benzethoniumchloride,BENZETHONIUM CHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,benzobfluoranthene,BENZO[B]FLUORANTHENE,,DTC,,,,,,,,True,False,False
+TP53,benzokfluoranthene,BENZO(K)FLUORANTHENE,,DTC,,,,,,,,True,False,False
+TP53,bevacizumab,BEVACIZUMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,bithionol,BITHIONOL,,DTC,,,,,,,,True,False,False
+TP53,bomedemstat,BOMEDEMSTAT,,CKB-CORE,,,,,,,,True,False,False
+TP53,bortezomib,BORTEZOMIB,,CIViC,,,,,,,,True,False,False
+TP53,brigatinib,BRIGATINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,brigimadlin,BRIGIMADLIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,brivaracetam,BRIVARACETAM,,PRISM,,,,,,,,True,False,False
+TP53,broxyquinoline,BROXYQUINOLINE,,DTC,,,,,,,,True,False,False
+TP53,buparlisib,BUPARLISIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,cabozantinibsmalate,CABOZANTINIB S-MALATE,,CKB-CORE,,,,,,,,True,False,False
+TP53,cadmiumacetate,CADMIUM ACETATE,,DTC,,,,,,,,True,False,False
+TP53,cadmiumdichloride,CADMIUM DICHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,camptothecin,CAMPTOTHECIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,capecitabine,CAPECITABINE,,ClinPGx; CIViC,1.0,1.0,0.0,1.0,0.0,0.0,1.0,True,True,True
+TP53,capivasertib,CAPIVASERTIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,carbendazim,CARBENDAZIM,,DTC,,,,,,,,True,False,False
+TP53,carboplatin,CARBOPLATIN,,CKB-CORE; CIViC,1.0,1.0,0.0,0.0,1.0,0.0,1.0,True,True,True
+TP53,caulibuguloneb,CAULIBUGULONE B,,DTC,,,,,,,,True,False,False
+TP53,caulibugulonec,CAULIBUGULONE C,,DTC,,,,,,,,True,False,False
+TP53,caulibuguloned,CAULIBUGULONE D,,DTC,,,,,,,,True,False,False
+TP53,cep1347,CEP-1347,,CKB-CORE,,,,,,,,True,False,False
+TP53,ceralasertib,CERALASERTIB,,CGI; CKB-CORE,,,,,,,,True,False,False
+TP53,ceritinib,CERITINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,cetuximab,CETUXIMAB,,CIViC,,,,,,,,True,False,False
+TP53,cgp7930,CGP7930,,DTC,,,,,,,,True,False,False
+TP53,chelerythrine,CHELERYTHRINE,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1169388,CHEMBL:CHEMBL1169388,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1214407,CHEMBL:CHEMBL1214407,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1241268,CHEMBL:CHEMBL1241268,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1256869,CHEMBL:CHEMBL1256869,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1303948,CHEMBL:CHEMBL1303948,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1321398,CHEMBL:CHEMBL1321398,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1333386,CHEMBL:CHEMBL1333386,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1343568,CHEMBL:CHEMBL1343568,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1346468,CHEMBL:CHEMBL1346468,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1389794,CHEMBL:CHEMBL1389794,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1397308,CHEMBL:CHEMBL1397308,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1494650,CHEMBL:CHEMBL1494650,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1522984,CHEMBL:CHEMBL1522984,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl154580,CHEMBL:CHEMBL154580,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl16685,CHEMBL:CHEMBL16685,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1708,CHEMBL:CHEMBL1708,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl177809,CHEMBL:CHEMBL177809,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl1801219,CHEMBL:CHEMBL1801219,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl184450,CHEMBL:CHEMBL184450,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl195350,CHEMBL:CHEMBL195350,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl198759,CHEMBL:CHEMBL198759,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl2002487,CHEMBL:CHEMBL2002487,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl201325,CHEMBL:CHEMBL201325,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl225513,CHEMBL:CHEMBL225513,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl227959,CHEMBL:CHEMBL227959,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl233194,CHEMBL:CHEMBL233194,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl242171,CHEMBL:CHEMBL242171,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl259421,CHEMBL:CHEMBL259421,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl259422,CHEMBL:CHEMBL259422,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl259615,CHEMBL:CHEMBL259615,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl259784,CHEMBL:CHEMBL259784,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl259805,CHEMBL:CHEMBL259805,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl260028,CHEMBL:CHEMBL260028,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl260213,CHEMBL:CHEMBL260213,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl260451,CHEMBL:CHEMBL260451,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl260560,CHEMBL:CHEMBL260560,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl261118,CHEMBL:CHEMBL261118,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl261123,CHEMBL:CHEMBL261123,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl261693,CHEMBL:CHEMBL261693,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl265686,CHEMBL:CHEMBL265686,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl267160,CHEMBL:CHEMBL267160,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl271023,CHEMBL:CHEMBL271023,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl291143,CHEMBL:CHEMBL291143,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl320361,CHEMBL:CHEMBL320361,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl329673,CHEMBL:CHEMBL329673,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl337173,CHEMBL:CHEMBL337173,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl374632,CHEMBL:CHEMBL374632,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl405317,CHEMBL:CHEMBL405317,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl405914,CHEMBL:CHEMBL405914,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl406557,CHEMBL:CHEMBL406557,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl407501,CHEMBL:CHEMBL407501,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl408563,CHEMBL:CHEMBL408563,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl408653,CHEMBL:CHEMBL408653,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl408850,CHEMBL:CHEMBL408850,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl410484,CHEMBL:CHEMBL410484,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl411085,CHEMBL:CHEMBL411085,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl4165848,CHEMBL:CHEMBL4165848,,CKB-CORE,,,,,,,,True,False,False
+TP53,chemblchembl421215,CHEMBL:CHEMBL421215,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl422942,CHEMBL:CHEMBL422942,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl428789,CHEMBL:CHEMBL428789,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl429095,CHEMBL:CHEMBL429095,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl429335,CHEMBL:CHEMBL429335,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl444376,CHEMBL:CHEMBL444376,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl473735,CHEMBL:CHEMBL473735,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl528712,CHEMBL:CHEMBL528712,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl528807,CHEMBL:CHEMBL528807,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl530049,CHEMBL:CHEMBL530049,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl533226,CHEMBL:CHEMBL533226,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl545900,CHEMBL:CHEMBL545900,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl546170,CHEMBL:CHEMBL546170,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl563919,CHEMBL:CHEMBL563919,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl578512,CHEMBL:CHEMBL578512,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl578890,CHEMBL:CHEMBL578890,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl579550,CHEMBL:CHEMBL579550,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl580421,CHEMBL:CHEMBL580421,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl582473,CHEMBL:CHEMBL582473,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl582715,CHEMBL:CHEMBL582715,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl587620,CHEMBL:CHEMBL587620,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl590665,CHEMBL:CHEMBL590665,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl591126,CHEMBL:CHEMBL591126,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl591618,CHEMBL:CHEMBL591618,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl592123,CHEMBL:CHEMBL592123,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl596633,CHEMBL:CHEMBL596633,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl599088,CHEMBL:CHEMBL599088,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl599100,CHEMBL:CHEMBL599100,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl599943,CHEMBL:CHEMBL599943,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl600334,CHEMBL:CHEMBL600334,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl600347,CHEMBL:CHEMBL600347,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl601140,CHEMBL:CHEMBL601140,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl601757,CHEMBL:CHEMBL601757,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl602150,CHEMBL:CHEMBL602150,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl602922,CHEMBL:CHEMBL602922,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl66114,CHEMBL:CHEMBL66114,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl85194,CHEMBL:CHEMBL85194,,DTC,,,,,,,,True,False,False
+TP53,chemblchembl99408,CHEMBL:CHEMBL99408,,DTC,,,,,,,,True,False,False
+TP53,chir124,CHIR-124,,CKB-CORE,,,,,,,,True,False,False
+TP53,chk1inhibitorgdc0575,CHK1 INHIBITOR GDC-0575,,CKB-CORE,,,,,,,,True,False,False
+TP53,chlorambucil,CHLORAMBUCIL,,DTC,,,,,,,,True,False,False
+TP53,chloranil,CHLORANIL,,DTC,,,,,,,,True,False,False
+TP53,chlorfenapyr,CHLORFENAPYR,,DTC,,,,,,,,True,False,False
+TP53,chlorothalonil,CHLOROTHALONIL,,DTC,,,,,,,,True,False,False
+TP53,chloroxine,CHLOROXINE,,DTC,,,,,,,,True,False,False
+TP53,chlorpromazine,CHLORPROMAZINE,,DTC,,,,,,,,True,False,False
+TP53,cinnarizine,CINNARIZINE,,DTC,,,,,,,,True,False,False
+TP53,cisplatin,CISPLATIN,,CIViC; NCI; CGI; CKB-CORE,7.0,7.0,0.0,4.0,3.0,0.0,7.0,True,True,True
+TP53,cisresveratrol,CIS-RESVERATROL,,DTC,,,,,,,,True,False,False
+TP53,cladribine,CLADRIBINE,,DTC,,,,,,,,True,False,False
+TP53,clemastine,CLEMASTINE,,DTC,,,,,,,,True,False,False
+TP53,clioquinol,CLIOQUINOL,,DTC,,,,,,,,True,False,False
+TP53,clofibrate,CLOFIBRATE,,DTC,,,,,,,,True,False,False
+TP53,clofoctol,CLOFOCTOL,,DTC,,,,,,,,True,False,False
+TP53,clomipramine,CLOMIPRAMINE,,DTC,,,,,,,,True,False,False
+TP53,clotrimazole,CLOTRIMAZOLE,,DTC,,,,,,,,True,False,False
+TP53,contusugeneladenovec,CONTUSUGENE LADENOVEC,,TTD,,,,,,,,True,False,False
+TP53,coti2,COTI-2,,TTD; Drug Repurposing Hub,,,,,,,,True,False,False
+TP53,crizotinib,CRIZOTINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,cyazofamid,CYAZOFAMID,,DTC,,,,,,,,True,False,False
+TP53,cyclophosphamide,,,,9.0,6.0,3.0,4.0,2.0,3.0,9.0,False,True,False
+TP53,cyclophosphamideanhydrous,CYCLOPHOSPHAMIDE ANHYDROUS,,CKB-CORE,,,,,,,,True,False,False
+TP53,cytarabine,CYTARABINE,,CKB-CORE,,,,,,,,True,False,False
+TP53,dabrafenib,DABRAFENIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,daidzein,DAIDZEIN,,DTC,,,,,,,,True,False,False
+TP53,daunorubicinhydrochloride,DAUNORUBICIN HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,decitabine,DECITABINE,,CKB-CORE; CGI,,,,,,,,True,False,False
+TP53,dendriticcellvaccine,DENDRITIC CELL VACCINE,,TTD,,,,,,,,True,False,False
+TP53,deoxiepinephrine,DEOXIEPINEPHRINE,,DTC,,,,,,,,True,False,False
+TP53,dexrazoxane,DEXRAZOXANE,,PRISM,,,,,,,,True,False,False
+TP53,dibenzahanthracene,"DIBENZ[A,H]ANTHRACENE",,DTC,,,,,,,,True,False,False
+TP53,dichlorophen,DICHLOROPHEN,,DTC,,,,,,,,True,False,False
+TP53,diethylstilbestrol,DIETHYLSTILBESTROL,,NCI,,,,,,,,True,False,False
+TP53,dihydrogambogicacid,DIHYDROGAMBOGIC ACID,,DTC,,,,,,,,True,False,False
+TP53,dimethylgambogate,DIMETHYL GAMBOGATE,,DTC,,,,,,,,True,False,False
+TP53,dinoseb,DINOSEB,,DTC,,,,,,,,True,False,False
+TP53,dnavaccine,DNA VACCINE,,NCI,,,,,,,,True,False,False
+TP53,docetaxel,,,,2.0,2.0,0.0,0.0,2.0,0.0,2.0,False,True,False
+TP53,docetaxelanhydrous,DOCETAXEL ANHYDROUS,,PRISM; CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,dopamine,DOPAMINE,,DTC,,,,,,,,True,False,False
+TP53,dordaviprone,DORDAVIPRONE,,CKB-CORE,,,,,,,,True,False,False
+TP53,doxorubicin,,,,1.0,1.0,0.0,1.0,0.0,0.0,1.0,False,True,False
+TP53,doxorubicinhydrochloride,DOXORUBICIN HYDROCHLORIDE,,ClinPGx; CGI; DTC; CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,doxorubicinliposome,DOXORUBICIN LIPOSOME,,CKB-CORE,,,,,,,,True,False,False
+TP53,ds7423,DS-7423,,CKB-CORE,,,,,,,,True,False,False
+TP53,duvelisib,DUVELISIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,econazolenitrate,ECONAZOLE NITRATE,,DTC,,,,,,,,True,False,False
+TP53,edodekinalfa,EDODEKIN ALFA,,NCI,,,,,,,,True,False,False
+TP53,elliptecine,ELLIPTECINE,,DTC,,,,,,,,True,False,False
+TP53,embelin,EMBELIN,,DTC,,,,,,,,True,False,False
+TP53,emodin,EMODIN,,DTC,,,,,,,,True,False,False
+TP53,enalaprilmaleate,ENALAPRIL MALEATE,,NCI,,,,,,,,True,False,False
+TP53,encorafenib,ENCORAFENIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,enzalutamide,ENZALUTAMIDE,,CKB-CORE,,,,,,,,True,False,False
+TP53,epirubicin,EPIRUBICIN,,ClinPGx; CKB-CORE,4.0,1.0,3.0,1.0,0.0,3.0,4.0,True,True,True
+TP53,eprenetapopt,EPRENETAPOPT,,Drug Repurposing Hub; TTD; CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,erlotinib,ERLOTINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,ethopropazinehydrochloride,ETHOPROPAZINE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,etoposide,ETOPOSIDE,,PRISM; CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,ezabenlimab,EZABENLIMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,fenofibratemicronized,FENOFIBRATE MICRONIZED,,DTC,,,,,,,,True,False,False
+TP53,fenretinide,FENRETINIDE,,DTC,,,,,,,,True,False,False
+TP53,fenticlor,FENTICLOR,,DTC,,,,,,,,True,False,False
+TP53,flavanone,FLAVANONE,,DTC,,,,,,,,True,False,False
+TP53,fluorouracil,FLUOROURACIL,,DTC; CKB-CORE; ClinPGx,7.0,4.0,3.0,4.0,0.0,3.0,6.0,True,True,True
+TP53,flupenthixol,FLUPENTHIXOL,,DTC,,,,,,,,True,False,False
+TP53,fluphenazinehydrochloride,FLUPHENAZINE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,fulvestrant,FULVESTRANT,,CKB-CORE,,,,,,,,True,False,False
+TP53,furazolidone,FURAZOLIDONE,,DTC,,,,,,,,True,False,False
+TP53,furoxan,FUROXAN,,DTC,,,,,,,,True,False,False
+TP53,gallicacid,GALLIC ACID,,DTC,,,,,,,,True,False,False
+TP53,ganetespib,GANETESPIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,garlic,GARLIC,,NCI,,,,,,,,True,False,False
+TP53,gdc0425,GDC-0425,,CKB-CORE,,,,,,,,True,False,False
+TP53,gedatolisib,GEDATOLISIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,gemcitabine,GEMCITABINE,,CGI; CKB-CORE,,,,,,,,True,False,False
+TP53,genistein,GENISTEIN,,DTC,,,,,,,,True,False,False
+TP53,glutaral,GLUTARAL,,DTC,,,,,,,,True,False,False
+TP53,gossypol,GOSSYPOL,,NCI,,,,,,,,True,False,False
+TP53,gr127935,GR 127935,,DTC,,,,,,,,True,False,False
+TP53,granisetron,GRANISETRON,activator,ClearityFoundationClinicalTrial,,,,,,,,True,False,False
+TP53,gsk2830371,GSK2830371,,CKB-CORE,,,,,,,,True,False,False
+TP53,haloperidoldecanoate,HALOPERIDOL DECANOATE,,NCI,,,,,,,,True,False,False
+TP53,hdm2inhibitormk8242,HDM2 INHIBITOR MK-8242,,CKB-CORE,,,,,,,,True,False,False
+TP53,hexachlorophene,HEXACHLOROPHENE,,DTC,,,,,,,,True,False,False
+TP53,homidiumbromide,HOMIDIUM BROMIDE,,DTC,,,,,,,,True,False,False
+TP53,hydralazinehydrochloride,HYDRALAZINE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,ibrutinib,IBRUTINIB,,MOAlmanac; CKB-CORE,,,,,,,,True,False,False
+TP53,idasanutlin,IDASANUTLIN,,PRISM; CKB-CORE; Drug Repurposing Hub,,,,,,,,True,False,False
+TP53,idelalisib,IDELALISIB,,CKB-CORE; MOAlmanac,,,,,,,,True,False,False
+TP53,ifosfamide,IFOSFAMIDE,,CKB-CORE,,,,,,,,True,False,False
+TP53,il27subunitalpha,IL-27 SUBUNIT &ALPHA;,,CKB-CORE,,,,,,,,True,False,False
+TP53,indirubin3monoxime,INDIRUBIN-3'-MONOXIME,,DTC,,,,,,,,True,False,False
+TP53,indisulam,INDISULAM,,Drug Repurposing Hub,,,,,,,,True,False,False
+TP53,indoprofen,INDOPROFEN,,DTC,,,,,,,,True,False,False
+TP53,inositol,INOSITOL,,NCI,,,,,,,,True,False,False
+TP53,interferonalfa2b,INTERFERON ALFA-2B,,NCI,,,,,,,,True,False,False
+TP53,iodoquinol,IODOQUINOL,,DTC,,,,,,,,True,False,False
+TP53,ioxynil,IOXYNIL,,DTC,,,,,,,,True,False,False
+TP53,ipilimumab,IPILIMUMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,irinotecanhydrochloride,IRINOTECAN HYDROCHLORIDE,,PRISM; CKB-CORE,,,,,,,,True,False,False
+TP53,ixazomib,IXAZOMIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,jq1,JQ1,,CKB-CORE,,,,,,,,True,False,False
+TP53,kinetinriboside,KINETIN RIBOSIDE,,DTC,,,,,,,,True,False,False
+TP53,kresoximmethyl,KRESOXIM-METHYL,,DTC,,,,,,,,True,False,False
+TP53,ku60019,KU-60019,,CKB-CORE,,,,,,,,True,False,False
+TP53,l733060,"L-733,060",,DTC,,,,,,,,True,False,False
+TP53,l744832,"L-744,832",,NCI,,,,,,,,True,False,False
+TP53,lapachone,LAPACHONE,,DTC,,,,,,,,True,False,False
+TP53,lb100,LB-100,,CKB-CORE,,,,,,,,True,False,False
+TP53,lenalidomide,LENALIDOMIDE,,CKB-CORE,,,,,,,,True,False,False
+TP53,levonorgestrel,LEVONORGESTREL,,ClinPGx,1.0,1.0,0.0,1.0,0.0,0.0,0.0,True,True,True
+TP53,lontucirev,LONTUCIREV,,TTD,,,,,,,,True,False,False
+TP53,loperamide,LOPERAMIDE,,DTC,,,,,,,,True,False,False
+TP53,lorlatinib,LORLATINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,luxeptinib,LUXEPTINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,ly3009120,LY3009120,,CKB-CORE,,,,,,,,True,False,False
+TP53,m8891,M8891,,CKB-CORE,,,,,,,,True,False,False
+TP53,magrolimab,MAGROLIMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,mangostin,MANGOSTIN,,DTC,,,,,,,,True,False,False
+TP53,maprotiline,MAPROTILINE,,DTC,,,,,,,,True,False,False
+TP53,masoprocol,MASOPROCOL,,DTC,,,,,,,,True,False,False
+TP53,mdm2antagonistro6839921,MDM2 ANTAGONIST RO6839921,,CKB-CORE,,,,,,,,True,False,False
+TP53,mdm2inhibitoramgmds3,MDM2 INHIBITOR AMGMDS3,,CIViC,,,,,,,,True,False,False
+TP53,mechlorethaminehydrochloride,MECHLORETHAMINE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,medroxyprogesteroneacetate,MEDROXYPROGESTERONE ACETATE,,NCI,,,,,,,,True,False,False
+TP53,melphalan,MELPHALAN,,DTC,,,,,,,,True,False,False
+TP53,mercaptopurine,MERCAPTOPURINE,,DTC,,,,,,,,True,False,False
+TP53,mercuricchloride,MERCURIC CHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,methimazole,METHIMAZOLE,,NCI,,,,,,,,True,False,False
+TP53,methotrexate,METHOTREXATE,,DTC; CIViC,,,,,,,,True,False,False
+TP53,methyleneblue,METHYLENE BLUE,,DTC,,,,,,,,True,False,False
+TP53,methylprednisolone,METHYLPREDNISOLONE,,NCI; CKB-CORE,,,,,,,,True,False,False
+TP53,methylrobustone,METHYL ROBUSTONE,,DTC,,,,,,,,True,False,False
+TP53,michlersketone,MICHLER'S KETONE,,DTC,,,,,,,,True,False,False
+TP53,mirdametinib,MIRDAMETINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,mitomycin,MITOMYCIN,,CGI; CIViC,,,,,,,,True,False,False
+TP53,mitoxantrone,MITOXANTRONE,,DTC,,,,,,,,True,False,False
+TP53,mitoxantronehydrochloride,MITOXANTRONE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,monensin,MONENSIN,,PRISM,,,,,,,,True,False,False
+TP53,mpi0479605,MPI-0479605,,CKB-CORE,,,,,,,,True,False,False
+TP53,multineoepitopevaccineose2101,MULTI-NEO-EPITOPE VACCINE OSE 2101,vaccine,TALC,,,,,,,,True,False,False
+TP53,mundulone,MUNDULONE,,DTC,,,,,,,,True,False,False
+TP53,n6benzyladenosine,N6-BENZYLADENOSINE,,DTC,,,,,,,,True,False,False
+TP53,napabucasin,NAPABUCASIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,navitoclax,NAVITOCLAX,,CKB-CORE,,,,,,,,True,False,False
+TP53,navtemadlin,NAVTEMADLIN,inhibitor,PRISM; CKB-CORE; ChEMBL,,,,,,,,True,False,False
+TP53,nebularine,NEBULARINE,,DTC,,,,,,,,True,False,False
+TP53,niclosamide,NICLOSAMIDE,,DTC,,,,,,,,True,False,False
+TP53,niguldipine,NIGULDIPINE,,DTC,,,,,,,,True,False,False
+TP53,nitazoxanide,NITAZOXANIDE,,DTC,,,,,,,,True,False,False
+TP53,nivolumab,NIVOLUMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,noleoyldopamine,N-OLEOYLDOPAMINE,,DTC,,,,,,,,True,False,False
+TP53,nortriptyline,NORTRIPTYLINE,,DTC,,,,,,,,True,False,False
+TP53,nutlin3,NUTLIN-3,,DTC,,,,,,,,True,False,False
+TP53,obinutuzumab,OBINUTUZUMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,ochratoxina,OCHRATOXIN A,,DTC,,,,,,,,True,False,False
+TP53,olaparib,OLAPARIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,oleamide,OLEAMIDE,,DTC,,,,,,,,True,False,False
+TP53,olvanil,OLVANIL,,DTC,,,,,,,,True,False,False
+TP53,ononin,ONONIN,,DTC,,,,,,,,True,False,False
+TP53,ophenanthroline,O-PHENANTHROLINE,,DTC,,,,,,,,True,False,False
+TP53,osimertinib,OSIMERTINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,oxaliplatin,OXALIPLATIN,,PRISM; ClinPGx; CIViC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,True,True,True
+TP53,p53hdm2interactioninhibitorcgm097,P53/HDM2 INTERACTION INHIBITOR CGM097,,PRISM; Drug Repurposing Hub; CKB-CORE; TTD,,,,,,,,True,False,False
+TP53,p53hdm2interactioninhibitormi773,P53-HDM2 INTERACTION INHIBITOR MI-773,,CKB-CORE,,,,,,,,True,False,False
+TP53,paclitaxel,,,,5.0,5.0,0.0,3.0,2.0,0.0,5.0,False,True,False
+TP53,paclitaxelproteinbound,PACLITAXEL PROTEIN-BOUND,,CIViC; CKB-CORE; NCI,,,,,,,,True,False,False
+TP53,palbociclib,PALBOCICLIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,panitumumab,PANITUMUMAB,,CKB-CORE,,,,,,,,True,False,False
+TP53,patulin,PATULIN,,DTC,,,,,,,,True,False,False
+TP53,pazopanib,PAZOPANIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,pd166285,PD166285,,CKB-CORE,,,,,,,,True,False,False
+TP53,pd98059,PD98059,,DTC,,,,,,,,True,False,False
+TP53,pembrolizumab,PEMBROLIZUMAB,,CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,pentachlorophenol,PENTACHLOROPHENOL,,DTC,,,,,,,,True,False,False
+TP53,perphenazine,PERPHENAZINE,,DTC,,,,,,,,True,False,False
+TP53,pf00477736,PF-00477736,,CKB-CORE,,,,,,,,True,False,False
+TP53,pf04217903,PF-04217903,,CKB-CORE,,,,,,,,True,False,False
+TP53,pha680632,PHA-680632,,CKB-CORE,,,,,,,,True,False,False
+TP53,phenethylisothiocyanate,PHENETHYLISOTHIOCYANATE,,DTC,,,,,,,,True,False,False
+TP53,phenylmercuricacetate,PHENYLMERCURIC ACETATE,,DTC,,,,,,,,True,False,False
+TP53,pimasertib,PIMASERTIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,pimozide,PIMOZIDE,,DTC,,,,,,,,True,False,False
+TP53,piperlongumine,PIPERLONGUMINE,,DTC,,,,,,,,True,False,False
+TP53,pirarubicin,PIRARUBICIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,pirtobrutinib,PIRTOBRUTINIB,,CKB-CORE; ClinPGx,,,,,,,,True,False,False
+TP53,plumbagin,PLUMBAGIN,,DTC,,,,,,,,True,False,False
+TP53,potassiumdichromate,POTASSIUM DICHROMATE,,DTC,,,,,,,,True,False,False
+TP53,pramlintide,PRAMLINTIDE,,CGI,,,,,,,,True,False,False
+TP53,prochlorperazine,PROCHLORPERAZINE,,DTC,,,,,,,,True,False,False
+TP53,prochlorperazineedisylate,PROCHLORPERAZINE EDISYLATE,,DTC,,,,,,,,True,False,False
+TP53,prodigiosin,PRODIGIOSIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,propachlor,PROPACHLOR,,DTC,,,,,,,,True,False,False
+TP53,propargite,PROPARGITE,,DTC,,,,,,,,True,False,False
+TP53,propylthiouracil,PROPYLTHIOURACIL,,NCI,,,,,,,,True,False,False
+TP53,pseudochelerythrine,PSEUDOCHELERYTHRINE,,DTC,,,,,,,,True,False,False
+TP53,puromycin,PUROMYCIN,,NCI,,,,,,,,True,False,False
+TP53,pyraclostrobin,PYRACLOSTROBIN,,DTC,,,,,,,,True,False,False
+TP53,pyrithionezinc,PYRITHIONE ZINC,,DTC,,,,,,,,True,False,False
+TP53,quinacrine,QUINACRINE,,Drug Repurposing Hub,,,,,,,,True,False,False
+TP53,quinacrinedihydrochloride,QUINACRINE DIHYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,quinalizarin,QUINALIZARIN,,DTC,,,,,,,,True,False,False
+TP53,r547,R547,,CKB-CORE,,,,,,,,True,False,False
+TP53,raloxifenehydrochloride,RALOXIFENE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,rebemadlin,REBEMADLIN,,CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,recombinantfasligand,RECOMBINANT FAS LIGAND,,NCI,,,,,,,,True,False,False
+TP53,recombinantmonocytechemoattractantprotein1,RECOMBINANT MONOCYTE CHEMOATTRACTANT PROTEIN-1,,NCI,,,,,,,,True,False,False
+TP53,recombinantvascularendothelialgrowthfactor,RECOMBINANT VASCULAR ENDOTHELIAL GROWTH FACTOR,,NCI,,,,,,,,True,False,False
+TP53,resatorvid,RESATORVID,,PRISM,,,,,,,,True,False,False
+TP53,resveratrol,RESVERATROL,,DTC,,,,,,,,True,False,False
+TP53,rezatapopt,REZATAPOPT,,CIViC; CKB-CORE,,,,,,,,True,False,False
+TP53,rg7112,RG7112,,CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,rhodomyrtoxinb,RHODOMYRTOXIN B,,DTC,,,,,,,,True,False,False
+TP53,ribavirin,RIBAVIRIN,,DTC,,,,,,,,True,False,False
+TP53,rimcazole,RIMCAZOLE,,DTC,,,,,,,,True,False,False
+TP53,rindoprofen,(R)-INDOPROFEN,,DTC,,,,,,,,True,False,False
+TP53,rituximab,RITUXIMAB,,NCI; CKB-CORE; MOAlmanac,,,,,,,,True,False,False
+TP53,robusticacid,ROBUSTIC ACID,,DTC,,,,,,,,True,False,False
+TP53,rotenone,ROTENONE,,DTC,,,,,,,,True,False,False
+TP53,rs17053,RS-17053,,DTC,,,,,,,,True,False,False
+TP53,rsindatraline,"(R,S)-INDATRALINE",,DTC,,,,,,,,True,False,False
+TP53,ruxolitinib,RUXOLITINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,salmeterolxinafoate,SALMETEROL XINAFOATE,,DTC,,,,,,,,True,False,False
+TP53,sanguinarinesulfate,SANGUINARINE SULFATE,,DTC,,,,,,,,True,False,False
+TP53,sapanisertib,SAPANISERTIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,sapomorphine,S(+)-APOMORPHINE,,DTC,,,,,,,,True,False,False
+TP53,saponin,SAPONIN,,NCI,,,,,,,,True,False,False
+TP53,sar405838,SAR-405838,,TTD,,,,,,,,True,False,False
+TP53,sb206553,SB 206553,,DTC,,,,,,,,True,False,False
+TP53,selectiveestrogenreceptormodulator,SELECTIVE ESTROGEN RECEPTOR MODULATOR,,NCI,,,,,,,,True,False,False
+TP53,seliciclib,SELICICLIB,,DTC; CKB-CORE,,,,,,,,True,False,False
+TP53,selinexor,SELINEXOR,,CKB-CORE,,,,,,,,True,False,False
+TP53,selumetinib,SELUMETINIB,,CKB-CORE; CIViC,,,,,,,,True,False,False
+TP53,serdemetan,SERDEMETAN,,CKB-CORE,,,,,,,,True,False,False
+TP53,sertralinehydrochloride,SERTRALINE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,siremadlin,SIREMADLIN,,TTD; CKB-CORE,,,,,,,,True,False,False
+TP53,sirolimus,SIROLIMUS,,NCI,,,,,,,,True,False,False
+TP53,sn38,SN-38,,CKB-CORE,,,,,,,,True,False,False
+TP53,sorafenib,SORAFENIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,sotuletinib,SOTULETINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,sp600125,SP600125,,CKB-CORE,,,,,,,,True,False,False
+TP53,sr59230a,SR59230A,,DTC,,,,,,,,True,False,False
+TP53,streptonigrin,STREPTONIGRIN,,NCI,,,,,,,,True,False,False
+TP53,sulanemadlin,SULANEMADLIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,sulconazolenitrate,SULCONAZOLE NITRATE,,DTC,,,,,,,,True,False,False
+TP53,sunitinib,SUNITINIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,tamoxifen,TAMOXIFEN,,CIViC; DTC,,,,,,,,True,False,False
+TP53,tamoxifencitrate,TAMOXIFEN CITRATE,,DTC,,,,,,,,True,False,False
+TP53,tanespimycin,TANESPIMYCIN,,CKB-CORE,,,,,,,,True,False,False
+TP53,tarenflurbil,TARENFLURBIL,,NCI,,,,,,,,True,False,False
+TP53,tebufenpyrad,TEBUFENPYRAD,,DTC,,,,,,,,True,False,False
+TP53,temozolomide,TEMOZOLOMIDE,,CIViC; CKB-CORE,,,,,,,,True,False,False
+TP53,teprasiran,TEPRASIRAN,,TTD,,,,,,,,True,False,False
+TP53,teroxirone,TEROXIRONE,,DTC,,,,,,,,True,False,False
+TP53,terpyridine,TERPYRIDINE,,DTC,,,,,,,,True,False,False
+TP53,tetrandrine,TETRANDRINE,,DTC,,,,,,,,True,False,False
+TP53,thimerosal,THIMEROSAL,,DTC,,,,,,,,True,False,False
+TP53,thioridazinehydrochloride,THIORIDAZINE HYDROCHLORIDE,,DTC,,,,,,,,True,False,False
+TP53,thiotepa,THIOTEPA,,NCI,,,,,,,,True,False,False
+TP53,thioureidobutyronitrile,THIOUREIDOBUTYRONITRILE,,TTD; CKB-CORE,,,,,,,,True,False,False
+TP53,thunberginolb,THUNBERGINOL B,,DTC,,,,,,,,True,False,False
+TP53,tirapazamine,TIRAPAZAMINE,,NCI,,,,,,,,True,False,False
+TP53,topicalcorticosteroid,TOPICAL CORTICOSTEROID,,NCI,,,,,,,,True,False,False
+TP53,topotecanhydrochloride,TOPOTECAN HYDROCHLORIDE,,CKB-CORE,,,,,,,,True,False,False
+TP53,tpck,TPCK,,DTC,,,,,,,,True,False,False
+TP53,trabectedin,TRABECTEDIN,,NCI,,,,,,,,True,False,False
+TP53,tracazolate,TRACAZOLATE,,DTC,,,,,,,,True,False,False
+TP53,trametinibdimethylsulfoxide,TRAMETINIB DIMETHYL SULFOXIDE,,CKB-CORE,,,,,,,,True,False,False
+TP53,tranilast,TRANILAST,,DTC,,,,,,,,True,False,False
+TP53,transferrinreceptortargetedliposomalp53cdna,TRANSFERRIN RECEPTOR-TARGETED LIPOSOMAL P53 CDNA,,TTD,,,,,,,,True,False,False
+TP53,triacetylresveratrol,TRIACETYLRESVERATROL,,DTC,,,,,,,,True,False,False
+TP53,triamterene,TRIAMTERENE,,DTC,,,,,,,,True,False,False
+TP53,triclocarban,TRICLOCARBAN,,DTC,,,,,,,,True,False,False
+TP53,trifloxystrobin,TRIFLOXYSTROBIN,,DTC,,,,,,,,True,False,False
+TP53,trifluoperazine,TRIFLUOPERAZINE,,DTC,,,,,,,,True,False,False
+TP53,trifluoperazinehydrochloride,TRIFLUOPERAZINE HYDROCHLORIDE,,NCI,,,,,,,,True,False,False
+TP53,triflupromazine,TRIFLUPROMAZINE,,DTC,,,,,,,,True,False,False
+TP53,trifluridine,TRIFLURIDINE,,CKB-CORE,,,,,,,,True,False,False
+TP53,tyrphostina9,TYRPHOSTIN A9,,DTC,,,,,,,,True,False,False
+TP53,u50488,U50488,,DTC,,,,,,,,True,False,False
+TP53,ursodiol,URSODIOL,,NCI,,,,,,,,True,False,False
+TP53,valrubicin,VALRUBICIN,,PRISM,,,,,,,,True,False,False
+TP53,vanoxerine,VANOXERINE,,DTC,,,,,,,,True,False,False
+TP53,vemurafenib,VEMURAFENIB,,CKB-CORE,,,,,,,,True,False,False
+TP53,venetoclax,VENETOCLAX,,CKB-CORE; FDA; ClinPGx; MOAlmanac,,,,,,,,True,False,False
+TP53,vesnarinone,VESNARINONE,,NCI,,,,,,,,True,False,False
+TP53,vitamink3,VITAMIN K3,,DTC,,,,,,,,True,False,False
+TP53,vorinostat,VORINOSTAT,,CKB-CORE,,,,,,,,True,False,False
+TP53,warfarin,WARFARIN,,DTC,,,,,,,,True,False,False
+TP53,xl388,XL388,,PRISM,,,,,,,,True,False,False
+TP53,zanubrutinib,ZANUBRUTINIB,,CKB-CORE; MOAlmanac; ClinPGx,,,,,,,,True,False,False
+TP53,zincchloride,ZINC CHLORIDE,,NCI,,,,,,,,True,False,False
+TP53,ziram,ZIRAM,,DTC,,,,,,,,True,False,False
+TP53,zm336372,ZM336372,,DTC,,,,,,,,True,False,False
+TP53,zpiplartine,(Z)-PIPLARTINE,,DTC,,,,,,,,True,False,False

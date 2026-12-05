@@ -1,0 +1,5 @@
+Gene,Unique_Drugs,Gene_Drug_Pairs,Classified_Interactions,With_Evidence_Source
+BRCA1,97,97,0,97
+EGFR,294,294,155,294
+ERBB2,186,186,64,186
+TP53,463,463,4,463

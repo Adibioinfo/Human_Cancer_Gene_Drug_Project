@@ -1,0 +1,5 @@
+Gene_Symbol,Total_DGIdb_Pairs,Matched_Pairs,Unmatched_Pairs
+BRCA1,97,0,97
+EGFR,294,15,279
+ERBB2,186,2,184
+TP53,463,7,456

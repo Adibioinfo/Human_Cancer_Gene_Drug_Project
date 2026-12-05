@@ -1,0 +1,5 @@
+Gene,Total_Drug_Associations,DGIdb_Associations,ClinPGx_Associations,Shared_Database_Associations
+BRCA1,97,97,0,0
+EGFR,297,294,18,15
+ERBB2,189,186,5,2
+TP53,467,463,11,7

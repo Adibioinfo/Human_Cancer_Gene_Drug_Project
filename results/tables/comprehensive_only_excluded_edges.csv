@@ -1,0 +1,11 @@
+Gene,Drug,DGIdb,ClinPGx,Single_Drug_ClinPGx,Regimen_Derived_ClinPGx,Evidence_Category
+EGFR,irinotecan,False,True,False,True,Regimen-derived evidence only
+EGFR,leucovorin,False,True,False,True,Regimen-derived evidence only
+EGFR,paclitaxel,False,True,False,True,Regimen-derived evidence only
+ERBB2,docetaxel,False,True,False,True,Regimen-derived evidence only
+ERBB2,doxorubicin,False,True,False,True,Regimen-derived evidence only
+ERBB2,paclitaxel,False,True,False,True,Regimen-derived evidence only
+TP53,cyclophosphamide,False,True,False,True,Regimen-derived evidence only
+TP53,docetaxel,False,True,False,True,Regimen-derived evidence only
+TP53,doxorubicin,False,True,False,True,Regimen-derived evidence only
+TP53,paclitaxel,False,True,False,True,Regimen-derived evidence only

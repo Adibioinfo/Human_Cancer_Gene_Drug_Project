@@ -1,0 +1,35 @@
+Gene_Symbol,Drug_Normalized,Total_Evidence_Rows,Single_Drug_Rows,Regimen_Derived_Rows,Positive_Rows,Negative_Rows,Evidence_Category
+EGFR,afatinib,2,2,0,1,1,Single-drug evidence only
+EGFR,carboplatin,1,0,1,1,0,Regimen-derived evidence only
+EGFR,cetuximab,19,5,14,3,7,Both single-drug and regimen-derived
+EGFR,erlotinib,41,25,16,32,0,Both single-drug and regimen-derived
+EGFR,fluorouracil,4,4,0,1,0,Single-drug evidence only
+EGFR,gefitinib,87,72,15,67,5,Both single-drug and regimen-derived
+EGFR,geldanamycin,4,4,0,1,0,Single-drug evidence only
+EGFR,imatinib,6,6,0,3,0,Single-drug evidence only
+EGFR,irinotecan,9,0,9,1,2,Regimen-derived evidence only
+EGFR,leucovorin,4,0,4,1,0,Regimen-derived evidence only
+EGFR,osimertinib,1,1,0,1,0,Single-drug evidence only
+EGFR,paclitaxel,1,0,1,1,0,Regimen-derived evidence only
+EGFR,panitumumab,8,0,8,1,4,Regimen-derived evidence only
+EGFR,peginterferonalfa2a,4,0,4,1,0,Regimen-derived evidence only
+EGFR,peginterferonalfa2b,4,0,4,1,0,Regimen-derived evidence only
+EGFR,ribavirin,4,0,4,1,0,Regimen-derived evidence only
+EGFR,sorafenib,12,12,0,2,1,Single-drug evidence only
+EGFR,tegafur,4,0,4,1,0,Regimen-derived evidence only
+ERBB2,carboplatin,4,0,4,1,0,Regimen-derived evidence only
+ERBB2,docetaxel,6,0,6,1,2,Regimen-derived evidence only
+ERBB2,doxorubicin,2,0,2,0,2,Regimen-derived evidence only
+ERBB2,paclitaxel,4,0,4,0,4,Regimen-derived evidence only
+ERBB2,trastuzumab,11,5,6,3,2,Both single-drug and regimen-derived
+TP53,capecitabine,1,0,1,1,0,Regimen-derived evidence only
+TP53,carboplatin,1,0,1,0,1,Regimen-derived evidence only
+TP53,cisplatin,7,0,7,4,3,Regimen-derived evidence only
+TP53,cyclophosphamide,9,0,9,4,2,Regimen-derived evidence only
+TP53,docetaxel,2,0,2,0,2,Regimen-derived evidence only
+TP53,doxorubicin,1,0,1,1,0,Regimen-derived evidence only
+TP53,epirubicin,4,0,4,1,0,Regimen-derived evidence only
+TP53,fluorouracil,7,1,6,4,0,Both single-drug and regimen-derived
+TP53,levonorgestrel,1,1,0,1,0,Single-drug evidence only
+TP53,oxaliplatin,1,1,0,1,0,Single-drug evidence only
+TP53,paclitaxel,5,0,5,3,2,Regimen-derived evidence only

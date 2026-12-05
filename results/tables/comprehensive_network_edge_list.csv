@@ -1,0 +1,1051 @@
+Gene,Drug,Has_DGIdb_Evidence,Has_ClinPGx_Evidence,Has_Single_Drug_ClinPGx_Evidence,Has_Regimen_Derived_ClinPGx_Evidence,ClinPGx_Evidence_Category,Evidence_Sources,Interaction_Types
+BRCA1,2phenylquinoline,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,6hydroxyflavone,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,7hydroxyflavone,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,7hydroxyisoflavone,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,abirateroneacetate,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+BRCA1,anthracyclineantineoplasticantibiotic,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,apigenin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,aurintricarboxylicacid,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,bevacizumab,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+BRCA1,bleomycin,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,calycosin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,carboplatin,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers; CIViC,nan
+BRCA1,cediranib,True,False,False,False,No ClinPGx evidence,CIViC,nan
+BRCA1,chemblchembl1078244,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl114544,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1214407,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl12658,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1308677,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1320798,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1404865,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1405979,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1420181,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1481721,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl153505,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1574420,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1709259,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl1998001,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl273891,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl316796,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl446567,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl452954,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl484663,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl546649,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl546865,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl581910,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl581929,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl587620,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl588525,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl588683,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl589207,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl593254,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl600315,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chemblchembl66279,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,chrysindimethylether,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,cisplatin,True,False,False,False,No ClinPGx evidence,CIViC; ClearityFoundationBiomarkers; NCI; CGI,nan
+BRCA1,daidzin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,daunorubicinhydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,dephostatin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,dimethylyellow,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,dipyridamole,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,doxorubicinhydrochloride,True,False,False,False,No ClinPGx evidence,NCI; DTC,nan
+BRCA1,emodin,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,enzalutamide,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+BRCA1,euflavine,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,gammafagarine,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,gemcitabine,True,False,False,False,No ClinPGx evidence,NCI; CIViC,nan
+BRCA1,glabridin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,harmalol,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,ilepcimide,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,irofulven,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,mitomycin,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,mitoxantronehydrochloride,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,nilered,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,niraparib,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers; CIViC; MOAlmanac; ClinPGx; OncoKB,nan
+BRCA1,olaparib,True,False,False,False,No ClinPGx evidence,CIViC; OncoKB; CGI; ClearityFoundationBiomarkers; MOAlmanac; ClinPGx,nan
+BRCA1,ononin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,oxaliplatin,True,False,False,False,No ClinPGx evidence,CIViC; ClearityFoundationBiomarkers,nan
+BRCA1,paclitaxelproteinbound,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,parptankyraseinhibitor2x121,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers,nan
+BRCA1,phenamilmethanesulfonate,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,phytoestrogen,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,pidnarulex,True,False,False,False,No ClinPGx evidence,CIViC,nan
+BRCA1,pifexole,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,piperine,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,platinumcompound,True,False,False,False,No ClinPGx evidence,CIViC,nan
+BRCA1,prednisolone,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+BRCA1,prednisone,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+BRCA1,purpurin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,quarfloxin,True,False,False,False,No ClinPGx evidence,CIViC,nan
+BRCA1,quinalizarin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,resveratrol,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,riboflavin,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,rucaparib,True,False,False,False,No ClinPGx evidence,CIViC; MOAlmanac; ClearityFoundationBiomarkers; OncoKB; CGI; ClinPGx,nan
+BRCA1,sacituzumabgovitecan,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+BRCA1,sb204741,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,semustine,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,sodiumtanshinoneiiasulfonate,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,talazoparib,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers; CIViC; MOAlmanac; ClinPGx; OncoKB,nan
+BRCA1,tamoxifencitrate,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,therapeutichormone,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,thiabendazole,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,thunberginole,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,tiaprofenicacid,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,veliparib,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers; CGI; CIViC,nan
+BRCA1,vinorelbine,True,False,False,False,No ClinPGx evidence,NCI,nan
+BRCA1,vu0001171,True,False,False,False,No ClinPGx evidence,DTC,nan
+BRCA1,wistin,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC; MOAlmanac,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,True,False,True,Regimen-derived evidence only,ClinPGx; CIViC; MOAlmanac,nan
+,,True,True,False,True,Regimen-derived evidence only,ClinPGx; MOAlmanac; CIViC,nan
+,,True,True,False,True,Regimen-derived evidence only,CKB-CORE; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+,,True,True,False,True,Regimen-derived evidence only,CIViC; NCI; CGI; CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+,,True,False,False,False,No ClinPGx evidence,ClinPGx; CGI; DTC; CKB-CORE; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,NCI,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,NCI,nan
+,,True,False,False,False,No ClinPGx evidence,CGI; CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,CGI; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,FDA; ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,True,True,False,Single-drug evidence only,PRISM; ClinPGx; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,ClinPGx; MOAlmanac,nan
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC; CKB-CORE; NCI,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,FDA; ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,NCI,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,abivertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,abivertinibmaleate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,acalabrutinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,aee788,True,False,False,False,No ClinPGx evidence,PRISM; MyCancerGenome; Drug Repurposing Hub; ChEMBL; GuideToPharmacology,inhibitor
+EGFR,afatinib,True,True,True,False,Single-drug evidence only,MyCancerGenome; TdgClinicalTrial; FDA; CIViC; MOAlmanac; PRISM; OncoKB; TALC; TTD; DTC; CGI; MyCancerGenomeClinicalTrial; DoCM; COSMIC; GuideToPharmacology; CancerCommons; Drug Repurposing Hub,inhibitor
+EGFR,afatinibdimaleate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,ag1024,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,ag112,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,ag1478,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; DTC,inhibitor
+EGFR,ag490,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,ag9,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,agerafenib,True,False,False,False,No ClinPGx evidence,ChEMBL; Drug Repurposing Hub,inhibitor
+EGFR,alisertib,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,allitinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; PRISM; TTD,nan
+EGFR,aloeemodin,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,alvocidib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,amivantamab,True,False,False,False,No ClinPGx evidence,CIViC; ClinPGx; MOAlmanac,nan
+EGFR,amphiregulin,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,antiegfrher2her3monoclonalantibodymixturesym013,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antiegfrmonoclonalantibodyemd55900,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antiegfrmonoclonalantibodygtmab52gex,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antiegfrmonoclonalantibodysyn004,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antiegfrviiiantibodydrugconjugateamg595,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antiegfrviiiimmunotoxinmr11,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antierbb3monoclonalantibodyav203,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+EGFR,antimetegfrmonoclonalantibodyly3164530,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antimetmonoclonalantibodymixturesym015,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,antipd1monoclonalantibody,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,antipdl1monoclonalantibody,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,ap26113,True,False,False,False,No ClinPGx evidence,MyCancerGenomeClinicalTrial,inhibitor
+EGFR,asandeutertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,atezolizumab,True,False,False,False,No ClinPGx evidence,ClinPGx; FDA; MOAlmanac,nan
+EGFR,aumolertinib,True,False,False,False,No ClinPGx evidence,MOAlmanac; ChEMBL; Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,av412,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial; Drug Repurposing Hub; TALC,inhibitor
+EGFR,az5104,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,azd4769,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,bafisontamab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,barasertibhqpa,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,befotertinib,True,False,False,False,No ClinPGx evidence,CIViC; GuideToPharmacology,inhibitor
+EGFR,betacellulin,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,bi4020,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,bi4142,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,binimetinib,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,bizrolertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,bms599626,True,False,False,False,No ClinPGx evidence,ChEMBL; GuideToPharmacology; DTC,inhibitor
+EGFR,bms690514,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,bosutinib,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,bpiqi,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,brigatinib,True,False,False,False,No ClinPGx evidence,ChEMBL; Drug Repurposing Hub; PRISM; GuideToPharmacology; CIViC,inhibitor
+EGFR,c34zhuetal2023,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,canertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; Drug Repurposing Hub; PRISM; DTC; TALC; MyCancerGenome; CIViC,inhibitor
+EGFR,canertinibdihydrochloride,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,capsaicin,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,cemiplimab,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,cenisertib,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,cep11981,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,cetuximab,True,True,True,True,Both single-drug and regimen-derived,CGI; DoCM; TTD; TdgClinicalTrial; GuideToPharmacology; CancerCommons; ChEMBL; CIViC; TALC; MyCancerGenome; TEND; ClearityFoundationBiomarkers; FDA,antibody; inhibitor
+EGFR,cetuximabsarotalocan,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+EGFR,cetuximabsarotalocansodium,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,cgp53353,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,cgs15943,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,ch7233163,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,chemblchembl1077773,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,chemblchembl1078000,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,chemblchembl1358137,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,chemblchembl1914653,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,chemblchembl285063,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,chemblchembl29197,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,cipatinib,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,compound17bpmid35286086,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,compound18jpmid35446588,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,compound19apmid30503936,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,compound38pmid24915291,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,compound52pmid36749735,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,compound56pmid8568816,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,compound6gpmid30633509,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,cp547632,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,crizotinib,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,cudc101,True,False,False,False,No ClinPGx evidence,ChEMBL; GuideToPharmacology,inhibitor
+EGFR,curcumin,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,cyc116,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,dacomitinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,dacomitinibanhydrous,True,False,False,False,No ClinPGx evidence,PRISM; TTD; DTC; MyCancerGenome; TALC; FDA; CancerCommons; TdgClinicalTrial; ChEMBL; CIViC; GuideToPharmacology; Drug Repurposing Hub; MOAlmanac; MyCancerGenomeClinicalTrial; OncoKB; ClinPGx,inhibitor
+EGFR,dasatinibanhydrous,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,datopotamabderuxtecan,True,False,False,False,No ClinPGx evidence,CIViC; MOAlmanac,nan
+EGFR,deguelin,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,dehydratedalcohol,True,False,False,False,No ClinPGx evidence,NCI,nan
+EGFR,delphinidin,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,depatuxizumab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,depatuxizumabmafodotin,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+EGFR,dimethylcurcumin,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,doramapimod,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,dosimertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,dovitinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,duligotuzumab,True,False,False,False,No ClinPGx evidence,TTD; MyCancerGenome; ChEMBL,antibody; inhibitor
+EGFR,durvalumab,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,eai045,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,modulator
+EGFR,egf,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,egfrerbb2erbb4inhibitor,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,egfrerbb2inhibitor,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,egfrinhibitor,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,egfrinhibitor57,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,modulator
+EGFR,egfrinhibitornrc2694,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,egfrmutantselectiveinhibitorwz4002,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; PRISM,nan
+EGFR,emupertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,ep26,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,epidermalgrowthfactor,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,epidermalgrowthfactorreceptortyrosinekinaseinhibitor,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,epigen,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,epiregulin,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,epitinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,erlotinib,True,True,True,True,Both single-drug and regimen-derived,TALC; COSMIC; ClinPGx; CancerCommons; FDA; ClearityFoundationClinicalTrial; DTC; MOAlmanac; CGI; Drug Repurposing Hub; TEND; MyCancerGenome; TTD; DoCM; GuideToPharmacology; TdgClinicalTrial; PRISM; OncoKB; CIViC; ClearityFoundationBiomarkers,inhibitor
+EGFR,erlotinibhydrochloride,True,False,False,False,No ClinPGx evidence,MyCancerGenomeClinicalTrial,inhibitor
+EGFR,example10cn110740999a,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,falnidamol,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; TTD; ChEMBL; GuideToPharmacology; PRISM,inhibitor
+EGFR,fenofibratemicronized,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,firmonertinib,True,False,False,False,No ClinPGx evidence,ChEMBL; GuideToPharmacology,inhibitor
+EGFR,fluorouracil,True,True,True,False,Single-drug evidence only,ClinPGx,nan
+EGFR,futuximab,True,False,False,False,No ClinPGx evidence,ChEMBL; TTD,inhibitor
+EGFR,futuximabmodotuximabmixture,True,False,False,False,No ClinPGx evidence,MyCancerGenome; TdgClinicalTrial; CIViC,antibody
+EGFR,gc1118,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,gefitinib,True,True,True,True,Both single-drug and regimen-derived,DTC; Drug Repurposing Hub; TALC; CancerCommons; TTD; MyCancerGenomeClinicalTrial; TdgClinicalTrial; TEND; COSMIC; PRISM; ChEMBL; MyCancerGenome; CIViC; ClearityFoundationBiomarkers; MOAlmanac; CGI; FDA; GuideToPharmacology; OncoKB; DoCM,inhibitor
+EGFR,geldanamycin,True,True,True,False,Single-drug evidence only,ClinPGx,nan
+EGFR,genistein,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,gouml6976,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,gozanertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,gquadruplexstabilizerbmvc,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,gracilina,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,gracilinj,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,gw843682x,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,hbegf,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,hki357,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,ibrutinib,True,False,False,False,No ClinPGx evidence,DTC; PRISM; GuideToPharmacology,inhibitor
+EGFR,icotinib,True,False,False,False,No ClinPGx evidence,ChEMBL; MyCancerGenomeClinicalTrial; GuideToPharmacology,inhibitor
+EGFR,icotinibhydrochloride,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,ilorasertib,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,imatinib,True,True,True,False,Single-drug evidence only,ClinPGx,nan
+EGFR,imgatuzumab,True,False,False,False,No ClinPGx evidence,TALC; ChEMBL; MyCancerGenome,inhibitor; antibody
+EGFR,indium111,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,ipilimumab,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,irinotecan,False,True,False,True,Regimen-derived evidence only,nan,nan
+EGFR,jak3inhibitorii,True,False,False,False,No ClinPGx evidence,PRISM; GuideToPharmacology; Drug Repurposing Hub,inhibitor
+EGFR,jbj0412502,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,jbj09063,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,modulator
+EGFR,jnd3229,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,jnj26483327,True,False,False,False,No ClinPGx evidence,ChEMBL; TTD,inhibitor
+EGFR,kaempherol,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,kbp5209,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,lapatinib,True,False,False,False,No ClinPGx evidence,MyCancerGenomeClinicalTrial; TEND; CIViC; DoCM; DTC; Drug Repurposing Hub; OncoKB; CancerCommons; TALC; CGI; PRISM; TdgClinicalTrial; ClinPGx; TTD; ClearityFoundationClinicalTrial; GuideToPharmacology,inhibitor
+EGFR,lapatinibditosylate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,laprituximabemtansine,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,lazertinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,lazertinibmesylate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,lenvatinib,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,leucovorin,False,True,False,True,Regimen-derived evidence only,nan,nan
+EGFR,leucovorincalcium,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,lidocaine,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; TdgClinicalTrial,nan
+EGFR,lifirafenib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,limertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,lomustine,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,losatuxizumabvedotin,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+EGFR,mab425,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,matuzumab,True,False,False,False,No ClinPGx evidence,TALC; TTD,inhibitor
+EGFR,mavelertinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,mdx214,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+EGFR,mdx447,True,False,False,False,No ClinPGx evidence,ChEMBL,modulator
+EGFR,metformin,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,methylcurcumin,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,mifanertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,mitogenactivatedproteinkinasekinaseinhibitor,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,mln8054,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,mm151,True,False,False,False,No ClinPGx evidence,TTD; GuideToPharmacology; MyCancerGenome,antibody
+EGFR,mobocertinib,True,False,False,False,No ClinPGx evidence,TTD; Drug Repurposing Hub; ChEMBL; CIViC; ClinPGx; GuideToPharmacology; MOAlmanac,inhibitor
+EGFR,mobocertinibsuccinate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,modotuximab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,momelotinib,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+EGFR,ms154,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,ms39,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,mubritinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,multikinaseinhibitoraee788,True,False,False,False,No ClinPGx evidence,CIViC; TALC,inhibitor
+EGFR,nabpaclitaxel,True,False,False,False,No ClinPGx evidence,CIViC; MOAlmanac,nan
+EGFR,naquotinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,nazartinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,necitumumab,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; MyCancerGenome; TdgClinicalTrial; ChEMBL; TTD; TALC,antibody; inhibitor
+EGFR,neratinib,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial; PRISM; TALC; Drug Repurposing Hub; CIViC; GuideToPharmacology; ChEMBL; TTD,inhibitor
+EGFR,neratinibmaleate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,nimotuzumab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,nitroglycerin,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,nivolumab,True,False,False,False,No ClinPGx evidence,ClinPGx; FDA,nan
+EGFR,noleoyldopamine,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,nvptae226,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,nvptae684,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,olafertinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,olmutinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology; CGI,inhibitor
+EGFR,orantinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,oric114,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,osimertinib,True,True,True,False,Single-drug evidence only,Drug Repurposing Hub; CIViC; GuideToPharmacology; TTD; MOAlmanac; FDA; ClinPGx; OncoKB; CGI; ChEMBL; PRISM; COSMIC,inhibitor
+EGFR,osimertinibmesylate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,oxyquinoline,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,paclitaxel,False,True,False,True,Regimen-derived evidence only,nan,nan
+EGFR,pacritinib,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,panherkinaseinhibitorac480,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+EGFR,panitumumab,True,True,False,True,Regimen-derived evidence only,ChEMBL; ClearityFoundationBiomarkers; FDA; TALC; CGI; ClearityFoundationClinicalTrial; DoCM; CIViC; GuideToPharmacology; TTD; MyCancerGenome; TdgClinicalTrial; TEND,inhibitor; antibody
+EGFR,patritumab,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+EGFR,pd0166285hydrochloride,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,pd158780,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,pd166285,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,pd168393,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; PRISM,nan
+EGFR,pd174265,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; DTC,inhibitor
+EGFR,peginterferonalfa2a,True,True,False,True,Regimen-derived evidence only,ClinPGx,nan
+EGFR,peginterferonalfa2b,True,True,False,True,Regimen-derived evidence only,ClinPGx,nan
+EGFR,pelitinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; ChEMBL; MyCancerGenome; TTD; PRISM; TALC; GuideToPharmacology,inhibitor
+EGFR,pembrolizumab,True,False,False,False,No ClinPGx evidence,ClinPGx; CIViC; FDA,nan
+EGFR,pemetrexeddisodium,True,False,False,False,No ClinPGx evidence,ClinPGx; MOAlmanac; CIViC,nan
+EGFR,pertuzumab,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+EGFR,petosemtamab,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,antibody
+EGFR,pf05230907,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,pf06459988,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,pf670462,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,pimurutamab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,pirotinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,pki166,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; ChEMBL; GuideToPharmacology,inhibitor
+EGFR,plumbagin,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,poziotinib,True,False,False,False,No ClinPGx evidence,ChEMBL; OncoKB; Drug Repurposing Hub; PRISM; MyCancerGenomeClinicalTrial; GuideToPharmacology,inhibitor
+EGFR,pp1,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,pp121,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+EGFR,pruvonertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,puquitinibmesylatedihydrate,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,pyrotinib,True,False,False,False,No ClinPGx evidence,ChEMBL; GuideToPharmacology,inhibitor
+EGFR,quercetin,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,ralimetinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,ramucirumab,True,False,False,False,No ClinPGx evidence,ClinPGx; CIViC; MOAlmanac; FDA,nan
+EGFR,repsox,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,rezivertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,rg1530,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,ribavirin,True,True,False,True,Regimen-derived evidence only,ClinPGx,nan
+EGFR,rindopepimut,True,False,False,False,No ClinPGx evidence,CIViC; TTD; CGI; TdgClinicalTrial,nan
+EGFR,rociletinib,True,False,False,False,No ClinPGx evidence,CIViC; MyCancerGenome; TALC; TTD; Drug Repurposing Hub; GuideToPharmacology; PRISM; ChEMBL; CGI,inhibitor
+EGFR,rogaratinib,True,False,False,False,No ClinPGx evidence,TTD,nan
+EGFR,ruserontinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,s222611,True,False,False,False,No ClinPGx evidence,ChEMBL; TTD,inhibitor
+EGFR,sapitinib,True,False,False,False,No ClinPGx evidence,MyCancerGenome; GuideToPharmacology; PRISM; ChEMBL; Drug Repurposing Hub,inhibitor
+EGFR,saracatinib,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,sb202190,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,selatinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,seribantumab,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+EGFR,sevabertinib,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,sh1028,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,silevertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,simotinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,sintilimab,True,False,False,False,No ClinPGx evidence,CIViC,nan
+EGFR,sirolimus,True,False,False,False,No ClinPGx evidence,CIViC; DoCM; CGI,nan
+EGFR,sorafenib,True,True,True,False,Single-drug evidence only,DTC; TTD,nan
+EGFR,sotrastaurin,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,spebrutinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,staurosporine,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,stx241,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,sunvozertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; ClinPGx; MOAlmanac; CIViC,inhibitor
+EGFR,tak285,True,False,False,False,No ClinPGx evidence,PRISM; ChEMBL; Drug Repurposing Hub,inhibitor
+EGFR,tak632,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,tak715,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,tamatinib,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,tarloxotinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,tegafur,True,True,False,True,Regimen-derived evidence only,ClinPGx,nan
+EGFR,telisotuzumabvedotin,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,tepotinib,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,tesevatinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,tgfalpha,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,nan
+EGFR,tgfbetariinhibitoriii,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,theliatinib,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,tigozertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,tomuzotuximab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+EGFR,torcetrapib,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,tozasertib,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,tqb3804,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,trastuzumab,True,False,False,False,No ClinPGx evidence,TEND,nan
+EGFR,tremelimumab,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+EGFR,tucatinib,True,False,False,False,No ClinPGx evidence,TALC; GuideToPharmacology,inhibitor
+EGFR,tuxobertinib,True,False,False,False,No ClinPGx evidence,ChEMBL,negative modulator
+EGFR,u0126,True,False,False,False,No ClinPGx evidence,PRISM,nan
+EGFR,vandetanib,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers; GuideToPharmacology; ClearityFoundationClinicalTrial; MyCancerGenomeClinicalTrial; PRISM; TdgClinicalTrial; TALC; ChEMBL; MyCancerGenome; TTD; Drug Repurposing Hub,inhibitor
+EGFR,varlitinib,True,False,False,False,No ClinPGx evidence,ChEMBL; TTD; PRISM; Drug Repurposing Hub; TdgClinicalTrial,inhibitor
+EGFR,vatalanib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; TTD,nan
+EGFR,wz4002,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,xiliertinib,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,yuanhuadine,True,False,False,False,No ClinPGx evidence,DTC,nan
+EGFR,zalutumumab,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial; ChEMBL,inhibitor
+EGFR,zd4190,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+EGFR,zipalertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; ChEMBL,inhibitor
+EGFR,zm306416,True,False,False,False,No ClinPGx evidence,PRISM; GuideToPharmacology; Drug Repurposing Hub,inhibitor
+EGFR,zongertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+EGFR,zorifertinib,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac; ClinPGx; CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,PRISM; GuideToPharmacology; MyCancerGenome; ChEMBL; Drug Repurposing Hub,inhibitor
+,,True,False,False,False,No ClinPGx evidence,MyCancerGenomeClinicalTrial; TdgClinicalTrial; MyCancerGenome; TTD; CGI; Drug Repurposing Hub; CIViC; TALC; GuideToPharmacology; PRISM,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,PRISM; Drug Repurposing Hub,nan
+,,True,False,False,False,No ClinPGx evidence,TTD,nan
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ChEMBL; DTC; GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,PRISM; Drug Repurposing Hub; TALC; MyCancerGenome,inhibitor
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC; MyCancerGenome; TALC; Drug Repurposing Hub; GuideToPharmacology; PRISM,inhibitor
+,,True,False,False,False,No ClinPGx evidence,TTD,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,TTD,nan
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,CGI,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; TTD; TdgClinicalTrial; TALC,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,CIViC; MyCancerGenome; GuideToPharmacology; MyCancerGenomeClinicalTrial; TALC; CGI; Drug Repurposing Hub; TdgClinicalTrial; TTD; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+,,True,False,False,False,No ClinPGx evidence,DTC; ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac,nan
+,,True,True,True,True,Both single-drug and regimen-derived,DTC; CKB-CORE; ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,NCI; DTC; ClinPGx; MyCancerGenomeClinicalTrial,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,PRISM; GuideToPharmacology; CIViC,inhibitor
+,,True,False,False,False,No ClinPGx evidence,MOAlmanac; CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,TTD; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,FDA; CIViC; ClearityFoundationClinicalTrial; NCI; CGI; MOAlmanac; PRISM; DoCM; TALC; ClearityFoundationBiomarkers; OncoKB; TTD; TEND; Drug Repurposing Hub; MyCancerGenome; MyCancerGenomeClinicalTrial; TdgClinicalTrial; DTC; GuideToPharmacology; ClinPGx,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+,,True,False,False,False,No ClinPGx evidence,MyCancerGenome; Drug Repurposing Hub; GuideToPharmacology; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,TALC,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DoCM; Drug Repurposing Hub; OncoKB; GuideToPharmacology; ClinPGx; MyCancerGenomeClinicalTrial; ChEMBL; CIViC; CGI; MOAlmanac; TdgClinicalTrial; TALC; FDA; MyCancerGenome; TTD,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,CIViC; CGI,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,False,True,False,True,Regimen-derived evidence only,nan,nan
+,,False,True,False,True,Regimen-derived evidence only,nan,nan
+,,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; TALC; MyCancerGenome; PRISM,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ClinPGx; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,TALC; CIViC; ClearityFoundationBiomarkers; ClinPGx; FDA; OncoKB; CGI; GuideToPharmacology; ChEMBL; MyCancerGenome; TdgClinicalTrial; TTD,inhibitor; antibody
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,PRISM; GuideToPharmacology; MyCancerGenomeClinicalTrial; ChEMBL; Drug Repurposing Hub; CIViC,inhibitor
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CGI,nan
+,,True,False,False,False,No ClinPGx evidence,ChEMBL; TTD,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; TTD; MyCancerGenome; Drug Repurposing Hub; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,CIViC; MOAlmanac; ClinPGx,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,NCI,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,ChEMBL; Drug Repurposing Hub; TTD,inhibitor
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+,,True,True,True,True,Both single-drug and regimen-derived,GuideToPharmacology; TTD; MOAlmanac; TdgClinicalTrial; FDA; DoCM; ChEMBL; CIViC; ClearityFoundationClinicalTrial; NCI; OncoKB; MyCancerGenome; CGI; TALC,antibody; inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; PRISM; Drug Repurposing Hub; TTD; TdgClinicalTrial; ClinPGx; CIViC; MyCancerGenome; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+,,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,TTD; TdgClinicalTrial; Drug Repurposing Hub; ChEMBL,inhibitor
+,,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,inhibitor
+ERBB2,abemaciclib,True,False,False,False,No ClinPGx evidence,CGI; ClinPGx; FDA,nan
+ERBB2,adjuvant,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,adotrastuzumabemtansine,True,False,False,False,No ClinPGx evidence,MyCancerGenome; FDA; ClinPGx; CGI; TdgClinicalTrial; OncoKB; CIViC; TTD,antibody
+ERBB2,aktinhibitormk2206,True,False,False,False,No ClinPGx evidence,CGI,nan
+ERBB2,alitretinoin,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,alpelisib,True,False,False,False,No ClinPGx evidence,FDA; ClinPGx,nan
+ERBB2,alphatocopherol,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,anastrozole,True,False,False,False,No ClinPGx evidence,MOAlmanac; CGI,nan
+ERBB2,anthraquinoneanalogue,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,antiher2antibodydrugconjugatemedi4276,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,antineoplasticagent,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,anvatabartopadotin,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,bimiralisib,True,False,False,False,No ClinPGx evidence,PRISM,nan
+ERBB2,blarcamesine,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+ERBB2,bms536924,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+ERBB2,capecitabine,True,False,False,False,No ClinPGx evidence,MOAlmanac; ClinPGx; CIViC,nan
+ERBB2,capivasertib,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,chlorambucil,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,cimaglerminalfa,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+ERBB2,cp724714,True,False,False,False,No ClinPGx evidence,GuideToPharmacology; ChEMBL,inhibitor
+ERBB2,diethylstilbestrol,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,disitamabvedotin,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,docetaxel,False,True,False,True,Regimen-derived evidence only,nan,nan
+ERBB2,docetaxelanhydrous,True,False,False,False,No ClinPGx evidence,MOAlmanac; CIViC,nan
+ERBB2,doxorubicin,False,True,False,True,Regimen-derived evidence only,nan,nan
+ERBB2,edodekinalfa,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,elacestrant,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,elatipepimuts,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+ERBB2,epigallocatechingallate,True,False,False,False,No ClinPGx evidence,DTC,nan
+ERBB2,epirubicinhydrochloride,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,eribulin,True,False,False,False,No ClinPGx evidence,FDA; ClinPGx,nan
+ERBB2,ertumaxomab,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,everolimus,True,False,False,False,No ClinPGx evidence,ClinPGx; CGI; FDA,nan
+ERBB2,exemestane,True,False,False,False,No ClinPGx evidence,CGI,nan
+ERBB2,famtrastuzumabderuxtecannxki,True,False,False,False,No ClinPGx evidence,CIViC; FDA; ClinPGx; MOAlmanac,nan
+ERBB2,floxuridine,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,fulvestrant,True,False,False,False,No ClinPGx evidence,ClinPGx; CGI; FDA,nan
+ERBB2,ganciclovir,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,gancotamab,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,glycooptimizedtrastuzumabgex,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,greenteaextract,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,hemay022,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+ERBB2,her2ecdtmviruslikerepliconparticlesvaccineavx901,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,her2targetedliposomaldoxorubicinhydrochloridemm302,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,hlx22,True,False,False,False,No ClinPGx evidence,GuideToPharmacology,antibody
+ERBB2,hsp90inhibitor,True,False,False,False,No ClinPGx evidence,CGI,nan
+ERBB2,hydrocortisonebutyrate,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,imlunestrant,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,inavolisib,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,irinotecanhydrochloride,True,False,False,False,No ClinPGx evidence,CIViC,nan
+ERBB2,ixabepilone,True,False,False,False,No ClinPGx evidence,ClinPGx; FDA,nan
+ERBB2,kn026,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+ERBB2,lapuleucelt,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,letrozole,True,False,False,False,No ClinPGx evidence,CGI; MOAlmanac; CIViC,nan
+ERBB2,lithocholicacid,True,False,False,False,No ClinPGx evidence,ClearityFoundationBiomarkers,nan
+ERBB2,margetuximab,True,False,False,False,No ClinPGx evidence,ClearityFoundationClinicalTrial; TTD; CIViC; ClinPGx; TdgClinicalTrial,inhibitor
+ERBB2,masoprocol,True,False,False,False,No ClinPGx evidence,ChEMBL; TdgClinicalTrial; TTD,inhibitor
+ERBB2,mdx210,True,False,False,False,No ClinPGx evidence,ChEMBL,modulator
+ERBB2,mechlorethaminehydrochloride,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,mekinhibitorpd98059,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,mm111,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+ERBB2,multineoepitopevaccineose2101,True,False,False,False,No ClinPGx evidence,TALC,vaccine
+ERBB2,mvabnher2,True,False,False,False,No ClinPGx evidence,TdgClinicalTrial,nan
+ERBB2,nakijiquinonei,True,False,False,False,No ClinPGx evidence,DTC,nan
+ERBB2,nakijiquinonesg,True,False,False,False,No ClinPGx evidence,DTC,nan
+ERBB2,nakijiquinonesh,True,False,False,False,No ClinPGx evidence,DTC,nan
+ERBB2,nelipepimuts,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,nonsteroidalantiinflammatorydrug,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,palbociclib,True,False,False,False,No ClinPGx evidence,CGI; FDA; ClinPGx,nan
+ERBB2,pictilisib,True,False,False,False,No ClinPGx evidence,CIViC; PRISM,nan
+ERBB2,pilaralisib,True,False,False,False,No ClinPGx evidence,CIViC,nan
+ERBB2,proteaseinhibitor,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,ribociclib,True,False,False,False,No ClinPGx evidence,ClinPGx; FDA,nan
+ERBB2,romidepsin,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,tamoxifen,True,False,False,False,No ClinPGx evidence,CGI,nan
+ERBB2,tbofilgrastim,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,therapeuticautologousdendriticcells,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,thioguanine,True,False,False,False,No ClinPGx evidence,PRISM,nan
+ERBB2,tipifarnib,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,tipiracil,True,False,False,False,No ClinPGx evidence,FDA,nan
+ERBB2,tipiraciltrifluridine,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,tislelizumab,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,trastuzumabbotidotin,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,trastuzumabderuxtecan,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,trastuzumabduocarmazine,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,trastuzumabemtansine,True,False,False,False,No ClinPGx evidence,ChEMBL,binder
+ERBB2,trifluridine,True,False,False,False,No ClinPGx evidence,FDA,nan
+ERBB2,tyrphostinag879,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,uracil,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,vaccineadjuvant,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,vitamink3,True,False,False,False,No ClinPGx evidence,PRISM,nan
+ERBB2,vorinostat,True,False,False,False,No ClinPGx evidence,NCI,nan
+ERBB2,way200070,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+ERBB2,zanidatamab,True,False,False,False,No ClinPGx evidence,ChEMBL,inhibitor
+ERBB2,zenocutuzumab,True,False,False,False,No ClinPGx evidence,TTD,nan
+ERBB2,zolbetuximab,True,False,False,False,No ClinPGx evidence,ClinPGx,nan
+ERBB2,zoledronicacidanhydrous,True,False,False,False,No ClinPGx evidence,CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,CGI; PRISM,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,True,False,True,Regimen-derived evidence only,ClinPGx; CIViC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,NCI,nan
+,,False,True,False,True,Regimen-derived evidence only,nan,nan
+,,True,False,False,False,No ClinPGx evidence,PRISM; CKB-CORE; CIViC,nan
+,,False,True,False,True,Regimen-derived evidence only,nan,nan
+,,True,False,False,False,No ClinPGx evidence,NCI,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,PRISM; CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,TALC,vaccine
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,CIViC; DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+,,True,False,False,False,No ClinPGx evidence,DTC,nan
+,,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,26dimethoxyquinone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,2aminoanthracene,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,2chloroadenosine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,2iodoacetamide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,34dichlorobenzamil,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,3hgbr12935,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,3methoxycatechol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,4methoxydalbergione,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,78dihydroxyflavone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,acequinocyl,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,adavosertib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,ahpn,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,alectinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,alemtuzumab,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,alexidinedihydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,alkinhibitortae684,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,alphanaphthoflavone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,alrizomadlin,True,False,False,False,No ClinPGx evidence,CKB-CORE; TTD,nan
+TP53,alt801,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,alvespimycin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,amisulpride,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,amoxapine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,anisindione,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,antimycina,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,apomorphine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,aspirin,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+TP53,astemizole,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,atractylenolidei,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,aurorakinaseinhibitoramg900,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,autologousdendriticcellstransducedwithwildtypep53adenovirusvaccine,True,False,False,False,No ClinPGx evidence,TALC,vaccine
+TP53,axitinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,azacitidine,True,False,False,False,No ClinPGx evidence,CIViC; DTC; CKB-CORE,nan
+TP53,azathioprine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,azd1390,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,azd6482,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,azd7648,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,azd7762,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,baicalein,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,bendamustine,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,benomyl,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,benzalkoniumchloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,benzethoniumchloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,benzobfluoranthene,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,benzokfluoranthene,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,bithionol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,bomedemstat,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,bortezomib,True,False,False,False,No ClinPGx evidence,CIViC,nan
+TP53,brigimadlin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,brivaracetam,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,broxyquinoline,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,buparlisib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,cabozantinibsmalate,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,cadmiumacetate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,cadmiumdichloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,camptothecin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,carbendazim,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,caulibuguloneb,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,caulibugulonec,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,caulibuguloned,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,cep1347,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,ceralasertib,True,False,False,False,No ClinPGx evidence,CGI; CKB-CORE,nan
+TP53,ceritinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,cgp7930,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chelerythrine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1169388,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1241268,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1256869,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1303948,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1321398,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1333386,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1343568,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1346468,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1389794,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1397308,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1494650,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1522984,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl154580,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl16685,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1708,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl177809,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl1801219,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl184450,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl195350,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl198759,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl2002487,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl201325,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl225513,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl227959,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl233194,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl242171,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl259421,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl259422,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl259615,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl259784,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl259805,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl260028,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl260213,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl260451,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl260560,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl261118,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl261123,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl261693,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl265686,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl267160,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl271023,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl291143,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl320361,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl329673,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl337173,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl374632,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl405317,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl405914,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl406557,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl407501,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl408563,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl408653,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl408850,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl410484,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl411085,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl4165848,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,chemblchembl421215,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl422942,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl428789,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl429095,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl429335,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl444376,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl473735,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl528712,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl528807,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl530049,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl533226,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl545900,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl546170,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl563919,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl578512,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl578890,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl579550,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl580421,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl582473,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl582715,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl590665,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl591126,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl591618,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl592123,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl596633,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl599088,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl599100,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl599943,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl600334,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl600347,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl601140,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl601757,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl602150,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl602922,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl66114,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl85194,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chemblchembl99408,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chir124,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,chk1inhibitorgdc0575,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,chloranil,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chlorfenapyr,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chlorothalonil,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chloroxine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,chlorpromazine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,cinnarizine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,cisresveratrol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,cladribine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,clemastine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,clioquinol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,clofibrate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,clofoctol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,clomipramine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,clotrimazole,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,contusugeneladenovec,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,coti2,True,False,False,False,No ClinPGx evidence,TTD; Drug Repurposing Hub,nan
+TP53,cyazofamid,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,cyclophosphamide,False,True,False,True,Regimen-derived evidence only,nan,nan
+TP53,cyclophosphamideanhydrous,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,cytarabine,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,dabrafenib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,daidzein,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,decitabine,True,False,False,False,No ClinPGx evidence,CKB-CORE; CGI,nan
+TP53,dendriticcellvaccine,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,deoxiepinephrine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dexrazoxane,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,dibenzahanthracene,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dichlorophen,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dihydrogambogicacid,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dimethylgambogate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dinoseb,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dnavaccine,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,dopamine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,dordaviprone,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,doxorubicinliposome,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,ds7423,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,duvelisib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,econazolenitrate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,elliptecine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,embelin,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,enalaprilmaleate,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,encorafenib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,epirubicin,True,True,False,True,Regimen-derived evidence only,ClinPGx; CKB-CORE,nan
+TP53,eprenetapopt,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub; TTD; CKB-CORE; CIViC,nan
+TP53,ethopropazinehydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,etoposide,True,False,False,False,No ClinPGx evidence,PRISM; CKB-CORE; CIViC,nan
+TP53,ezabenlimab,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,fenretinide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,fenticlor,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,flavanone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,flupenthixol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,fluphenazinehydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,furazolidone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,furoxan,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,gallicacid,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ganetespib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,garlic,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,gdc0425,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,gedatolisib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,glutaral,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,gossypol,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,gr127935,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,granisetron,True,False,False,False,No ClinPGx evidence,ClearityFoundationClinicalTrial,activator
+TP53,gsk2830371,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,haloperidoldecanoate,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,hdm2inhibitormk8242,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,hexachlorophene,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,homidiumbromide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,hydralazinehydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,idasanutlin,True,False,False,False,No ClinPGx evidence,PRISM; CKB-CORE; Drug Repurposing Hub,nan
+TP53,idelalisib,True,False,False,False,No ClinPGx evidence,CKB-CORE; MOAlmanac,nan
+TP53,ifosfamide,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,il27subunitalpha,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,indirubin3monoxime,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,indisulam,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+TP53,indoprofen,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,inositol,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,interferonalfa2b,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,iodoquinol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ioxynil,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ixazomib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,jq1,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,kinetinriboside,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,kresoximmethyl,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ku60019,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,l733060,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,l744832,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,lapachone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,lb100,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,lenalidomide,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,levonorgestrel,True,True,True,False,Single-drug evidence only,ClinPGx,nan
+TP53,lontucirev,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,loperamide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,lorlatinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,luxeptinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,ly3009120,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,m8891,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,magrolimab,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,mangostin,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,maprotiline,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,mdm2antagonistro6839921,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,mdm2inhibitoramgmds3,True,False,False,False,No ClinPGx evidence,CIViC,nan
+TP53,medroxyprogesteroneacetate,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,melphalan,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,mercaptopurine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,mercuricchloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,methimazole,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,methotrexate,True,False,False,False,No ClinPGx evidence,DTC; CIViC,nan
+TP53,methyleneblue,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,methylprednisolone,True,False,False,False,No ClinPGx evidence,NCI; CKB-CORE,nan
+TP53,methylrobustone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,michlersketone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,mirdametinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,mitoxantrone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,monensin,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,mpi0479605,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,mundulone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,n6benzyladenosine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,napabucasin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,navitoclax,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,navtemadlin,True,False,False,False,No ClinPGx evidence,PRISM; CKB-CORE; ChEMBL,inhibitor
+TP53,nebularine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,niclosamide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,niguldipine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,nitazoxanide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,nortriptyline,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,nutlin3,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,obinutuzumab,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,ochratoxina,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,oleamide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,olvanil,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ophenanthroline,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,p53hdm2interactioninhibitorcgm097,True,False,False,False,No ClinPGx evidence,PRISM; Drug Repurposing Hub; CKB-CORE; TTD,nan
+TP53,p53hdm2interactioninhibitormi773,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,patulin,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pazopanib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,pd98059,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pentachlorophenol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,perphenazine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pf00477736,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,pf04217903,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,pha680632,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,phenethylisothiocyanate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,phenylmercuricacetate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pimasertib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,pimozide,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,piperlongumine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pirarubicin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,pirtobrutinib,True,False,False,False,No ClinPGx evidence,CKB-CORE; ClinPGx,nan
+TP53,potassiumdichromate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pramlintide,True,False,False,False,No ClinPGx evidence,CGI,nan
+TP53,prochlorperazine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,prochlorperazineedisylate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,prodigiosin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,propachlor,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,propargite,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,propylthiouracil,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,pseudochelerythrine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,puromycin,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,pyraclostrobin,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,pyrithionezinc,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,quinacrine,True,False,False,False,No ClinPGx evidence,Drug Repurposing Hub,nan
+TP53,quinacrinedihydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,r547,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,raloxifenehydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rebemadlin,True,False,False,False,No ClinPGx evidence,CKB-CORE; CIViC,nan
+TP53,recombinantfasligand,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,recombinantmonocytechemoattractantprotein1,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,recombinantvascularendothelialgrowthfactor,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,resatorvid,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,rezatapopt,True,False,False,False,No ClinPGx evidence,CIViC; CKB-CORE,nan
+TP53,rg7112,True,False,False,False,No ClinPGx evidence,CKB-CORE; CIViC,nan
+TP53,rhodomyrtoxinb,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rimcazole,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rindoprofen,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rituximab,True,False,False,False,No ClinPGx evidence,NCI; CKB-CORE; MOAlmanac,nan
+TP53,robusticacid,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rotenone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rs17053,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,rsindatraline,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ruxolitinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,salmeterolxinafoate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,sanguinarinesulfate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,sapanisertib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,sapomorphine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,saponin,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,sar405838,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,sb206553,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,selectiveestrogenreceptormodulator,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,seliciclib,True,False,False,False,No ClinPGx evidence,DTC; CKB-CORE,nan
+TP53,selinexor,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,selumetinib,True,False,False,False,No ClinPGx evidence,CKB-CORE; CIViC,nan
+TP53,serdemetan,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,sertralinehydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,siremadlin,True,False,False,False,No ClinPGx evidence,TTD; CKB-CORE,nan
+TP53,sn38,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,sotuletinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,sp600125,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,sr59230a,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,streptonigrin,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,sulanemadlin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,sulconazolenitrate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,sunitinib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,tanespimycin,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,tarenflurbil,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,tebufenpyrad,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,temozolomide,True,False,False,False,No ClinPGx evidence,CIViC; CKB-CORE,nan
+TP53,teprasiran,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,teroxirone,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,terpyridine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,tetrandrine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,thimerosal,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,thioridazinehydrochloride,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,thiotepa,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,thioureidobutyronitrile,True,False,False,False,No ClinPGx evidence,TTD; CKB-CORE,nan
+TP53,thunberginolb,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,tirapazamine,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,topicalcorticosteroid,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,topotecanhydrochloride,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,tpck,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,trabectedin,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,tracazolate,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,trametinibdimethylsulfoxide,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,tranilast,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,transferrinreceptortargetedliposomalp53cdna,True,False,False,False,No ClinPGx evidence,TTD,nan
+TP53,triacetylresveratrol,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,triamterene,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,triclocarban,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,trifloxystrobin,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,trifluoperazine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,trifluoperazinehydrochloride,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,triflupromazine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,tyrphostina9,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,u50488,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,ursodiol,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,valrubicin,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,vanoxerine,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,vemurafenib,True,False,False,False,No ClinPGx evidence,CKB-CORE,nan
+TP53,venetoclax,True,False,False,False,No ClinPGx evidence,CKB-CORE; FDA; ClinPGx; MOAlmanac,nan
+TP53,vesnarinone,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,warfarin,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,xl388,True,False,False,False,No ClinPGx evidence,PRISM,nan
+TP53,zanubrutinib,True,False,False,False,No ClinPGx evidence,CKB-CORE; MOAlmanac; ClinPGx,nan
+TP53,zincchloride,True,False,False,False,No ClinPGx evidence,NCI,nan
+TP53,ziram,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,zm336372,True,False,False,False,No ClinPGx evidence,DTC,nan
+TP53,zpiplartine,True,False,False,False,No ClinPGx evidence,DTC,nan
