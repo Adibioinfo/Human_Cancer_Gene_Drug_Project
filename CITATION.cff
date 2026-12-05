@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Human Cancer Gene–Drug Interaction and Pharmacogenomic Network Analysis"
+authors:
+  - family-names: "Dubey"
+    given-names: "Adityaraj"
+    affiliation: "Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura, Uttar Pradesh, India"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Gupta"
+    given-names: "Ritwisha"
+    affiliation: "Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura, Uttar Pradesh, India"
+  - family-names: "Wahi"
+    given-names: "Nitin"
+    affiliation: "Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura, Uttar Pradesh, India"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 1.0.0
+date-released: "2026-12-05"
+type: software
+license: CC-BY-4.0
+repository-code: "https://github.com/Adibioinfo/Human_Cancer_Gene_Drug_Project"
+url: "https://doi.org/10.5281/zenodo.24852074"
+preferred-citation:
+  type: software
+  title: "Human Cancer Gene–Drug Interaction and Pharmacogenomic Network Analysis"
+  authors:
+    - family-names: "Dubey"
+      given-names: "Adityaraj"
+    - family-names: "Gupta"
+      given-names: "Ritwisha"
+    - family-names: "Wahi"
+      given-names: "Nitin"
+  year: 2026
+  version: 1.0.0
+  publisher: "Zenodo"
+  doi: "10.5281/zenodo.24852074"
