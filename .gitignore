@@ -21,3 +21,17 @@ Thumbs.db
 # Internal project review files
 figure_comparison_contact_sheet.png
 project_file_inventory.txt
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/
